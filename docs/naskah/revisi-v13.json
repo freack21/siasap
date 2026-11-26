@@ -1,0 +1,108 @@
+{
+ "keterangan": "Revisi v13: profil responden UEQ (Tabel 4.9: 18 laki-laki, 9 perempuan, angkatan 2023; usia dan pengalaman tidak dicatat sehingga barisnya dihapus) dan dokumentasi evaluasi pengguna (Gambar 4.19). Kalimat pembuka Bab IV yang masih menyebut isian [ISI] diperbarui.",
+ "revisi": [
+  {
+   "id": "T4.9-L-n",
+   "cari": "20",
+   "utuh": true,
+   "urutan": 7,
+   "ganti": "18"
+  },
+  {
+   "id": "T4.9-L-p",
+   "cari": "58.8%",
+   "utuh": true,
+   "urutan": 1,
+   "ganti": "66,7"
+  },
+  {
+   "id": "T4.9-P-n",
+   "cari": "14",
+   "utuh": true,
+   "urutan": 1,
+   "ganti": "9"
+  },
+  {
+   "id": "T4.9-P-p",
+   "cari": "41.2%",
+   "utuh": true,
+   "urutan": 1,
+   "ganti": "33,3"
+  },
+  {
+   "id": "T4.9-usia-19",
+   "cari": "19 tahun",
+   "utuh": true,
+   "urutan": 1,
+   "hapus": "baris"
+  },
+  {
+   "id": "T4.9-usia-20",
+   "cari": "20 tahun",
+   "utuh": true,
+   "urutan": 1,
+   "hapus": "baris"
+  },
+  {
+   "id": "T4.9-ang-no",
+   "cari": "4",
+   "utuh": true,
+   "urutan": 26,
+   "ganti": "3"
+  },
+  {
+   "id": "T4.9-ang",
+   "cari": "2024",
+   "utuh": true,
+   "urutan": 5,
+   "ganti": "2023"
+  },
+  {
+   "id": "T4.9-ang-n",
+   "cari": "34",
+   "utuh": true,
+   "urutan": 1,
+   "ganti": "27"
+  },
+  {
+   "id": "T4.9-ang-p",
+   "cari": "100%",
+   "utuh": true,
+   "urutan": 1,
+   "ganti": "100,0"
+  },
+  {
+   "id": "T4.9-pengalaman",
+   "cari": "Pengalaman memakai aplikasi pemantau kualitas udara",
+   "utuh": true,
+   "urutan": 1,
+   "hapus": "baris"
+  },
+  {
+   "id": "U-4.4-profil",
+   "cari": "Profil responden ditunjukkan pada Tabel 4.9.",
+   "ganti": "Profil 27 responden yang jawabannya diolah ditunjukkan pada Tabel 4.9."
+  },
+  {
+   "id": "U-4.4-foto",
+   "cari": "Pengisian dilakukan pada 10–13 November 2026.",
+   "sisip_paragraf": [
+    "Dokumentasi kegiatan evaluasi bersama responden ditunjukkan pada Gambar 4.19.",
+    {
+     "gambar": "/tmp/claude-0/-home-user-siasap/c0f0d03e-0d3c-59a9-91f3-f06d148d76b5/scratchpad/naskah-v13/4-dokumentasi-ueq.jpg",
+     "lebar_cm": 14.0
+    },
+    {
+     "teks": "Gambar 4.19 Dokumentasi Evaluasi Pengguna bersama Responden",
+     "gaya": "Heading5"
+    }
+   ],
+   "ganti": "Pengisian dilakukan pada 10–13 November 2026."
+  },
+  {
+   "id": "B4-pembuka",
+   "cari": "Pengujian pada beberapa kondisi ruangan (subbab 4.3) dan evaluasi pengalaman pengguna (subbab 4.4) dilaksanakan setelah bab ini disusun, sehingga hasilnya masih berupa isian bertanda [ISI].",
+   "ganti": "Pengujian pada beberapa kondisi ruangan dilaksanakan pada 13 November 2026 (subbab 4.3), dan evaluasi pengalaman pengguna dengan UEQ dilaksanakan pada 10–13 November 2026 (subbab 4.4)."
+  }
+ ]
+}
