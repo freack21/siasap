@@ -102,6 +102,58 @@ class Ueq
         return ['count' => $count, 'scales' => $scales];
     }
 
+    /**
+     * Rata-rata nilai transformasi (−3..+3) setiap butir.
+     *
+     * @param  iterable<array<int, int|string>|object{answers: array<int, int|string>}>  $responses
+     * @return array<int, float|null>
+     */
+    public static function itemMeans(iterable $responses): array
+    {
+        $transformed = [];
+        foreach ($responses as $response) {
+            $transformed[] = self::transform(is_array($response) ? $response : $response->answers);
+        }
+
+        $means = [];
+        foreach (range(1, self::ITEM_COUNT) as $item) {
+            $means[$item] = $transformed === [] ? null : array_sum(array_column($transformed, $item)) / count($transformed);
+        }
+
+        return $means;
+    }
+
+    /**
+     * Pemeriksaan jawaban mencurigakan menurut heuristik UEQ Handbook (Schrepp, 2023):
+     * selisih nilai terbesar dan terkecil butir dalam satu skala lebih dari `ueq.screening.range`
+     * pada sedikitnya `ueq.screening.scales` skala, atau lebih dari `ueq.screening.same_answers`
+     * butir dijawab dengan nilai yang sama.
+     *
+     * @param  array<int, int|string>  $answers
+     * @return array{ranges: array<string, int>, inconsistent_scales: int, most_same_answers: int, suspicious: bool}
+     */
+    public static function screen(array $answers): array
+    {
+        $transformed = self::transform($answers);
+        $rules = config('ueq.screening');
+
+        $ranges = [];
+        foreach (config('ueq.scales') as $scale => $items) {
+            $values = array_map(fn (int $i) => $transformed[$i], $items);
+            $ranges[$scale] = max($values) - min($values);
+        }
+
+        $inconsistent = count(array_filter($ranges, fn (int $range) => $range > $rules['range']));
+        $mostSame = max(array_count_values(array_map('intval', array_values($answers))));
+
+        return [
+            'ranges' => $ranges,
+            'inconsistent_scales' => $inconsistent,
+            'most_same_answers' => $mostSame,
+            'suspicious' => $inconsistent >= $rules['scales'] || $mostSame > $rules['same_answers'],
+        ];
+    }
+
     public static function benchmarkCategory(string $scale, float $mean): string
     {
         $bounds = config("ueq.benchmark.{$scale}");
