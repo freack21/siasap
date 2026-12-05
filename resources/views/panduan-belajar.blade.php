@@ -252,7 +252,7 @@ const SKRIPSI = [
   ]
  },
  {
-  id: "s-rekomendasi", judul: "Bab II–III: rekomendasi tindakan preventif", ref: "2.11, 3.10, Tabel 3.16",
+  id: "s-rekomendasi", judul: "Bab II–III: rekomendasi tindakan preventif", ref: "2.11, 3.10, Tabel 3.15",
   isi: [
    {p: "Rekomendasi tindakan preventif adalah saran untuk mencegah atau mengurangi paparan polutan. U.S. EPA menyebut tiga strategi: pengendalian sumber, peningkatan ventilasi, dan pembersihan udara. Tingkat urgensi mengikuti prinsip penyampaian AQI: anjuran makin tegas seiring kategori memburuk."},
    {p: "Permenkes Nomor 2 Tahun 2023 mensyaratkan udara dalam ruang memiliki sirkulasi atau ventilasi, terhindar dari asap, bebas bau terutama H₂S dan amoniak, dan bebas debu; menganjurkan ventilasi alami atau mekanik dan tidak merokok di dalam ruangan; serta menyebut komunikasi, informasi, dan edukasi (KIE) lewat media elektronik."},
@@ -314,21 +314,13 @@ const SKRIPSI = [
   ]
  },
  {
-  id: "s-bab3-metode", judul: "Bab III: metode R&D, objek, sumber data", ref: "3.1–3.4, Tabel 3.1–3.3",
+  id: "s-bab3-metode", judul: "Bab III: metode R&D, objek, sumber data", ref: "3.1–3.4, Tabel 3.1–3.2",
   isi: [
-   {p: "Metode penelitian: Research and Development (R&D) dengan pendekatan pengembangan sistem; produknya aplikasi web yang divalidasi dengan black-box dan UEQ. Penerapan sepuluh langkah R&D Sugiyono (2019):"},
-   {tabel: {kepala: ["Langkah", "Status"], baris: [
-     ["1 Potensi dan masalah", "Dilakukan"], ["2 Pengumpulan data", "Dilakukan"], ["3 Desain produk", "Dilakukan"],
-     ["4 Validasi desain", "Tidak dilakukan terpisah"], ["5 Revisi desain", "Tidak dilakukan terpisah"],
-     ["6 Uji coba produk", "Dilakukan (black-box dan tiga kondisi ruangan)"], ["7 Revisi produk", "Tidak diperlukan"],
-     ["8 Uji coba pemakaian", "Dilakukan terbatas (UEQ)"], ["9 Revisi produk", "Tidak dilakukan; jadi saran"], ["10 Produksi massal", "Tidak dilakukan"]]}},
-   {p: "Produk berhenti pada prototipe yang diuji di satu ruangan, tanpa produksi massal atau komersialisasi."},
+   {p: "Metode penelitian: Research and Development (R&D) dengan pendekatan pengembangan sistem; produknya aplikasi web yang divalidasi dengan black-box dan UEQ. Tahap pengembangan produk memakai model Waterfall, dan tahap pengujiannya sekaligus menjadi validasi produk dalam kerangka R&D."},
    {p: "Lab. DSK dipilih karena: dipakai belajar mengajar mahasiswa Teknik Elektro UNRI (jurusan yang menaungi Prodi S1 Teknik Informatika), ada alat laboratorium sehingga mewakili ruang praktikum, dan AC terpasang tetapi tidak berfungsi sehingga udara tidak dikendalikan pendingin."},
    {p: "Konfigurasi sensor dari sisi aplikasi: sama dengan Solihat et al. (2026) sehingga ambangnya berlaku, sensor murah dan umum dipakai, dan responsnya terhadap asap, gas mudah terbakar, serta amonia sesuai kondisi Lab. DSK dan persyaratan Permenkes. Teknik pengumpulan data: observasi data sensor, wawancara calon pengguna, studi literatur, dokumentasi pengujian, dan kuesioner UEQ."}
   ],
   qa: [
-   {q: "Sampai tahap mana penelitian R&D Anda?", a: ["Sampai uji coba produk dan uji coba pemakaian terbatas. Validasi desain oleh ahli, revisi berdasarkan uji pemakaian, dan produksi massal tidak dilakukan; produk berupa prototipe yang diuji di Lab. DSK."], ref: "3.1, Tabel 3.1"},
-   {q: "Mengapa revisi produk (langkah 7) tidak diperlukan, padahal ada hasil sesuai sebagian?", a: ["Uji coba tidak menemukan kesalahan fungsi: 29 skenario black-box Valid dan kategori 180 data sesuai ambang. Hasil sesuai sebagian pada ruangan tertutup berasal dari kondisi pengujian, yaitu CO₂ tidak mencapai ambang Sedang, bukan dari kesalahan aplikasi. Jadi yang perlu diulang pengujiannya, bukan produknya, dan itu dicatat sebagai keterbatasan dan saran."], ref: "Tabel 3.1, 4.5, 5.2"},
    {q: "Apa hubungan R&D dan Waterfall?", a: ["R&D adalah metode penelitian, sedangkan Waterfall adalah model pengembangan perangkat lunak di dalam langkah desain dan pembuatan produk. Tahap pengujian Waterfall sekaligus menjadi validasi produk R&D."], ref: "3.1, 3.5"},
    {q: "Mengapa ruang uji di Lab. DSK? Di foto ada AC.", a: ["Ruang belajar mahasiswa Teknik Elektro, ada alat laboratorium, dan AC yang terpasang tidak berfungsi, sehingga udara tidak dikendalikan pendingin dan efek membuka atau menutup ruangan dapat diamati."], ref: "3.2, Gambar 4.19"},
    {q: "Siapa yang diwawancara dan apa hasilnya?", a: ["Naskah menyebut wawancara dengan calon pengguna untuk mengetahui informasi dan bentuk tampilan yang dibutuhkan. Siapkan jawaban lisan atau bukti tentang narasumber dan hasilnya, karena belum dirinci di naskah."], ref: "3.4"}
@@ -339,7 +331,7 @@ const SKRIPSI = [
   isi: [
    {p: "Kebutuhan fungsional ada 13 (KF-01 sampai KF-13): menerima data JSON lewat API, memvalidasi dan mencatat data ditolak, mengklasifikasikan per gas, menentukan kategori keseluruhan dan penyebab utama, menentukan rekomendasi, menyimpan data dan hasil olahan, serta tujuh halaman (Beranda, Detail Ruangan, Riwayat, Rekomendasi, Status Perangkat, Panduan, Kuesioner). Kebutuhan non-fungsional ada 6: aksesibilitas tanpa login, pembaruan otomatis 5 detik, integritas data, kemudahan penggunaan, kemudahan pemeliharaan (ambang dan teks di berkas konfigurasi), dan batasan informasi."},
    {p: "Arsitektur tiga lapisan (Gambar 3.1): IoT Layer (perangkat, di luar lingkup), Processing Layer (validasi, klasifikasi, rekomendasi, penyimpanan di MySQL), dan Presentation Layer (tujuh halaman Livewire untuk pengguna)."},
-   {p: "Perancangan: flowchart sistem (Gambar 3.2); use case diagram dengan dua aktor dan sepuluh use case UC-01 sampai UC-10 beserta skenario (Tabel 3.6–3.15); tiga activity diagram (penerimaan dan pengolahan data, melihat Beranda dan rekomendasi, mengisi kuesioner); ERD (Gambar 3.7); dan wireframe tujuh halaman (Gambar 3.8–3.15)."},
+   {p: "Perancangan: flowchart sistem (Gambar 3.2); use case diagram dengan dua aktor dan sepuluh use case UC-01 sampai UC-10 beserta skenario (Tabel 3.5–3.14); tiga activity diagram (penerimaan dan pengolahan data, melihat Beranda dan rekomendasi, mengisi kuesioner); ERD (Gambar 3.7); dan wireframe tujuh halaman (Gambar 3.8–3.15)."},
    {tabel: {kepala: ["Tabel basis data", "Isi", "Relasi"], baris: [
      ["rooms", "Ruangan (kode, nama, deskripsi)", "Satu ruangan memiliki nol atau banyak perangkat"],
      ["nodes", "Perangkat (kode AIR-001, nama, status aktif)", "room_id boleh kosong; satu perangkat memiliki nol atau banyak pembacaan"],
@@ -349,17 +341,17 @@ const SKRIPSI = [
   ],
   qa: [
    {q: "Jelaskan arsitektur sistem Anda.", a: ["Tiga lapisan: perangkat IoT mengirim JSON lewat HTTP POST ke /api/telemetry; Processing Layer di Laravel memvalidasi, mengklasifikasikan, menentukan rekomendasi, lalu menyimpan ke MySQL; Presentation Layer menampilkan tujuh halaman yang diperbarui setiap 5 detik. Garis putus-putus pada Gambar 3.1 menandai batas lingkup pengembangan."], ref: "3.6, Gambar 3.1"},
-   {q: "Siapa saja aktornya dan berapa use case?", a: ["Dua aktor: Pengguna dan Perangkat IoT. Ada sepuluh use case, dari Menerima dan Memvalidasi Data ppm sampai Mengisi Kuesioner UEQ."], ref: "3.7.2, Tabel 3.6–3.15"},
+   {q: "Siapa saja aktornya dan berapa use case?", a: ["Dua aktor: Pengguna dan Perangkat IoT. Ada sepuluh use case, dari Menerima dan Memvalidasi Data ppm sampai Mengisi Kuesioner UEQ."], ref: "3.7.2, Tabel 3.5–3.14"},
    {q: "Jelaskan ERD Anda.", a: ["Lima tabel: rooms, nodes, sensor_logs, telemetry_rejections, ueq_responses. rooms ke nodes satu ke banyak (room_id boleh kosong), nodes ke sensor_logs satu ke banyak (node_id wajib). telemetry_rejections dan ueq_responses tidak berelasi karena data ditolak bisa berasal dari perangkat tak terdaftar dan jawaban kuesioner tidak terkait perangkat."], ref: "3.7.5, Gambar 3.7"},
    {q: "Mengapa kategori dan rekomendasi disimpan, bukan dihitung ulang setiap tampil?", a: ["Agar setiap data pembacaan menyimpan hasil olahan saat diterima, riwayat dan CSV tetap konsisten, dan halaman tidak perlu menghitung ulang."], ref: "KF-06, 4.1.1"},
-   {q: "Ada berapa kebutuhan non-fungsional?", a: ["Enam, KNF-01 sampai KNF-06. Gambar 2.1 juga sudah diperbaiki menjadi enam."], ref: "Tabel 3.5"}
+   {q: "Ada berapa kebutuhan non-fungsional?", a: ["Enam, KNF-01 sampai KNF-06. Gambar 2.1 juga sudah diperbaiki menjadi enam."], ref: "Tabel 3.4"}
   ]
  },
  {
-  id: "s-bab3-olah", judul: "Bab III: pengolahan data dan rencana pengujian", ref: "3.9, 3.12, Tabel 3.18–3.25",
+  id: "s-bab3-olah", judul: "Bab III: pengolahan data dan rencana pengujian", ref: "3.9, 3.12, Tabel 3.17–3.24",
   isi: [
    {p: "Contoh pengolahan: CO₂ 70 (Sedang), NH₃ 30 (Baik), CO 55 (Tidak Sehat), H₂ 10 (Baik) → kategori keseluruhan Tidak Sehat, penyebab utama CO, rekomendasi Perlu Tindakan. Bila beberapa gas sama-sama terburuk, semuanya menjadi penyebab utama; bila Baik, penyebab tidak ditampilkan."},
-   {p: "Rencana pengujian lima aspek: fungsional aplikasi (9 skenario), validasi data (5), klasifikasi (7) dan nilai batas (4), rekomendasi (4), sehingga 29 skenario black-box; ditambah tiga kondisi ruangan (Tabel 3.23) dan UEQ."},
+   {p: "Rencana pengujian lima aspek: fungsional aplikasi (9 skenario), validasi data (5), klasifikasi (7) dan nilai batas (4), rekomendasi (4), sehingga 29 skenario black-box; ditambah tiga kondisi ruangan (Tabel 3.22) dan UEQ."},
    {p: "Jumlah responden UEQ dihitung dari interval kepercayaan 95% (Schrepp, 2023; Montgomery & Runger, 2014):"},
    {rumus: "n = (1,96 × s / E)² = (1,96 × 1,01 / 0,4)² ≈ 24,5 → minimal 25 jawaban layak olah"},
    {p: "s = 1,01 adalah batas atas kesepakatan sedang (konservatif); E = 0,4 membuat skala dengan rata-rata ≥ 1,2 tetap positif karena batas bawah intervalnya ≥ 0,8. Jawaban mencurigakan dikeluarkan dengan heuristik Handbook UEQ: selisih nilai butir dalam satu skala > 3 pada tiga skala atau lebih, atau lebih dari 15 butir dijawab sama."}
@@ -367,7 +359,7 @@ const SKRIPSI = [
   qa: [
    {q: "Mengapa minimal 25 responden?", a: ["Dari rumus ukuran sampel interval kepercayaan rata-rata dengan simpangan baku konservatif 1,01 dan setengah lebar interval 0,4, hasilnya 24,5 dibulatkan 25. Dengan itu skala ber-rata-rata ≥ 1,2 dapat dinyatakan positif dengan yakin."], ref: "3.12.6"},
    {q: "Ada berapa skenario black-box dan apa saja?", a: ["29: 9 fungsional halaman, 5 validasi data, 7 klasifikasi, 4 nilai batas ambang, 4 rekomendasi."], ref: "3.12, Tabel 4.6"},
-   {q: "Bagaimana skenario tiga kondisi ruangan?", a: ["Ruangan normal, tertutup (pintu dan jendela ditutup), dan berasap (sumber asap terkontrol di dekat sensor), masing-masing 5 menit berurutan tanpa menyalakan ulang perangkat."], ref: "3.12.5, Tabel 3.23, 4.3"},
+   {q: "Bagaimana skenario tiga kondisi ruangan?", a: ["Ruangan normal, tertutup (pintu dan jendela ditutup), dan berasap (sumber asap terkontrol di dekat sensor), masing-masing 5 menit berurutan tanpa menyalakan ulang perangkat."], ref: "3.12.5, Tabel 3.22, 4.3"},
    {q: "Mengapa skenario ventilasi berbeda tidak dipakai?", a: ["Masukan penguji menyebutnya sebagai contoh; tiga kondisi sudah menguji apakah kategori dan rekomendasi mengikuti kondisi ruangan. Pastikan alasan ini sama dengan yang disepakati pembimbing."], ref: "3.12.5"}
   ]
  },
@@ -448,7 +440,7 @@ const SKRIPSI = [
 
 const WEBAPP = [
  {
-  id: "w-stack", judul: "Gambaran aplikasi dan teknologi", ref: "Tabel 3.17, composer.json, package.json",
+  id: "w-stack", judul: "Gambaran aplikasi dan teknologi", ref: "Tabel 3.16, composer.json, package.json",
   isi: [
    {tabel: {kepala: ["Komponen", "Teknologi"], baris: [["Backend", "Laravel 13, PHP 8.3"], ["Basis data", "MySQL (pengujian otomatis memakai SQLite di memori)"], ["Frontend", "Blade, Livewire 4, Tailwind CSS 4, Chart.js 4"], ["API", "REST, JSON"], ["Sumber data", "Perangkat IoT eksternal AIR-001 (ESP32, MQ-135, MQ-2)"]]}},
    {p: "Aplikasi bersifat publik tanpa login. Halaman pengguna ada tujuh, ditambah beberapa halaman tersembunyi untuk peneliti (lihat bagian Perintah dan halaman tersembunyi)."},
@@ -456,7 +448,7 @@ const WEBAPP = [
   ],
   qa: [
    {q: "Mengapa Laravel?", a: ["Menyediakan routing, validasi, ORM Eloquent, migration, dan ekosistem Livewire sehingga API dan halaman real-time bisa dibangun dalam satu aplikasi PHP."], ref: "2.8.3"},
-   {q: "Di mana ambang batas disimpan di kode?", a: ["Di config/air_quality.php (kunci thresholds), terpisah dari logika program, sesuai KNF-05 kemudahan pemeliharaan."], ref: "Tabel 3.5 KNF-05"}
+   {q: "Di mana ambang batas disimpan di kode?", a: ["Di config/air_quality.php (kunci thresholds), terpisah dari logika program, sesuai KNF-05 kemudahan pemeliharaan."], ref: "Tabel 3.4 KNF-05"}
   ]
  },
  {
