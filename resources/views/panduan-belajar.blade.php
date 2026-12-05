@@ -84,6 +84,13 @@ summary::-webkit-details-marker { display: none; }
 details[open] .chev { transform: rotate(90deg); }
 .ans { padding: 0 14px 14px calc(14px + 2.4em + 10px); display: grid; gap: 8px; min-width: 0; }
 .ans p { margin: 0; max-width: 66ch; }
+.bukti { border-left: 3px solid var(--accent); background: var(--chip); border-radius: 0 8px 8px 0; padding: 10px 12px; display: grid; gap: 8px; max-width: 72ch; min-width: 0; }
+.bukti-judul { font: 600 12px/1.2 var(--font-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.bukti ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.bukti li { display: grid; gap: 2px; min-width: 0; }
+.lok { font: 500 12px/1.4 var(--font-mono); color: var(--accent); overflow-wrap: anywhere; }
+.bukti q { font-style: italic; overflow-wrap: anywhere; }
+.bukti .cat { color: var(--muted); }
 .ref { justify-self: start; font: 500 12px/1 var(--font-mono); padding: 6px 8px; border-radius: 6px; background: var(--chip); }
 mark { background: var(--warn-soft); color: inherit; border-radius: 2px; }
 .empty { color: var(--muted); text-align: center; padding: 24px 0; }
@@ -102,7 +109,7 @@ footer a { color: var(--accent); }
   <header>
     <div class="eyebrow">Bahan belajar sidang · SIMKU · naskah v20</div>
     <h1>Panduan Belajar SIMKU</h1>
-    <p class="lead">Ringkasan skripsi dari latar belakang sampai kesimpulan, termasuk pengertian istilah seperti UEQ dan ERD, serta ringkasan cara kerja aplikasi web. Setiap bagian ditutup dengan potensi pertanyaan beserta jawaban dan rujukan subbab atau berkasnya.</p>
+    <p class="lead">Ringkasan skripsi dari latar belakang sampai kesimpulan, termasuk pengertian istilah seperti UEQ dan ERD, serta ringkasan cara kerja aplikasi web. Setiap bagian ditutup dengan potensi pertanyaan beserta jawaban dan rujukan subbab atau berkasnya. Jawaban di Overview Skripsi disertai bukti berupa kutipan persis dari naskah v20 lengkap dengan subbab, halaman, dan paragraf atau baris tabelnya.</p>
   </header>
 
   <div class="toolbar">
@@ -124,7 +131,7 @@ footer a { color: var(--accent); }
 
   <main id="daftar" role="tabpanel"></main>
 @endverbatim
-  <footer>Isi bersandar pada naskah v20 dan kode aplikasi. Bila naskah direvisi, cocokkan ulang angka dan nomor subbab. Latihan tanya-jawab per topik juga ada di <a href="{{ route('latihan-sidang') }}">halaman latihan sidang</a>.</footer>
+  <footer>Isi bersandar pada naskah v20 dan kode aplikasi. Nomor halaman bukti mengikuti nomor halaman cetak naskah v20 (sama dengan Daftar Isi); paragraf dihitung dari awal subbab, termasuk baris rumus dan baris “Keterangan:”. Bila naskah direvisi, cocokkan ulang angka dan nomor subbab. Latihan tanya-jawab per topik juga ada di <a href="{{ route('latihan-sidang') }}">halaman latihan sidang</a>.</footer>
 </div>
 @verbatim
 <script>
@@ -1301,6 +1308,17 @@ function blok(b) {
   return el("div");
 }
 
+function kotakBukti(daftarBukti) {
+  return el("div", { class: "bukti" }, [
+    el("div", { class: "bukti-judul", text: "Bukti di naskah v20" }),
+    el("ul", {}, daftarBukti.map((b) => el("li", {}, b.kutip
+      ? [el("span", { class: "lok", text: b.lok }), el("q", { text: b.kutip })]
+      : [el("span", { class: "lok", text: "Catatan" }), el("span", { class: "cat", text: b.catatan })])))
+  ]);
+}
+
+function teksBukti(daftarBukti) { return (daftarBukti || []).map((b) => [b.lok, b.kutip, b.catatan].join(" ")).join(" "); }
+
 function cocok(teks, kata) { return kata === "" || teks.toLowerCase().includes(kata); }
 
 function render() {
@@ -1314,7 +1332,7 @@ function render() {
 
   bagian.forEach((s) => {
     const teksIsi = [s.judul, s.ref].concat(s.isi.map(teksBlok)).join(" ");
-    const qaCocok = s.qa.filter((x) => cocok([x.q, x.a.join(" "), x.ref].join(" "), kata));
+    const qaCocok = s.qa.filter((x) => cocok([x.q, x.a.join(" "), x.ref, teksBukti(x.bukti)].join(" "), kata));
     const isiCocok = cocok(teksIsi, kata);
     const awal = nomor;
     nomor += s.qa.length;
@@ -1327,7 +1345,7 @@ function render() {
       const n = awal + s.qa.indexOf(x) + 1;
       const d = el("details", { class: "qa" }, [
         el("summary", {}, [el("span", { class: "num", text: String(n).padStart(2, "0") }), el("span", { class: "q", text: x.q }), el("span", { class: "chev", "aria-hidden": "true", text: "▸" })]),
-        el("div", { class: "ans" }, x.a.map((t) => el("p", { text: t })).concat(x.ref ? [el("span", { class: "ref", text: "Rujukan: " + x.ref })] : []))
+        el("div", { class: "ans" }, x.a.map((t) => el("p", { text: t })).concat(x.bukti ? [kotakBukti(x.bukti)] : [], x.ref ? [el("span", { class: "ref", text: "Rujukan: " + x.ref })] : []))
       ]);
       if (kata !== "" && !modeLatihan && cocok(x.a.join(" "), kata)) { d.open = true; }
       return d;
