@@ -944,6 +944,189 @@
       "alias": [
         "WHO"
       ]
+    },
+    {
+      "kunci": "kamran2024",
+      "cocok": {
+        "family": "Kamran",
+        "tahun": "2024"
+      },
+      "keterangan": "Penulis keenam (Attique Ur Rehman) terlewat; nama jurnal, halaman, dan URL dilengkapi dari halaman artikel.",
+      "bukti": {
+        "author, container-title, page, URL": "https://jcbi.org/index.php/Main/article/view/313"
+      },
+      "itemData": {
+        "author": [
+          {
+            "dropping-particle": "",
+            "family": "Kamran",
+            "given": "Muhammad",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Salahuddin",
+            "given": "Humayun",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Kashif",
+            "given": "Ismail",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Bashir",
+            "given": "Umair",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Danish",
+            "given": "Afraz",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Rehman",
+            "given": "Attique Ur",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          }
+        ],
+        "container-title": "Journal of Computing & Biomedical Informatics",
+        "volume": "7",
+        "issue": "01",
+        "page": "476-483",
+        "URL": "https://jcbi.org/index.php/Main/article/view/313"
+      }
+    },
+    {
+      "kunci": "khoeriahutami2025",
+      "cocok": {
+        "family": "Khoeriah Utami",
+        "tahun": "2025"
+      },
+      "keterangan": "Judul diawali nama jurnal (salah baca PDF) dan penulis ketiga Johan terlewat; ISBN keliru dihapus, ISSN dan URL dari halaman artikel.",
+      "bukti": {
+        "author, title, container-title, URL": "https://jurnal.globalscients.com/index.php/jsit/article/view/774 (OAI-PMH oai:jurnal.globalscients.com/oai:article/774)"
+      },
+      "itemData": {
+        "author": [
+          {
+            "dropping-particle": "",
+            "family": "Khoeriah Utami",
+            "given": "Bunga",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Rizqi Fajri",
+            "given": "Muhammad",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Johan",
+            "given": "",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Dwi Chaerani",
+            "given": "Annisya",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          }
+        ],
+        "title": "Sistem Internet Of Things (IoT) Untuk Pemantauan Kualitas Udara Dalam Ruangan",
+        "container-title": "Jurnal Sains dan Teknologi",
+        "volume": "2",
+        "issue": "2",
+        "ISSN": "3063-9980",
+        "ISBN": null,
+        "URL": "https://jurnal.globalscients.com/index.php/jsit/article/view/774"
+      }
+    },
+    {
+      "kunci": "prajapati2023",
+      "cocok": {
+        "family": "Prajapati",
+        "tahun": "2023"
+      },
+      "keterangan": "Nama jurnal dan DOI Zenodo dilengkapi; halaman 2-6 tidak tercantum di halaman artikel sehingga dihapus.",
+      "bukti": {
+        "container-title, volume, issue, DOI": "https://www.ijert.org/advanced-air-pollution-monitoring-system-with-real-time-data-acquisition ; https://zenodo.org/records/18280469"
+      },
+      "itemData": {
+        "title": "Advanced Air Pollution Monitoring System with Real-Time Data acquisition",
+        "container-title": "International Journal of Engineering Research & Technology",
+        "volume": "12",
+        "issue": "8",
+        "page": null,
+        "DOI": "10.5281/zenodo.18280469"
+      }
+    },
+    {
+      "kunci": "shinde2017",
+      "cocok": {
+        "family": "Shinde",
+        "tahun": "2017"
+      },
+      "keterangan": "Judul terpotong dan penulis ketiga S. R. Suralkar terlewat; nama jurnal dan URL dilengkapi dari halaman artikel.",
+      "bukti": {
+        "author, title, container-title, URL": "https://iaeme.com/Home/article_id/IJECET_08_02_014"
+      },
+      "itemData": {
+        "author": [
+          {
+            "dropping-particle": "",
+            "family": "Shinde",
+            "given": "Snehal R.",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Karode",
+            "given": "A. H.",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Suralkar",
+            "given": "S. R.",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          }
+        ],
+        "title": "Review on IoT Based Environment Monitoring System",
+        "container-title": "International Journal of Electronics and Communication Engineering and Technology",
+        "URL": "https://iaeme.com/Home/article_id/IJECET_08_02_014"
+      }
     }
   ],
   "baru": [
