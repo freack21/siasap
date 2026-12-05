@@ -1,5 +1,5 @@
 {
-  "keterangan": "Revisi v19 dari naskah v13 (berkas dari penulis): menggabungkan revisi v14 (Tabel 2.2, Permenkes 2/2023, Tabel 3.1 R&D), v15 (diagram arsitektur, Gambar 2.1), v16 (AC Lab. DSK tidak berfungsi), v17 (empat entri pustaka) dan tambahan v19 sesuai masukan dosen: alasan akademis pemilihan gas (1.1, 2.2), pembanding SNI 19-0232-2005 dan durasi paparan (2.10, 3.10.1), penegasan bukan health advisory (2.11), research gap (2.1), kelebihan dan penerapan Waterfall (2.17, 3.5), analisis tiga kondisi ruangan (4.3), serta URL untuk sumber daring di daftar pustaka. Sebelum ditambal, field sitasi diperbarui dengan perbarui_field_sitasi.py (v17) dan lengkapi_sitasi.py (URL itemData, label EPA 2026a/b/c).",
+  "keterangan": "Revisi v19 dari naskah v13 (berkas dari penulis): menggabungkan revisi v14 (Tabel 2.2, Permenkes 2/2023; Tabel 3.1 penerapan langkah R&D tidak dipakai karena tidak ada di v13), v15 (diagram arsitektur, Gambar 2.1), v16 (AC Lab. DSK tidak berfungsi), v17 (empat entri pustaka) dan tambahan v19 sesuai masukan dosen: alasan akademis pemilihan gas (1.1, 2.2), pembanding SNI 19-0232-2005 dan durasi paparan (2.10, 3.10.1), penegasan bukan health advisory (2.11), research gap (2.1), kelebihan dan penerapan Waterfall (2.17, 3.5), analisis tiga kondisi ruangan (4.3), serta URL untuk sumber daring di daftar pustaka. Sebelum ditambal, field sitasi diperbarui dengan perbarui_field_sitasi.py (v17) dan lengkapi_sitasi.py (URL itemData, label EPA 2026a/b/c).",
   "revisi": [
     {
       "id": "P7-tabel",
@@ -153,97 +153,6 @@
         "Dari sisi aplikasi, konfigurasi sensor MQ-135 untuk CO₂ dan NH₃ serta MQ-2 untuk CO dan H₂ dipakai karena tiga alasan. Pertama, konfigurasi dan rumus konversinya sama dengan Solihat et al. (2026), sehingga ambang kategori pada Tabel 2.2 dapat diterapkan pada data yang sama jenisnya. Kedua, kedua sensor merupakan sensor gas semikonduktor berbiaya rendah untuk mendeteksi gas dan asap (Zhengzhou Winsen Electronics Technology, 2015a, 2015b) dan banyak dipakai pada sistem monitoring kualitas udara berbasis IoT (Fajar B et al., 2023; Wibowo et al., 2024). Ketiga, respons kedua sensor terhadap asap, gas mudah terbakar, dan amonia sesuai dengan kondisi Lab. DSK dan dengan persyaratan kesehatan udara dalam ruang yang meminta ruangan terhindar dari paparan asap dan bau amoniak (Kementerian Kesehatan Republik Indonesia, 2023). Konfigurasi ini dipakai untuk memantau perubahan kondisi udara, bukan untuk mengukur konsentrasi absolut setiap gas."
       ],
       "ganti": "Keempat gas dipilih sesuai dengan kondisi Lab. DSK sebagai ruangan uji"
-    },
-    {
-      "id": "P8-3.1",
-      "cari": "Metode R&D dipilih karena penelitian ini tidak hanya membangun aplikasi",
-      "sisip_paragraf": [
-        "Sugiyono (2019) menguraikan langkah penelitian dan pengembangan ke dalam sepuluh langkah, yaitu potensi dan masalah, pengumpulan data, desain produk, validasi desain, revisi desain, uji coba produk, revisi produk, uji coba pemakaian, revisi produk, dan produksi massal. Penerapan setiap langkah pada penelitian ini ditunjukkan pada Tabel 3.1.",
-        {
-          "teks": "Tabel 3.1 Penerapan Langkah R&D pada Penelitian Ini",
-          "gaya": "Heading4"
-        },
-        {
-          "tabel": [
-            [
-              "No",
-              "Langkah R&D",
-              "Penerapan pada Penelitian Ini",
-              "Status"
-            ],
-            [
-              "1",
-              "Potensi dan masalah",
-              "Data sensor kualitas udara masih berupa angka ppm yang sulit dipahami pengguna awam dan belum disertai saran tindakan (subbab 1.1 dan 1.2)",
-              "Dilakukan"
-            ],
-            [
-              "2",
-              "Pengumpulan data",
-              "Observasi data sensor, wawancara calon pengguna, dan studi literatur (subbab 2.1 dan 3.4)",
-              "Dilakukan"
-            ],
-            [
-              "3",
-              "Desain produk",
-              "Analisis kebutuhan, arsitektur, flowchart, use case, activity diagram, ERD, dan wireframe (subbab 3.5 sampai 3.8)",
-              "Dilakukan"
-            ],
-            [
-              "4",
-              "Validasi desain",
-              "Tidak dilakukan oleh panel ahli sebagai tahap tersendiri; kesesuaian desain diperiksa melalui skenario pengujian yang disusun dari kebutuhan fungsional (subbab 3.12)",
-              "Tidak dilakukan terpisah"
-            ],
-            [
-              "5",
-              "Revisi desain",
-              "Tidak dilakukan sebagai tahap tersendiri karena langkah 4 tidak dilakukan terpisah",
-              "Tidak dilakukan terpisah"
-            ],
-            [
-              "6",
-              "Uji coba produk",
-              "Pengujian black-box 29 skenario dan pengujian tiga kondisi ruangan dengan perangkat IoT di Lab. DSK (subbab 4.2 dan 4.3)",
-              "Dilakukan"
-            ],
-            [
-              "7",
-              "Revisi produk",
-              "Tidak diperlukan karena seluruh skenario black-box berstatus Valid; hasil sesuai sebagian pada skenario ruangan tertutup dicatat sebagai keterbatasan (subbab 4.5)",
-              "Tidak diperlukan"
-            ],
-            [
-              "8",
-              "Uji coba pemakaian",
-              "Evaluasi pengalaman pengguna dengan UEQ oleh mahasiswa yang belajar di Lab. DSK (subbab 4.4)",
-              "Dilakukan terbatas"
-            ],
-            [
-              "9",
-              "Revisi produk",
-              "Tidak dilakukan; hasil evaluasi dijadikan saran pengembangan (subbab 5.2)",
-              "Tidak dilakukan"
-            ],
-            [
-              "10",
-              "Produksi massal",
-              "Tidak dilakukan; produk berhenti pada prototipe aplikasi yang diuji di satu ruangan",
-              "Tidak dilakukan"
-            ]
-          ],
-          "seperti": "Tabel 3.1 Ruang Lingkup Objek Penelitian",
-          "lebar": [
-            1.2,
-            2.9,
-            7.2,
-            2.7
-          ],
-          "rata_sel": "kiri"
-        },
-        "Dengan demikian, penelitian ini menjalankan langkah potensi dan masalah, pengumpulan data, desain produk, uji coba produk, dan uji coba pemakaian secara terbatas. Produk yang dihasilkan berupa prototipe aplikasi web yang telah diuji pada satu ruangan, yaitu Lab. DSK, dan belum sampai pada tahap revisi berdasarkan uji pemakaian, produksi massal, maupun komersialisasi."
-      ],
-      "ganti": "Metode R&D dipilih karena penelitian ini tidak hanya membangun aplikasi"
     },
     {
       "id": "P9-3.5",
