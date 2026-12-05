@@ -1,0 +1,30 @@
+{
+ "keterangan": "Revisi v16: kondisi AC Lab. DSK diperbaiki dari \"belum memiliki AC\" menjadi \"AC terpasang tetapi tidak berfungsi\" (subbab 1.1, 3.2, 3.3, 4.5, dan 5.2), sesuai kondisi ruangan dan foto dokumentasi Gambar 4.19.",
+ "revisi": [
+  {
+   "id": "AC-1.1",
+   "cari": "sedangkan ruangannya belum memiliki pendingin udara (AC), sehingga pertukaran udaranya bergantung pada pintu dan jendela",
+   "ganti": "sedangkan pendingin udara (AC) yang terpasang di ruangan tersebut tidak berfungsi, sehingga pertukaran udaranya bergantung pada pintu dan jendela"
+  },
+  {
+   "id": "AC-3.2",
+   "cari": "Ketiga, ruangan tersebut belum memiliki pendingin udara (AC), sehingga",
+   "ganti": "Ketiga, pendingin udara (AC) yang terpasang di ruangan tersebut tidak berfungsi, sehingga"
+  },
+  {
+   "id": "AC-3.3",
+   "cari": "karena ruangan kadang terisi penuh oleh mahasiswa dan belum memiliki AC",
+   "ganti": "karena ruangan kadang terisi penuh oleh mahasiswa dan AC-nya tidak berfungsi"
+  },
+  {
+   "id": "AC-4.5",
+   "cari": "yaitu Lab. DSK yang belum memiliki pendingin udara,",
+   "ganti": "yaitu Lab. DSK yang AC-nya tidak berfungsi,"
+  },
+  {
+   "id": "AC-5.2",
+   "cari": "Pengujian dilakukan pada satu ruangan tanpa pendingin udara dengan satu perangkat,",
+   "ganti": "Pengujian dilakukan pada satu ruangan yang AC-nya tidak berfungsi, dengan satu perangkat,"
+  }
+ ]
+}
