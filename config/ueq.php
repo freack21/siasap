@@ -51,6 +51,17 @@ return [
     ],
 
     /**
+     * Heuristik jawaban mencurigakan dari UEQ Handbook (Schrepp, 2023): selisih nilai butir
+     * dalam satu skala lebih dari `range` pada sedikitnya `scales` skala, atau lebih dari
+     * `same_answers` butir dengan nilai yang sama.
+     */
+    'screening' => [
+        'range' => 3,
+        'scales' => 3,
+        'same_answers' => 15,
+    ],
+
+    /**
      * Benchmark UEQ (Schrepp, Hinderks & Thomaschewski, 2017).
      * Batas bawah rata-rata untuk: Excellent, Good, Above Average, Below Average.
      * Di bawah batas keempat = Bad.

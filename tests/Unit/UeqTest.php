@@ -111,4 +111,37 @@ class UeqTest extends TestCase
         $this->expectException(InvalidArgumentException::class);
         Ueq::transform(array_replace(array_fill(1, 26, 4), [5 => 8]));
     }
+
+    public function test_screen_flags_answers_inconsistent_on_three_scales(): void
+    {
+        $answers = $this->bestAnswers();
+        $answers[1] = 1;
+        $answers[2] = 1;
+
+        $twoScales = Ueq::screen($answers);
+        $this->assertSame(2, $twoScales['inconsistent_scales']);
+        $this->assertSame(6, $twoScales['ranges']['Attractiveness']);
+        $this->assertFalse($twoScales['suspicious']);
+
+        $answers[20] = 1;
+        $this->assertTrue(Ueq::screen($answers)['suspicious']);
+    }
+
+    public function test_screen_flags_more_than_fifteen_identical_answers(): void
+    {
+        $answers = array_fill(1, 26, 4);
+        $this->assertSame(26, Ueq::screen($answers)['most_same_answers']);
+        $this->assertTrue(Ueq::screen($answers)['suspicious']);
+
+        $this->assertFalse(Ueq::screen($this->bestAnswers())['suspicious']);
+    }
+
+    public function test_item_means_use_transformed_values(): void
+    {
+        $means = Ueq::itemMeans([$this->bestAnswers(), array_fill(1, 26, 4)]);
+
+        $this->assertSame(1.5, $means[3]);
+        $this->assertSame(1.5, $means[26]);
+        $this->assertNull(Ueq::itemMeans([])[1]);
+    }
 }

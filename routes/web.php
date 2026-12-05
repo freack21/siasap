@@ -2,6 +2,7 @@
 
 use App\Console\Commands\ExportRoomTestCommand;
 use App\Http\Controllers\RoomTestExportController;
+use App\Http\Controllers\UeqResultController;
 use App\Livewire\AirQualityGuide;
 use App\Livewire\DeviceStatus;
 use App\Livewire\RecommendationPage;
@@ -41,3 +42,7 @@ Route::get('/'.config('uji_ruangan.path'), [RoomTestExportController::class, 'in
 Route::get('/'.config('uji_ruangan.path').'/{date}/{file}', [RoomTestExportController::class, 'download'])
     ->where(['date' => '\d{4}-\d{2}-\d{2}', 'file' => implode('|', array_map('preg_quote', ExportRoomTestCommand::FILES))])
     ->name('uji-ruangan.download');
+
+// Hasil kuesioner UEQ untuk peneliti: tidak ditautkan dari menu, alamat diatur HASIL_KUESIONER_PATH.
+Route::get('/'.config('hasil_kuesioner.path'), [UeqResultController::class, 'index'])->name('hasil-kuesioner.index');
+Route::get('/'.config('hasil_kuesioner.path').'/unduh.csv', [UeqResultController::class, 'download'])->name('hasil-kuesioner.download');
