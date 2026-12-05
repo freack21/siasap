@@ -1,0 +1,26 @@
+{
+ "keterangan": "Revisi v18 (masukan evaluator): dugaan penyebab alpha rendah yang dibantah data diganti hasil pemeriksaan pembalikan nilai butir (subbab 4.4; bukti: docs/naskah/terbaru/ueq-bukti-penyaringan.csv), saran 5 (subbab 5.2) disesuaikan, dan langkah ke-7 Tabel 3.1 ditulis sebagai hasil evaluasi, bukan \"tidak diperlukan\".",
+ "revisi": [
+  {
+   "id": "4.4-alpha",
+   "cari": "Kemungkinan penyebabnya adalah sebagian besar responden memberi nilai positif…berada di sebelah kiri.",
+   "ganti": "Pembalikan nilai butir sudah sesuai: rata-rata jawaban mentah pada 13 butir yang kata positifnya berada di sebelah kiri adalah 2,44, sedangkan pada 13 butir lainnya 5,67, dan hanya 7% jawaban pada butir yang kata positifnya di sebelah kiri condong ke sisi negatif. Korelasi setiap butir dengan total skalanya mendekati nol, baik pada butir yang dibalik maupun yang tidak, sehingga rendahnya alpha tidak berasal dari pembalikan nilai. Variasi antarresponden yang kecil (simpangan baku skala 0,45–0,87) dan jumlah responden yang terbatas dapat membuat alpha tidak stabil, tetapi penyebab pastinya tidak dapat dipastikan dari data ini."
+  },
+  {
+   "id": "Tabel-3.1-langkah-7",
+   "cari": "Tidak diperlukan karena seluruh skenario black-box berstatus Valid; hasil sesuai sebagian pada skenario ruangan tertutup dicatat sebagai keterbatasan (subbab 4.5)",
+   "ganti": "Tidak dilakukan. Hasil uji coba dievaluasi pada subbab 4.5: tidak ditemukan kesalahan fungsi (29 skenario black-box Valid), sedangkan hasil sesuai sebagian pada skenario ruangan tertutup berasal dari kondisi pengujian, yaitu CO₂ tidak mencapai ambang Sedang, bukan dari kesalahan aplikasi, sehingga ditindaklanjuti sebagai saran pengujian ulang (subbab 5.2)"
+  },
+  {
+   "id": "Tabel-3.1-langkah-7-status",
+   "cari": "Tidak diperlukan",
+   "ganti": "Tidak dilakukan",
+   "utuh": true
+  },
+  {
+   "id": "5.2-saran-5",
+   "cari": "Evaluasi UEQ berikutnya sebaiknya melibatkan lebih banyak responden dan didahului penjelasan bahwa kata positif pada sebagian butir berada di sebelah kiri, agar konsistensi jawaban meningkat.",
+   "ganti": "Evaluasi UEQ berikutnya sebaiknya melibatkan lebih banyak responden dengan latar yang lebih beragam agar konsistensi jawaban setiap skala dapat diperiksa lebih andal."
+  }
+ ]
+}
