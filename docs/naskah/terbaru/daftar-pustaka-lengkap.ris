@@ -1,0 +1,919 @@
+TY  - RPRT
+ID  - atsdr2011
+AU  - Agency for Toxic Substances and Disease Registry
+PY  - 2011
+TI  - ToxFAQs™ for ammonia
+PB  - U.S. Department of Health and Human Services
+UR  - https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=10&toxid=2
+ER  - 
+
+TY  - CONF
+ID  - anist2025
+AU  - Anist, A
+AU  - A, Mohammed Afrideen Ismail
+AU  - Muralikrishnan, K
+PY  - 2025
+TI  - Design and Implementation of an IoT ‑ Based Air Quality Monitoring and Control System
+T2  - Proceedings of the 1st International Conference on Research and Development in Information, Communication, and Computing Technologies
+VL  - 4
+PB  - SciTePress
+DO  - 10.5220/0013914100004919
+UR  - https://doi.org/10.5220/0013914100004919
+SP  - 413
+EP  - 420
+SN  - 9789897587771
+ER  - 
+
+TY  - JOUR
+ID  - atzori2010
+AU  - Atzori, Luigi
+AU  - Iera, Antonio
+AU  - Morabito, Giacomo
+PY  - 2010
+TI  - The Internet of Things: A survey
+JO  - Computer Networks
+VL  - 54
+IS  - 15
+PB  - Elsevier B.V.
+DO  - 10.1016/j.comnet.2010.05.010
+UR  - https://doi.org/10.1016/j.comnet.2010.05.010
+SP  - 2787
+EP  - 2805
+SN  - 13891286
+ER  - 
+
+TY  - BOOK
+ID  - booch2005
+AU  - Booch, G.
+AU  - Rumbaugh, J.
+AU  - Jacobson, I.
+PY  - 2005
+TI  - The Unified Modeling Language user guide
+PB  - Addison-Wesley
+ET  - 2
+UR  - https://openlibrary.org/books/OL18987288M
+SN  - 9780321267979
+ER  - 
+
+TY  - BOOK
+ID  - borg1983
+AU  - Borg, W. R.
+AU  - Gall, M. D.
+PY  - 1983
+TI  - Educational research: An introduction
+PB  - Longman
+ET  - 4
+UR  - https://archive.org/details/educationalresea0000borg_q0k5
+SN  - 0582282462
+ER  - 
+
+TY  - RPRT
+ID  - bray2017
+A2  - Bray, T.
+PY  - 2017
+DA  - 2017/12//
+TI  - The JavaScript Object Notation (JSON) data interchange format
+PB  - Internet Engineering Task Force
+SN  - RFC 8259
+DO  - 10.17487/RFC8259
+UR  - https://doi.org/10.17487/RFC8259
+ER  - 
+
+TY  - JOUR
+ID  - candra2026
+AU  - Candra, Joni
+AU  - Hazimah
+PY  - 2026
+TI  - IoT-Based Smart Air Quality System : A Real-Time Monitoring Solution for Indoor Air Quality
+JO  - Journal of Computer Networks, Architecture and High Performance Computing
+VL  - 8
+IS  - 1
+DO  - 10.47709/cnahpc.v8i1.7173
+UR  - https://doi.org/10.47709/cnahpc.v8i1.7173
+SP  - 54
+EP  - 65
+ER  - 
+
+TY  - ELEC
+ID  - chartjs2026
+AU  - Chart.js
+PY  - 2026
+TI  - Chart.js documentation
+UR  - https://www.chartjs.org/docs/latest/
+ER  - 
+
+TY  - JOUR
+ID  - chen1976
+AU  - Chen, P. P.-S.
+PY  - 1976
+TI  - The entity-relationship model—toward a unified view of data
+JO  - ACM Transactions on Database Systems
+VL  - 1
+IS  - 1
+DO  - 10.1145/320434.320440
+UR  - https://doi.org/10.1145/320434.320440
+SP  - 9
+EP  - 36
+ER  - 
+
+TY  - JOUR
+ID  - dineshkumar2021
+AU  - Dineshkumar, T.
+AU  - Suresh Babu, V.
+AU  - Partheeban, Pachaivannan
+AU  - Puviarasi, R.
+PY  - 2021
+TI  - Air Quality Monitoring System Based on IoT
+JO  - Journal of Physics: Conference Series
+VL  - 1964
+IS  - 6
+SN  - 062081
+DO  - 10.1088/1742-6596/1964/6/062081
+UR  - https://doi.org/10.1088/1742-6596/1964/6/062081
+SN  - 17426596
+ER  - 
+
+TY  - BOOK
+ID  - elmasri2016
+AU  - Elmasri, R.
+AU  - Navathe, S. B.
+PY  - 2016
+TI  - Fundamentals of database systems
+PB  - Pearson
+ET  - 7
+UR  - https://openlibrary.org/books/OL28023849M
+SN  - 9780133970777
+ER  - 
+
+TY  - JOUR
+ID  - enalwahyudi2025
+AU  - Enal Wahyudi, Abdi
+AU  - Kurniyan Sari, Sri
+AU  - Aziz, Firman
+AU  - Jeffry, Jeffry
+PY  - 2025
+TI  - Implementation of an Internet of Things (IoT)-Based Air Quality Monitoring System for Enhancing Indoor Environments
+JO  - Journal of System and Computer Engineering (JSCE)
+VL  - 6
+IS  - 1
+DO  - 10.61628/jsce.v6i1.1466
+UR  - https://doi.org/10.61628/jsce.v6i1.1466
+SP  - 124
+EP  - 130
+ER  - 
+
+TY  - JOUR
+ID  - fajarb2023
+AU  - Fajar B, Muhammad
+AU  - Lestary, Fitriyanty Dwi
+AU  - Hidayat, Akmal
+AU  - Fadhilatunisa, Della
+AU  - Eka, Azzahra
+PY  - 2023
+TI  - Prototype Sistem Monitoring Pendeteksi dan Penyaringan Udara pada Ruangan Berbasis Internet of Things (IoT)
+JO  - Jurnal MediaTIK
+VL  - 6
+IS  - 2
+DO  - 10.26858/jmtik.v6i2.45943
+UR  - https://doi.org/10.26858/jmtik.v6i2.45943
+SP  - 1
+SN  - 2656-1247
+ER  - 
+
+TY  - JOUR
+ID  - falahuddin2025
+AU  - Falahuddin, Muhamad Anda
+AU  - Ayu, Wirenda Sekar
+AU  - Arman, Muhammad
+AU  - Susilawati
+PY  - 2025
+TI  - Unjuk kerja performa sistem monitoring konsentrasi PM1, PM2.5, PM10, CO dan CO2 di dalam ruangan berbasis Internet of Things (IoT)
+JO  - Scientific Journal of Mechanical Engineering Kinematika
+VL  - 10
+IS  - 2
+DO  - 10.20527/sjmekinematika.v10i2.443
+UR  - https://doi.org/10.20527/sjmekinematika.v10i2.443
+SP  - 251
+EP  - 264
+SN  - 2655-9048
+ER  - 
+
+TY  - THES
+ID  - fielding2000
+AU  - Fielding, R. T.
+PY  - 2000
+TI  - Architectural styles and the design of network-based software architectures
+PB  - University of California, Irvine
+M3  - Disertasi doktoral
+UR  - https://ics.uci.edu/~fielding/pubs/dissertation/top.htm
+ER  - 
+
+TY  - RPRT
+ID  - fielding2022
+A2  - Fielding, R. T.
+A2  - Nottingham, M.
+A2  - Reschke, J.
+PY  - 2022
+DA  - 2022/06//
+TI  - HTTP semantics
+PB  - Internet Engineering Task Force
+SN  - RFC 9110
+DO  - 10.17487/RFC9110
+UR  - https://doi.org/10.17487/RFC9110
+ER  - 
+
+TY  - JOUR
+ID  - fikri2025
+AU  - Fikri, Ahmad
+AU  - Ridwan, Mohammad
+AU  - Agustine, Dine
+PY  - 2025
+TI  - Implementation Of Internet Of Things (IOT) In Air Quality Monitoring (AQI)
+JO  - Jurnal Ilmiah Sistem Informasi dan Ilmu Komputer
+VL  - 5
+IS  - 2
+DO  - 10.55606/juisik.v5i2.1326
+UR  - https://doi.org/10.55606/juisik.v5i2.1326
+SP  - 424
+EP  - 443
+ER  - 
+
+TY  - JOUR
+ID  - gunawan2023
+AU  - Gunawan, Agus
+AU  - Gunadi, I Gede Aris
+AU  - Dewi, Luh Joni Erawati
+PY  - 2023
+TI  - Development of a Web-Based Dashboard System for Monitoring Study Programme Accreditation Instruments
+JO  - Sinkron: Jurnal dan Penelitian Teknik Informatika
+VL  - 8
+IS  - 3
+DO  - 10.33395/sinkron.v8i3.12799
+UR  - https://doi.org/10.33395/sinkron.v8i3.12799
+SP  - 1917
+EP  - 1931
+SN  - 2541-044X
+ER  - 
+
+TY  - JOUR
+ID  - hariyanti2011
+AU  - Hariyanti, Eva
+AU  - Werdiningsih, Indah
+AU  - Surendro, Kridanto
+PY  - 2011
+TI  - Model Pengembangan Dashboard Untuk Monitoring Dan Evaluasi Kinerja Perguruan Tinggi
+JO  - JUTI: Jurnal Ilmiah Teknologi Informasi
+VL  - 9
+IS  - 1
+DO  - 10.12962/j24068535.v9i1.a63
+UR  - https://doi.org/10.12962/j24068535.v9i1.a63
+SP  - 13
+EP  - 20
+SN  - 1412-6389
+ER  - 
+
+TY  - JOUR
+ID  - haryanto2024
+AU  - Haryanto
+AU  - Rahmadani, Mochamad Rafli
+AU  - Purnamasari, Dian Neipa
+AU  - Saputro, Adi Kurniawan
+AU  - Ulum, Miftachul
+AU  - Rahmawati, Diana
+PY  - 2024
+TI  - IoT-Based Air Quality Monitoring System Using Rule-Based Method in Pertamina Green Village
+JO  - Journal of Intelligent System and Telecommunication
+VL  - 1
+IS  - 1
+DO  - 10.26740/jistel.v1n1.p51-62
+UR  - https://doi.org/10.26740/jistel.v1n1.p51-62
+SP  - 51
+EP  - 62
+ER  - 
+
+TY  - JOUR
+ID  - hayesroth1985
+AU  - Hayes-Roth, F.
+PY  - 1985
+TI  - Rule-based systems
+JO  - Communications of the ACM
+VL  - 28
+IS  - 9
+DO  - 10.1145/4284.4286
+UR  - https://doi.org/10.1145/4284.4286
+SP  - 921
+EP  - 932
+ER  - 
+
+TY  - BOOK
+ID  - hoffer2016
+AU  - Hoffer, J. A.
+AU  - Ramesh, V.
+AU  - Topi, H.
+PY  - 2016
+TI  - Modern database management
+PB  - Pearson
+ET  - 12
+UR  - https://openlibrary.org/books/OL28422980M
+SN  - 9780133544619
+ER  - 
+
+TY  - RPRT
+ID  - iso1985
+AU  - International Organization for Standardization
+PY  - 1985
+TI  - Information processing — Documentation symbols and conventions for data, program and system flowcharts, program network charts and system resources charts
+SN  - ISO 5807:1985
+UR  - https://www.iso.org/standard/11955.html
+ER  - 
+
+TY  - JOUR
+ID  - kafidhah2026
+AU  - Kafidhah, Khamalatul
+AU  - Alamin, Mochammad Machlul
+AU  - Maulana, Achmad Ardhi
+AU  - Al Uthaimin, Muhammad Murtafi
+AU  - Nabilla, Saniya Nahda
+PY  - 2026
+TI  - Article Implementation of the Waterfall Model in the Design and Development of a Web-Based Cashier Information System
+JO  - Journal of Informatics, Game Engineering, and Networking
+VL  - 1
+IS  - 1
+DO  - 10.55732/40sz5917
+UR  - https://doi.org/10.55732/40sz5917
+SP  - 11
+EP  - 22
+ER  - 
+
+TY  - JOUR
+ID  - kamran2024
+AU  - Kamran, Muhammad
+AU  - Salahuddin, Humayun
+AU  - Kashif, Ismail
+AU  - Bashir, Umair
+AU  - Danish, Afraz
+AU  - Rehman, Attique Ur
+PY  - 2024
+DA  - 2024/06/01/
+TI  - Air Quality and Carbon Monoxide Monitoring Using IOT-based System
+JO  - Journal of Computing & Biomedical Informatics
+VL  - 7
+IS  - 01
+UR  - https://jcbi.org/index.php/Main/article/view/313
+SP  - 476
+EP  - 483
+ER  - 
+
+TY  - STAT
+ID  - kemenkes2023
+AU  - Kementerian Kesehatan Republik Indonesia
+PY  - 2023
+TI  - Peraturan Menteri Kesehatan Republik Indonesia Nomor 2 Tahun 2023 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 66 Tahun 2014 tentang Kesehatan Lingkungan
+T2  - Berita Negara Republik Indonesia Tahun 2023 Nomor 55
+UR  - https://jdih.kemkes.go.id/storage/documents/pdfs/2023permenkes002.pdf
+ER  - 
+
+TY  - JOUR
+ID  - khoeriahutami2025
+AU  - Khoeriah Utami, Bunga
+AU  - Rizqi Fajri, Muhammad
+AU  - Johan
+AU  - Dwi Chaerani, Annisya
+PY  - 2025
+DA  - 2025/11/19/
+TI  - Sistem Internet of Things (IoT) untuk pemantauan kualitas udara dalam ruangan
+JO  - Jurnal Sains dan Teknologi
+VL  - 2
+IS  - 2
+PB  - Global Scients Publisher
+UR  - https://jurnal.globalscients.com/index.php/jsit/article/view/774
+SP  - 25
+EP  - 29
+SN  - 3063-9980
+ER  - 
+
+TY  - ELEC
+ID  - laravel2026
+AU  - Laravel
+PY  - 2026
+TI  - Laravel documentation
+UR  - https://laravel.com/docs/13.x
+ER  - 
+
+TY  - CONF
+ID  - laugwitz2008
+AU  - Laugwitz, B.
+AU  - Held, T.
+AU  - Schrepp, M.
+A2  - Holzinger, A.
+PY  - 2008
+TI  - Construction and evaluation of a user experience questionnaire
+T2  - HCI and usability for education and work: USAB 2008
+T3  - Lecture Notes in Computer Science
+VL  - 5298
+PB  - Springer
+DO  - 10.1007/978-3-540-89350-9_6
+UR  - https://doi.org/10.1007/978-3-540-89350-9_6
+SP  - 63
+EP  - 76
+ER  - 
+
+TY  - JOUR
+ID  - lestari2025
+AU  - Lestari
+AU  - Winarti, Dwi
+AU  - Asril
+PY  - 2025
+TI  - Sistem monitoring dan deteksi kebocoran gas LPG berbasis IoT dengan notifikasi real-time
+JO  - JEKIN - Jurnal Teknik Informatika
+VL  - 5
+IS  - 3
+DO  - 10.58794/jekin.v5i3.1644
+UR  - https://doi.org/10.58794/jekin.v5i3.1644
+SP  - 1072
+EP  - 1080
+ER  - 
+
+TY  - ELEC
+ID  - livewire2026
+AU  - Livewire
+PY  - 2026
+TI  - Livewire documentation
+UR  - https://livewire.laravel.com/docs/4.x
+ER  - 
+
+TY  - JOUR
+ID  - maukar2023
+AU  - Maukar, Anastasia Lidya
+AU  - Kesuma, Dewa Anggara
+AU  - Widodo, Anang Aris
+PY  - 2023
+TI  - Application of Waterfall-System Development Life Cycle Methodology for Designing Purchase Order Material Control System
+JO  - Inform: Jurnal Ilmiah Bidang Teknologi Informasi dan Komunikasi
+VL  - 8
+IS  - 2
+DO  - 10.25139/inform.v8i2.5138
+UR  - https://doi.org/10.25139/inform.v8i2.5138
+SP  - 102
+EP  - 110
+SN  - 2502-3470
+ER  - 
+
+TY  - BOOK
+ID  - montgomery2014
+AU  - Montgomery, D. C.
+AU  - Runger, G. C.
+PY  - 2014
+TI  - Applied statistics and probability for engineers
+PB  - John Wiley & Sons
+ET  - 6
+UR  - https://openlibrary.org/books/OL28298314M
+SN  - 9781118539712
+ER  - 
+
+TY  - RPRT
+ID  - pololu_mq2_tt
+PY  - 0
+TI  - MQ-2 semiconductor sensor for combustible gas
+PB  - Pololu
+M3  - Lembar data
+UR  - https://www.pololu.com/file/0J309/MQ2.pdf
+ER  - 
+
+TY  - BOOK
+ID  - myers2012
+AU  - Myers, G. J.
+AU  - Sandler, C.
+AU  - Badgett, T.
+PY  - 2012
+TI  - The art of software testing
+PB  - John Wiley & Sons
+ET  - 3
+UR  - https://openlibrary.org/books/OL25220310M
+SN  - 9781118031964
+ER  - 
+
+TY  - JOUR
+ID  - nazli2024
+AU  - Nazli, Siti Nurshahida
+AU  - Vilcins, Dwan
+AU  - Sly, Peter D.
+AU  - Razak, Azli Abd
+AU  - Sabri, Nurhidayah
+AU  - Ibrahim, Tengku Nilam Baizura Tengku
+PY  - 2024
+TI  - Indoor Air Quality : Bibliometric Analysis of the Published Literature Between 2018 and 2023
+JO  - Environmental Quality Management
+VL  - 34
+IS  - 1
+SN  - e22297
+DO  - 10.1002/tqem.22297
+UR  - https://doi.org/10.1002/tqem.22297
+ER  - 
+
+TY  - RPRT
+ID  - omg2017
+AU  - Object Management Group
+PY  - 2017
+DA  - 2017/12//
+TI  - OMG Unified Modeling Language (OMG UML)
+SN  - formal/17-12-05
+UR  - https://www.omg.org/spec/UML/2.5.1
+ER  - 
+
+TY  - ELEC
+ID  - oracle2026
+AU  - Oracle Corporation
+PY  - 2026
+TI  - MySQL 8.4 reference manual
+UR  - https://dev.mysql.com/doc/refman/8.4/en/
+ER  - 
+
+TY  - JOUR
+ID  - pedregosa2011
+AU  - Pedregosa, Fabian
+AU  - Varoquaux, Gaël
+AU  - Gramfort, Alexandre
+AU  - Michel, Vincent
+AU  - Thirion, Bertrand
+AU  - Grisel, Olivier
+AU  - Blondel, Mathieu
+AU  - Prettenhofer, Peter
+AU  - Weiss, Ron
+AU  - Dubourg, Vincent
+AU  - Vanderplas, Jake
+AU  - Passos, Alexandre
+AU  - Cournapeau, David
+AU  - Brucher, Matthieu
+AU  - Perrot, Matthieu
+AU  - Duchesnay, Édouard
+PY  - 2011
+TI  - Scikit-learn : Machine Learning in Python
+JO  - Journal of Machine Learning Research
+VL  - 12
+IS  - 85
+UR  - https://jmlr.org/papers/v12/pedregosa11a.html
+SP  - 2825
+EP  - 2830
+ER  - 
+
+TY  - JOUR
+ID  - persily2017
+AU  - Persily, A.
+AU  - de Jonge, L.
+PY  - 2017
+TI  - Carbon dioxide generation rates for building occupants
+JO  - Indoor Air
+VL  - 27
+IS  - 5
+DO  - 10.1111/ina.12383
+UR  - https://doi.org/10.1111/ina.12383
+SP  - 868
+EP  - 879
+ER  - 
+
+TY  - JOUR
+ID  - prajapati2023
+AU  - Prajapati, Kaushal
+AU  - Patel, Het
+AU  - Yadav, Chandan
+AU  - Shah, Darshil
+AU  - Gandhi, Shriji
+PY  - 2023
+TI  - Advanced air pollution monitoring system with real-time data acquisition
+JO  - International Journal of Engineering Research & Technology (IJERT)
+VL  - 12
+IS  - 8
+DO  - 10.5281/zenodo.18280469
+UR  - https://www.ijert.org/advanced-air-pollution-monitoring-system-with-real-time-data-acquisition
+SP  - 2
+EP  - 6
+ER  - 
+
+TY  - JOUR
+ID  - pratrian2026
+AU  - Pratrian, Yoga
+AU  - Hendriyan, Yayan
+AU  - Kahfi, Ahmad Hafidzul
+PY  - 2026
+TI  - Development of Web and Mobile Health Services Information System Using Waterfall Method
+JO  - Computer Science (CO-SCIENCE)
+VL  - 6
+IS  - 1
+DO  - 10.31294/co-science.v6i1.10072
+UR  - https://doi.org/10.31294/co-science.v6i1.10072
+SP  - 39
+EP  - 47
+ER  - 
+
+TY  - BOOK
+ID  - pressman2020
+AU  - Pressman, R. S.
+AU  - Maxim, B. R.
+PY  - 2020
+TI  - Software engineering: A practitioner's approach
+PB  - McGraw-Hill Education
+ET  - 9
+UR  - https://openlibrary.org/books/OL28345690M
+SN  - 9781259872976
+ER  - 
+
+TY  - JOUR
+ID  - putriadisti2025
+AU  - Putri Adisti, Kirana
+AU  - Nugraha, Isna
+PY  - 2025
+TI  - Implementasi Sistem Dashboard Untuk Visualisasi Data Monitoring Penagihan Dengan Menggunakan Google Looker Studio
+JO  - JATI (Jurnal Mahasiswa Teknik Informatika)
+VL  - 9
+IS  - 2
+DO  - 10.36040/jati.v9i2.12744
+UR  - https://doi.org/10.36040/jati.v9i2.12744
+SP  - 1854
+EP  - 1861
+ER  - 
+
+TY  - JOUR
+ID  - rivangga2024
+AU  - Rivangga, Satya
+AU  - Yanuarti, Rosita
+AU  - Nilogiri, Agung
+PY  - 2024
+TI  - Implementasi cloud computing pada prediksi tingkat kualitas udara berbasis Internet of Things
+JO  - JUSTINDO (Jurnal Sistem dan Teknologi Informasi Indonesia)
+VL  - 9
+IS  - 2
+DO  - 10.32528/justindo.v9i2.1574
+UR  - https://doi.org/10.32528/justindo.v9i2.1574
+SP  - 77
+EP  - 86
+ER  - 
+
+TY  - JOUR
+ID  - rohim2025
+AU  - Rohim, Sigid Nur
+AU  - Saputro, Uyock Anggoro
+PY  - 2025
+TI  - Design of an IoT-Based Air Quality System with Web Integration in a Palm Oil Mill Environment
+JO  - Journal of Applied Informatics and Computing
+VL  - 9
+IS  - 4
+DO  - 10.30871/jaic.v9i4.9876
+UR  - https://doi.org/10.30871/jaic.v9i4.9876
+SP  - 1760
+EP  - 1769
+ER  - 
+
+TY  - BOOK
+ID  - rosa2018
+AU  - Rosa, A. S.
+AU  - Shalahuddin, M.
+PY  - 2018
+TI  - Rekayasa perangkat lunak terstruktur dan berorientasi objek
+PB  - Informatika
+ET  - Ed. revisi
+UR  - https://www.gramedia.com/products/rekayasa-perangkat-lunak-edisi-revisi
+SN  - 9786026232656
+ER  - 
+
+TY  - CONF
+ID  - royce1970
+AU  - Royce, W. W.
+PY  - 1970
+DA  - 1970/08//
+TI  - Managing the development of large software systems
+T2  - Proceedings of IEEE WESCON
+VL  - 26
+UR  - https://www.praxisframework.org/files/royce1970.pdf
+SP  - 1
+EP  - 9
+ER  - 
+
+TY  - JOUR
+ID  - santoso2016
+AU  - Santoso, H. B.
+AU  - Schrepp, M.
+AU  - Isal, R. Y. K.
+AU  - Utomo, A. Y.
+AU  - Priyogi, B.
+PY  - 2016
+TI  - Measuring user experience of the student-centered e-learning environment
+JO  - The Journal of Educators Online
+VL  - 13
+IS  - 1
+DO  - 10.9743/jeo.2016.1.5
+UR  - https://doi.org/10.9743/jeo.2016.1.5
+SP  - 58
+EP  - 79
+ER  - 
+
+TY  - RPRT
+ID  - schrepp2023
+AU  - Schrepp, M.
+PY  - 2023
+DA  - 2023/09//
+TI  - User Experience Questionnaire handbook
+UR  - https://www.ueq-online.org/Material/Handbook.pdf
+ER  - 
+
+TY  - JOUR
+ID  - schrepp2017
+AU  - Schrepp, M.
+AU  - Hinderks, A.
+AU  - Thomaschewski, J.
+PY  - 2017
+TI  - Construction of a benchmark for the User Experience Questionnaire (UEQ)
+JO  - International Journal of Interactive Multimedia and Artificial Intelligence
+VL  - 4
+IS  - 4
+DO  - 10.9781/ijimai.2017.445
+UR  - https://doi.org/10.9781/ijimai.2017.445
+SP  - 40
+EP  - 44
+ER  - 
+
+TY  - JOUR
+ID  - shinde2017
+AU  - Shinde, Snehal R.
+AU  - Karode, A. H.
+AU  - Suralkar, S. R.
+PY  - 2017
+DA  - 2017/04/21/
+TI  - Review on IoT based environment monitoring system
+JO  - International Journal of Electronics and Communication Engineering and Technology (IJECET)
+VL  - 8
+IS  - 2
+UR  - https://iaeme.com/Home/article_id/IJECET_08_02_014
+SP  - 103
+EP  - 108
+ER  - 
+
+TY  - JOUR
+ID  - solihat2026
+AU  - Solihat, Sophia Maratu
+AU  - Salsabila, Salwa
+AU  - Susilawati
+PY  - 2026
+TI  - Sistem pemantauan kualitas udara berbasis ESP32 menggunakan sensor gas MQ-135 dan MQ-2
+JO  - Jurnal Informatika dan Teknik Elektro Terapan
+VL  - 14
+IS  - 1
+DO  - 10.23960/jitet.v14i1.5568
+UR  - https://doi.org/10.23960/jitet.v14i1.5568
+SP  - 1592
+EP  - 1599
+ER  - 
+
+TY  - BOOK
+ID  - sommerville2016
+AU  - Sommerville, I.
+PY  - 2016
+TI  - Software engineering
+PB  - Pearson
+ET  - 10
+UR  - https://openlibrary.org/books/OL28179584M
+SN  - 9780133943030
+ER  - 
+
+TY  - BOOK
+ID  - sugiyono2019
+AU  - Sugiyono
+PY  - 2019
+TI  - Metode penelitian kuantitatif, kualitatif, dan R&D
+PB  - Alfabeta
+UR  - https://inlislite.ipdn.ac.id/opac/detail-opac?id=2980
+SN  - 9786022895336
+ER  - 
+
+TY  - JOUR
+ID  - sung2021
+AU  - Sung, Wen Tsai
+AU  - Hsiao, Sung Jung
+PY  - 2021
+TI  - Building an indoor air quality monitoring system based on the architecture of the Internet of Things
+JO  - EURASIP Journal on Wireless Communications and Networking
+VL  - 2021
+IS  - 1
+PB  - Springer International Publishing
+SN  - 153
+DO  - 10.1186/s13638-021-02030-1
+UR  - https://doi.org/10.1186/s13638-021-02030-1
+SN  - 16871499
+ER  - 
+
+TY  - ELEC
+ID  - tailwindlabs2026
+AU  - Tailwind Labs
+PY  - 2026
+TI  - Tailwind CSS documentation
+UR  - https://tailwindcss.com/docs
+ER  - 
+
+TY  - JOUR
+ID  - truong2021
+AU  - Truong, Tuyen Phong
+AU  - Nguyen, Duy Thanh
+AU  - Truong, Phong Vu
+PY  - 2021
+TI  - Design and deployment of an IoT-based air quality monitoring system
+JO  - International Journal of Environmental Science and Development
+VL  - 12
+IS  - 3
+DO  - 10.18178/IJESD.2021.12.5.1331
+UR  - https://doi.org/10.18178/IJESD.2021.12.5.1331
+SP  - 139
+EP  - 145
+SN  - 20100264
+ER  - 
+
+TY  - ELEC
+ID  - epa2024
+AU  - U.S. Environmental Protection Agency
+PY  - 2024
+TI  - Appendix G to Part 58: Uniform Air Quality Index (AQI) and Daily Reporting
+UR  - https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-58/appendix-Appendix%20G%20to%20Part%2058
+ER  - 
+
+TY  - ELEC
+ID  - epa2026a
+AU  - U.S. Environmental Protection Agency
+PY  - 2026
+DA  - 2026/07//
+TI  - Carbon monoxide's impact on indoor air quality
+UR  - https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality
+ER  - 
+
+TY  - ELEC
+ID  - epa2026b
+AU  - U.S. Environmental Protection Agency
+PY  - 2026
+DA  - 2026/08//
+TI  - Improving indoor air quality
+UR  - https://www.epa.gov/indoor-air-quality-iaq/improving-indoor-air-quality
+ER  - 
+
+TY  - RPRT
+ID  - epa2026c
+AU  - U.S. Environmental Protection Agency
+PY  - 2026
+TI  - Technical assistance document for the reporting of daily air quality – the Air Quality Index (AQI)
+PB  - Office of Air Quality Planning and Standards
+SN  - EPA-403/B-26-003
+UR  - https://document.airnow.gov/technical-assistance-document-for-the-reporting-of-daily-air-quailty.pdf
+ER  - 
+
+TY  - JOUR
+ID  - ullo2020
+AU  - Ullo, Silvia Liberata
+AU  - Sinha, G. R.
+PY  - 2020
+TI  - Advances in Smart Environment Monitoring Systems Using IoT and Sensors
+JO  - Sensors
+VL  - 20
+IS  - 11
+SN  - 3113
+DO  - 10.3390/s20113113
+UR  - https://doi.org/10.3390/s20113113
+ER  - 
+
+TY  - JOUR
+ID  - wibowo2024
+AU  - Wibowo, Hendri Hananta Wahyu
+AU  - Zulkhairi
+AU  - Kurniasari, Lilis
+PY  - 2024
+TI  - Monitoring Kualitas Udara dan Emisi Asap dengan The Internet of Things ( IoT ) pada Halte Bus di Wilayah Perkotaan Menggunakan Sensor MQ-135 dan MQ-2
+JO  - Jurnal Elektro dan Telekomunikasi Terapan
+VL  - 11
+IS  - 1
+DO  - 10.25124/jett.v11i1.7569
+UR  - https://doi.org/10.25124/jett.v11i1.7569
+SP  - 45
+EP  - 50
+ER  - 
+
+TY  - ELEC
+ID  - who2026
+AU  - World Health Organization
+PY  - 2026
+TI  - Exposure & health impacts of air pollution
+UR  - https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/exposure-air-pollution
+ER  - 
+
+TY  - RPRT
+ID  - winsen2015a
+AU  - Zhengzhou Winsen Electronics Technology
+PY  - 2015
+TI  - Air quality gas sensor (Model: MQ135) manual
+M3  - Lembar data
+UR  - https://www.winsen-sensor.com/d/files/PDF/Semiconductor%20Gas%20Sensor/MQ135%20(Ver1.4)%20-%20Manual.pdf
+ER  - 
+
+TY  - RPRT
+ID  - winsen2015b
+AU  - Zhengzhou Winsen Electronics Technology
+PY  - 2015
+TI  - Smoke sensor (Model: MQ-2) manual
+M3  - Lembar data
+UR  - https://www.winsen-sensor.com/d/files/semiconductor/mq-2.pdf
+ER  - 
