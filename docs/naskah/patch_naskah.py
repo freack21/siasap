@@ -4091,6 +4091,11 @@ def mendeley_citations(body: etree._Element, config: dict, styles: StyleBook, se
     lines = [f"  {name}: {count}" for name, count in counts.items()]
     if keep_existing:
         lines.append("  field sitasi lama dan daftar pustaka dipertahankan (--pertahankan-sitasi)")
+        for work in ordered:
+            if work.new:
+                lines.append(f"  karya baru tanpa tautan Mendeley (impor RIS/BibTeX): {work.item.get('id')}")
+        session.cited_works = ordered
+        session.library_config = config
         return lines
     result = rebuild_bibliography(body, ordered, config, styles, session)
     if result is None:
@@ -4132,9 +4137,9 @@ PLAIN_CITATION_RE = re.compile(
 # ---------------------------------------------------------------------------
 
 RIS_TYPES = {"article-journal": "JOUR", "paper-conference": "CONF", "chapter": "CHAP", "report": "RPRT",
-             "webpage": "ELEC", "book": "BOOK", "thesis": "THES"}
+             "webpage": "ELEC", "book": "BOOK", "thesis": "THES", "legislation": "STAT"}
 BIBTEX_TYPES = {"article-journal": "article", "paper-conference": "inproceedings", "chapter": "incollection",
-                "report": "techreport", "webpage": "misc", "book": "book", "thesis": "phdthesis"}
+                "report": "techreport", "webpage": "misc", "book": "book", "thesis": "phdthesis", "legislation": "misc"}
 
 
 def export_ris(works: list[Work]) -> str:
