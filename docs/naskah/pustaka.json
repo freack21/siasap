@@ -1895,6 +1895,34 @@
         "edition": "6",
         "publisher": "John Wiley & Sons"
       }
+    },
+    {
+      "id": "kemenkes2023_pmk2",
+      "alias": [
+        "Kementerian Kesehatan Republik Indonesia",
+        "Kemenkes"
+      ],
+      "keterangan": "Subbab 2.10, 2.11, 3.3, 3.10.1: SBMKL udara dalam ruang (Tabel 13 Lampiran, hlm. 42-43), persyaratan kesehatan udara dalam ruang (hlm. 49), pencegahan pencemar kimia dan KIE (hlm. 89-90).",
+      "bukti": "https://jdih.kemkes.go.id/storage/documents/pdfs/2023permenkes002.pdf (ditetapkan 4 Januari 2023, diundangkan 12 Januari 2023, BN 2023 No. 55; mencabut Permenkes 1077/2011)",
+      "itemData": {
+        "type": "legislation",
+        "author": [
+          {
+            "family": "Kementerian Kesehatan Republik Indonesia",
+            "given": ""
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        },
+        "title": "Peraturan Menteri Kesehatan Republik Indonesia Nomor 2 Tahun 2023 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 66 Tahun 2014 tentang Kesehatan Lingkungan",
+        "container-title": "Berita Negara Republik Indonesia Tahun 2023 Nomor 55",
+        "URL": "https://jdih.kemkes.go.id/storage/documents/pdfs/2023permenkes002.pdf"
+      }
     }
   ]
 }
