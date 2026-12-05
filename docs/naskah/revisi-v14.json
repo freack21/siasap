@@ -1,0 +1,262 @@
+{
+ "keterangan": "Revisi v14 (prioritas audit bimbingan): Tabel 2.2 perbandingan penelitian terdahulu (fokus, metode, kelebihan, kekurangan, kaitan); pembanding Permenkes Nomor 2 Tahun 2023 untuk ambang kategori (2.10) dan rekomendasi (2.11, 3.10.1); alasan konfigurasi sensor dari sisi aplikasi (3.3); Tabel 3.1 penerapan langkah R&D Sugiyono (2019) dan batas penelitian (3.1); tahap pemeliharaan diperjelas (3.5).",
+ "revisi": [
+  {
+   "id": "P7-tabel",
+   "cari": "Penelitian terdahulu pada Tabel 2.1 dipilih karena berkaitan dengan metode dan teknik",
+   "sebelum": true,
+   "sisip_paragraf": [
+    "Perbandingan fokus, metode, kelebihan, kekurangan, dan kaitan setiap penelitian terdahulu dengan penelitian ini dirangkum pada Tabel 2.2.",
+    {
+     "teks": "Tabel 2.2 Perbandingan Penelitian Terdahulu dengan Penelitian Ini",
+     "gaya": "Heading4"
+    },
+    {
+     "tabel": [
+      [
+       "No",
+       "Peneliti",
+       "Fokus dan Metode",
+       "Kelebihan",
+       "Kekurangan",
+       "Kaitan dengan Penelitian Ini"
+      ],
+      [
+       "1",
+       "Fikri et al. (2025)",
+       "Monitoring IoT dengan sensor gas dan partikel debu; data dikirim ke server dan ditampilkan sebagai grafik web",
+       "Memantau gas dan partikel debu secara real-time melalui web",
+       "Belum menyajikan saran tindakan preventif sesuai kategori kondisi udara",
+       "Acuan alur pengiriman dan penyajian data real-time"
+      ],
+      [
+       "2",
+       "Khoeriah Utami et al. (2025)",
+       "IoT terintegrasi aplikasi web; data berkala disimpan di basis data dan ditampilkan sebagai nilai dan grafik historis",
+       "Data dapat diakses dari jarak jauh dan riwayatnya tersimpan",
+       "Informasi masih berupa nilai parameter dan grafik, belum diterjemahkan menjadi kategori yang mudah dipahami pengguna awam",
+       "Acuan penyimpanan data dan halaman Riwayat; penelitian ini menambahkan kategori setiap gas dan keseluruhan"
+      ],
+      [
+       "3",
+       "Rivangga et al. (2024)",
+       "Prediksi kualitas udara dari data historis sensor IoT dengan cloud computing",
+       "Memanfaatkan data historis untuk informasi prediktif",
+       "Berfokus pada prediksi, bukan penyajian kondisi terkini kepada pengguna",
+       "Pembanding; penelitian ini tidak melakukan prediksi dan hanya menyajikan kondisi terkini"
+      ],
+      [
+       "4",
+       "Sung dan Hsiao (2021)",
+       "Sistem pemantauan kualitas udara dalam ruangan berbasis arsitektur IoT dengan dashboard web",
+       "Grafik dan indikator visual memudahkan pemantauan dibandingkan data mentah",
+       "Penyajian berfokus pada visualisasi data sensor, belum disertai saran tindakan preventif",
+       "Acuan penyajian data melalui dashboard dan indikator visual"
+      ],
+      [
+       "5",
+       "Candra dan Hazimah (2026)",
+       "Pemantauan kualitas udara dalam ruangan berbasis IoT dengan beberapa sensor dan tampilan real-time",
+       "Informasi kondisi udara ruangan tersedia secara langsung",
+       "Belum menampilkan gas penyebab utama dan saran tindakan preventif",
+       "Acuan penyajian real-time; penelitian ini menambahkan kategori setiap gas, penyebab utama, dan saran tindakan"
+      ],
+      [
+       "6",
+       "Wahyudi et al. (2025)",
+       "Monitoring IoT untuk suhu, kelembapan, dan gas; data disimpan di basis data dan ditampilkan di aplikasi monitoring",
+       "Parameter yang dipantau beragam, termasuk suhu dan kelembapan",
+       "Belum menyertakan saran tindakan preventif sesuai kondisi udara",
+       "Arsitektur sensor, server, basis data, dan aplikasi sejalan dengan penelitian ini"
+      ],
+      [
+       "7",
+       "Kamran et al. (2024)",
+       "Pemantauan CO, CO₂, suhu, dan kelembapan berbasis IoT",
+       "Memantau CO dan CO₂ secara berkelanjutan",
+       "Informasi berupa tingkat polusi, belum disertai saran tindakan preventif",
+       "CO dan CO₂ sejalan dengan dua dari empat gas yang dipantau penelitian ini"
+      ],
+      [
+       "8",
+       "Rohim dan Saputro (2025)",
+       "Pemantauan kualitas udara berbasis IoT dan dashboard web di lingkungan pabrik kelapa sawit",
+       "Diterapkan pada lingkungan nyata dengan dashboard berbasis web",
+       "Konteksnya lingkungan industri, bukan ruang belajar mengajar",
+       "Acuan dashboard web; penelitian ini menerapkannya pada ruang belajar mengajar"
+      ],
+      [
+       "9",
+       "Haryanto et al. (2024)",
+       "Monitoring IoT dengan metode rule-based untuk menentukan kategori kualitas udara",
+       "Kategori ditentukan secara sistematis dengan aturan yang jelas",
+       "Aturan dipakai untuk menentukan kategori, belum untuk memilih saran tindakan",
+       "Acuan teknik klasifikasi berbasis aturan; penelitian ini memakai aturan untuk kategori dan saran tindakan"
+      ],
+      [
+       "10",
+       "Prajapati et al. (2023)",
+       "Pemantauan polusi udara berbasis IoT dengan sensor gas, suhu, dan kelembapan",
+       "Parameter yang dipantau beragam dan data tersaji secara real-time",
+       "Belum menyertakan kategori setiap gas dan saran tindakan preventif",
+       "Mendukung pemakaian perangkat IoT sebagai sumber data pemantauan"
+      ],
+      [
+       "11",
+       "Wibowo et al. (2024)",
+       "Pemantauan kualitas udara dan emisi asap di halte bus dengan sensor MQ-135 dan MQ-2",
+       "Memakai sensor yang sama dan menunjukkan bahwa indikator sensor gas efektif untuk memantau perubahan kondisi udara",
+       "Akurasi absolut terbatas dan belum menyediakan rekomendasi tindakan preventif berbasis aturan",
+       "Acuan pemakaian MQ-135 dan MQ-2 sebagai indikator relatif kondisi udara"
+      ]
+     ],
+     "seperti": "Tabel 2.1 Penelitian Terdahulu",
+     "lebar": [
+      0.6,
+      2.0,
+      3.0,
+      2.6,
+      2.8,
+      3.0
+     ],
+     "rata_sel": "kiri"
+    }
+   ],
+   "ganti": "Penelitian terdahulu pada Tabel 2.1 dipilih karena berkaitan dengan metode dan teknik"
+  },
+  {
+   "id": "P2-2.10",
+   "cari": "Perlu ditegaskan bahwa kategori kualitas udara pada penelitian ini merupakan kategori hasil pengolahan",
+   "sisip_paragraf": [
+    "Di Indonesia, standar baku mutu kesehatan lingkungan untuk udara dalam ruang di permukiman, tempat rekreasi, serta tempat dan fasilitas umum diatur dalam Peraturan Menteri Kesehatan Nomor 2 Tahun 2023. Untuk gas yang juga dipantau dalam penelitian ini, peraturan tersebut menetapkan batas karbon monoksida (CO) sebesar 9 ppm dan karbon dioksida (CO₂) sebesar 1.000 ppm, keduanya sebagai rata-rata pengukuran 8 jam dengan gas analyzer, sedangkan amonia (NH₃) dan hidrogen (H₂) tidak diberi nilai baku mutu udara dalam ruang. Untuk amonia, peraturan yang sama hanya mensyaratkan udara dalam ruang terbebas dari bau tidak sedap, terutama dari H₂S dan amoniak (Kementerian Kesehatan Republik Indonesia, 2023).",
+    "Nilai baku mutu tersebut tidak dapat dibandingkan langsung dengan nilai ppm pada aplikasi ini. Baku mutu berlaku untuk konsentrasi absolut yang diukur dengan alat terkalibrasi dan dirata-ratakan selama 8 jam, sedangkan nilai yang diterima aplikasi adalah indikator relatif terhadap kondisi udara saat perangkat dinyalakan yang dibaca setiap 5 detik oleh sensor MQ yang tidak selektif terhadap satu jenis gas (subbab 2.5). Karena itu, penelitian ini memakai ambang dari Solihat et al. (2026), yang disusun untuk konfigurasi sensor MQ-135 dan MQ-2 serta rumus konversi yang sama dengan perangkat IoT yang digunakan, sebagai acuan kategori aplikasi. Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 dipakai sebagai acuan bahwa CO₂, CO, amonia, dan asap memang merupakan aspek kesehatan udara dalam ruang yang perlu diperhatikan, bukan sebagai ambang kategori aplikasi."
+   ],
+   "ganti": "Perlu ditegaskan bahwa kategori kualitas udara pada penelitian ini merupakan kategori hasil pengolahan"
+  },
+  {
+   "id": "P4-2.11",
+   "cari": "Rekomendasi tindakan preventif adalah saran tindakan yang diberikan kepada penghuni ruangan",
+   "sisip_paragraf": [
+    "Di Indonesia, Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 menetapkan persyaratan kesehatan udara dalam ruang, yaitu terdapat sirkulasi dan pertukaran udara melalui ventilasi, terhindar dari paparan asap, tidak berbau tidak sedap terutama dari H₂S dan amoniak, serta terbebas dari debu. Untuk mencegah penurunan kualitas udara akibat sumber pencemar kimia, peraturan tersebut menganjurkan antara lain penggunaan ventilasi alami atau mekanik agar terjadi pertukaran udara dan larangan merokok di dalam ruangan. Peraturan yang sama juga menyebutkan komunikasi, informasi, dan edukasi (KIE), termasuk melalui media elektronik, sebagai bagian dari upaya pencegahan penurunan kualitas udara (Kementerian Kesehatan Republik Indonesia, 2023). Anjuran tersebut sejalan dengan strategi peningkatan ventilasi dan pengendalian sumber polutan dari U.S. Environmental Protection Agency (2026b)."
+   ],
+   "ganti": "Rekomendasi tindakan preventif adalah saran tindakan yang diberikan kepada penghuni ruangan"
+  },
+  {
+   "id": "P4-3.10.1",
+   "cari": "Pemetaan ini merupakan rancangan peneliti yang bersifat umum dan bukan saran medis.",
+   "ganti": "Anjuran tersebut juga sejalan dengan Peraturan Menteri Kesehatan Nomor 2 Tahun 2023, yang mensyaratkan pertukaran udara melalui ventilasi dan udara dalam ruang yang terhindar dari paparan asap, serta menganjurkan ventilasi alami atau mekanik dan tidak merokok di dalam ruangan untuk mencegah penurunan kualitas udara (Kementerian Kesehatan Republik Indonesia, 2023). Penyampaian saran melalui aplikasi web dapat dipandang sebagai bentuk komunikasi, informasi, dan edukasi kepada penghuni ruangan. Pemetaan ini merupakan rancangan peneliti yang bersifat umum dan bukan saran medis."
+  },
+  {
+   "id": "P6-3.3",
+   "cari": "Keempat gas dipilih sesuai dengan kondisi Lab. DSK sebagai ruangan uji",
+   "sisip_paragraf": [
+    "Dari sisi aplikasi, konfigurasi sensor MQ-135 untuk CO₂ dan NH₃ serta MQ-2 untuk CO dan H₂ dipakai karena tiga alasan. Pertama, konfigurasi dan rumus konversinya sama dengan Solihat et al. (2026), sehingga ambang kategori pada Tabel 2.2 dapat diterapkan pada data yang sama jenisnya. Kedua, kedua sensor merupakan sensor gas semikonduktor berbiaya rendah untuk mendeteksi gas dan asap (Zhengzhou Winsen Electronics Technology, 2015a, 2015b) dan banyak dipakai pada sistem monitoring kualitas udara berbasis IoT (Fajar B et al., 2023; Wibowo et al., 2024). Ketiga, respons kedua sensor terhadap asap, gas mudah terbakar, dan amonia sesuai dengan kondisi Lab. DSK dan dengan persyaratan kesehatan udara dalam ruang yang meminta ruangan terhindar dari paparan asap dan bau amoniak (Kementerian Kesehatan Republik Indonesia, 2023). Konfigurasi ini dipakai untuk memantau perubahan kondisi udara, bukan untuk mengukur konsentrasi absolut setiap gas."
+   ],
+   "ganti": "Keempat gas dipilih sesuai dengan kondisi Lab. DSK sebagai ruangan uji"
+  },
+  {
+   "id": "P8-3.1",
+   "cari": "Metode R&D dipilih karena penelitian ini tidak hanya membangun aplikasi",
+   "sisip_paragraf": [
+    "Sugiyono (2019) menguraikan langkah penelitian dan pengembangan ke dalam sepuluh langkah, yaitu potensi dan masalah, pengumpulan data, desain produk, validasi desain, revisi desain, uji coba produk, revisi produk, uji coba pemakaian, revisi produk, dan produksi massal. Penerapan setiap langkah pada penelitian ini ditunjukkan pada Tabel 3.1.",
+    {
+     "teks": "Tabel 3.1 Penerapan Langkah R&D pada Penelitian Ini",
+     "gaya": "Heading4"
+    },
+    {
+     "tabel": [
+      [
+       "No",
+       "Langkah R&D",
+       "Penerapan pada Penelitian Ini",
+       "Status"
+      ],
+      [
+       "1",
+       "Potensi dan masalah",
+       "Data sensor kualitas udara masih berupa angka ppm yang sulit dipahami pengguna awam dan belum disertai saran tindakan (subbab 1.1 dan 1.2)",
+       "Dilakukan"
+      ],
+      [
+       "2",
+       "Pengumpulan data",
+       "Observasi data sensor, wawancara calon pengguna, dan studi literatur (subbab 2.1 dan 3.4)",
+       "Dilakukan"
+      ],
+      [
+       "3",
+       "Desain produk",
+       "Analisis kebutuhan, arsitektur, flowchart, use case, activity diagram, ERD, dan wireframe (subbab 3.5 sampai 3.8)",
+       "Dilakukan"
+      ],
+      [
+       "4",
+       "Validasi desain",
+       "Tidak dilakukan oleh panel ahli sebagai tahap tersendiri; kesesuaian desain diperiksa melalui skenario pengujian yang disusun dari kebutuhan fungsional (subbab 3.12)",
+       "Tidak dilakukan terpisah"
+      ],
+      [
+       "5",
+       "Revisi desain",
+       "Tidak dilakukan sebagai tahap tersendiri karena langkah 4 tidak dilakukan terpisah",
+       "Tidak dilakukan terpisah"
+      ],
+      [
+       "6",
+       "Uji coba produk",
+       "Pengujian black-box 29 skenario dan pengujian tiga kondisi ruangan dengan perangkat IoT di Lab. DSK (subbab 4.2 dan 4.3)",
+       "Dilakukan"
+      ],
+      [
+       "7",
+       "Revisi produk",
+       "Tidak diperlukan karena seluruh skenario black-box berstatus Valid; hasil sesuai sebagian pada skenario ruangan tertutup dicatat sebagai keterbatasan (subbab 4.5)",
+       "Tidak diperlukan"
+      ],
+      [
+       "8",
+       "Uji coba pemakaian",
+       "Evaluasi pengalaman pengguna dengan UEQ oleh mahasiswa yang belajar di Lab. DSK (subbab 4.4)",
+       "Dilakukan terbatas"
+      ],
+      [
+       "9",
+       "Revisi produk",
+       "Tidak dilakukan; hasil evaluasi dijadikan saran pengembangan (subbab 5.2)",
+       "Tidak dilakukan"
+      ],
+      [
+       "10",
+       "Produksi massal",
+       "Tidak dilakukan; produk berhenti pada prototipe aplikasi yang diuji di satu ruangan",
+       "Tidak dilakukan"
+      ]
+     ],
+     "seperti": "Tabel 3.1 Ruang Lingkup Objek Penelitian",
+     "lebar": [
+      1.2,
+      2.9,
+      7.2,
+      2.7
+     ],
+     "rata_sel": "kiri"
+    },
+    "Dengan demikian, penelitian ini menjalankan langkah potensi dan masalah, pengumpulan data, desain produk, uji coba produk, dan uji coba pemakaian secara terbatas. Produk yang dihasilkan berupa prototipe aplikasi web yang telah diuji pada satu ruangan, yaitu Lab. DSK, dan belum sampai pada tahap revisi berdasarkan uji pemakaian, produksi massal, maupun komersialisasi."
+   ],
+   "ganti": "Metode R&D dipilih karena penelitian ini tidak hanya membangun aplikasi"
+  },
+  {
+   "id": "P9-3.5",
+   "cari": "Tahap ini memperbaiki kesalahan yang ditemukan dan menambahkan fitur bila diperlukan agar sistem tetap dapat digunakan.",
+   "ganti": "Pada model Waterfall, tahap ini memperbaiki kesalahan dan menambahkan fitur setelah sistem digunakan. Pada penelitian ini, pemeliharaan terbatas pada perbaikan kesalahan yang ditemukan selama pengembangan dan pengujian, sedangkan pemeliharaan jangka panjang setelah aplikasi digunakan secara rutin berada di luar lingkup penelitian."
+  },
+  {
+   "id": "PUS-kemenkes",
+   "cari": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., & Danish, A. (2024).",
+   "sisip_paragraf": [
+    "Kementerian Kesehatan Republik Indonesia. (2023). *Peraturan Menteri Kesehatan Republik Indonesia Nomor 2 Tahun 2023 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 66 Tahun 2014 tentang Kesehatan Lingkungan*. Berita Negara Republik Indonesia Tahun 2023 Nomor 55."
+   ],
+   "ganti": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., & Danish, A. (2024)."
+  }
+ ]
+}
