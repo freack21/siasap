@@ -2106,6 +2106,65 @@
         "container-title": "Berita Negara Republik Indonesia Tahun 2023 Nomor 55",
         "URL": "https://jdih.kemkes.go.id/storage/documents/pdfs/2023permenkes002.pdf"
       }
+    },
+    {
+      "id": "bsn2005_sni190232",
+      "alias": [
+        "Badan Standardisasi Nasional",
+        "BSN"
+      ],
+      "keterangan": "Subbab 2.10 dan 3.10.1: NAB udara tempat kerja (CO 25 bds, CO2 5.000 bds, amonia 25 bds, hidrogen tanpa NAB numerik), rata-rata tertimbang waktu untuk tenaga kerja maksimal 8 jam/hari atau 40 jam/minggu, PSD 15 menit.",
+      "bukti": "https://pesta.bsn.go.id/produk/detail/6838-sni19-0232-2005 (katalog BSN, SK 07/KEP/BSN/02/2005); isi tabel dibaca dari salinan teks https://buyungchem.wordpress.com/standar-nasional-indonesia-sni-19-0232-2005-nilai-ambang-batas-nab-zat-kimia-di-udara-tempat-kerja/",
+      "itemData": {
+        "type": "report",
+        "author": [
+          {
+            "family": "Badan Standardisasi Nasional",
+            "given": ""
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2005
+            ]
+          ]
+        },
+        "title": "Nilai ambang batas (NAB) zat kimia di udara tempat kerja",
+        "number": "SNI 19-0232-2005",
+        "publisher": "Badan Standardisasi Nasional",
+        "URL": "https://pesta.bsn.go.id/produk/detail/6838-sni19-0232-2005"
+      }
+    },
+    {
+      "id": "cdc2024_ecig",
+      "alias": [
+        "Centers for Disease Control and Prevention",
+        "CDC"
+      ],
+      "keterangan": "Subbab 4.3: rokok elektronik memanaskan cairan dan menghasilkan aerosol yang dapat mengandung nikotin, partikel halus, senyawa organik volatil, dan perasa.",
+      "bukti": "https://www.cdc.gov/tobacco/e-cigarettes/about.html (tanggal halaman 24 Oktober 2024)",
+      "itemData": {
+        "type": "webpage",
+        "author": [
+          {
+            "family": "Centers for Disease Control and Prevention",
+            "given": ""
+          }
+        ],
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              24
+            ]
+          ]
+        },
+        "title": "About e-cigarettes (vapes)",
+        "container-title": "Centers for Disease Control and Prevention",
+        "URL": "https://www.cdc.gov/tobacco/e-cigarettes/about.html"
+      }
     }
   ]
 }
