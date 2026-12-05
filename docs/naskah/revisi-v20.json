@@ -1,0 +1,411 @@
+{
+  "keterangan": "Revisi v20 dari naskah v13 (berkas dari penulis), hanya untuk enam masukan dosen dan URL sumber daring: (1) dasar rekomendasi tindakan preventif: Permenkes 2/2023 (2.10, 2.11, 3.10.1), pembanding SNI 19-0232-2005 (2.10), durasi paparan (3.10.1), penegasan bukan health advisory (2.11); (2) analisis tiga kondisi ruangan (4.3); (3) alasan akademis pemilihan gas (1.1, 2.2, 3.3); (4) Tabel 2.2 perbandingan penelitian terdahulu dan research gap (2.1), dengan dua kalimat 2.1 tentang Sung dan Hsiao (2021) serta Wibowo et al. (2024) disamakan dengan judul karyanya agar tidak bertentangan dengan Tabel 2.2; (5) tahapan R&D dan sampai tahap mana penelitian dikerjakan, satu paragraf tanpa tabel (3.1); (6) kelebihan, alasan, dan penerapan Waterfall (2.17, 3.5); serta URL pada daftar pustaka. Revisi v14 sampai v17 lain (diagram arsitektur, Gambar 2.1 baru, AC Lab. DSK, koreksi penulis empat pustaka, Tabel 3.1 langkah R&D) tidak dipakai. Sebelum ditambal, field sitasi dilengkapi dengan lengkapi_sitasi.py (URL itemData, label EPA 2026a/b/c sesuai daftar pustaka).",
+  "revisi": [
+    {
+      "id": "P7-tabel",
+      "cari": "Penelitian terdahulu pada Tabel 2.1 dipilih karena berkaitan dengan metode dan teknik",
+      "sebelum": true,
+      "sisip_paragraf": [
+        "Perbandingan fokus, metode, kelebihan, kekurangan, dan kaitan setiap penelitian terdahulu dengan penelitian ini dirangkum pada Tabel 2.2.",
+        {
+          "teks": "Tabel 2.2 Perbandingan Penelitian Terdahulu dengan Penelitian Ini",
+          "gaya": "Heading4"
+        },
+        {
+          "tabel": [
+            [
+              "No",
+              "Peneliti",
+              "Fokus dan Metode",
+              "Kelebihan",
+              "Kekurangan",
+              "Kaitan dengan Penelitian Ini"
+            ],
+            [
+              "1",
+              "Fikri et al. (2025)",
+              "Monitoring IoT dengan sensor gas dan partikel debu; data dikirim ke server dan ditampilkan sebagai grafik web",
+              "Memantau gas dan partikel debu secara real-time melalui web",
+              "Belum menyajikan saran tindakan preventif sesuai kategori kondisi udara",
+              "Acuan alur pengiriman dan penyajian data real-time"
+            ],
+            [
+              "2",
+              "Khoeriah Utami et al. (2025)",
+              "IoT terintegrasi aplikasi web; data berkala disimpan di basis data dan ditampilkan sebagai nilai dan grafik historis",
+              "Data dapat diakses dari jarak jauh dan riwayatnya tersimpan",
+              "Informasi masih berupa nilai parameter dan grafik, belum diterjemahkan menjadi kategori yang mudah dipahami pengguna awam",
+              "Acuan penyimpanan data dan halaman Riwayat; penelitian ini menambahkan kategori setiap gas dan keseluruhan"
+            ],
+            [
+              "3",
+              "Rivangga et al. (2024)",
+              "Prediksi kualitas udara dari data historis sensor IoT dengan cloud computing",
+              "Memanfaatkan data historis untuk informasi prediktif",
+              "Berfokus pada prediksi, bukan penyajian kondisi terkini kepada pengguna",
+              "Pembanding; penelitian ini tidak melakukan prediksi dan hanya menyajikan kondisi terkini"
+            ],
+            [
+              "4",
+              "Sung dan Hsiao (2021)",
+              "Sistem pemantauan kualitas udara dalam ruangan berbasis arsitektur IoT dengan dashboard web",
+              "Grafik dan indikator visual memudahkan pemantauan dibandingkan data mentah",
+              "Penyajian berfokus pada visualisasi data sensor, belum disertai saran tindakan preventif",
+              "Acuan penyajian data melalui dashboard dan indikator visual"
+            ],
+            [
+              "5",
+              "Candra dan Hazimah (2026)",
+              "Pemantauan kualitas udara dalam ruangan berbasis IoT dengan beberapa sensor dan tampilan real-time",
+              "Informasi kondisi udara ruangan tersedia secara langsung",
+              "Belum menampilkan gas penyebab utama dan saran tindakan preventif",
+              "Acuan penyajian real-time; penelitian ini menambahkan kategori setiap gas, penyebab utama, dan saran tindakan"
+            ],
+            [
+              "6",
+              "Wahyudi et al. (2025)",
+              "Monitoring IoT untuk suhu, kelembapan, dan gas; data disimpan di basis data dan ditampilkan di aplikasi monitoring",
+              "Parameter yang dipantau beragam, termasuk suhu dan kelembapan",
+              "Belum menyertakan saran tindakan preventif sesuai kondisi udara",
+              "Arsitektur sensor, server, basis data, dan aplikasi sejalan dengan penelitian ini"
+            ],
+            [
+              "7",
+              "Kamran et al. (2024)",
+              "Pemantauan CO, CO₂, suhu, dan kelembapan berbasis IoT",
+              "Memantau CO dan CO₂ secara berkelanjutan",
+              "Informasi berupa tingkat polusi, belum disertai saran tindakan preventif",
+              "CO dan CO₂ sejalan dengan dua dari empat gas yang dipantau penelitian ini"
+            ],
+            [
+              "8",
+              "Rohim dan Saputro (2025)",
+              "Pemantauan kualitas udara berbasis IoT dan dashboard web di lingkungan pabrik kelapa sawit",
+              "Diterapkan pada lingkungan nyata dengan dashboard berbasis web",
+              "Konteksnya lingkungan industri, bukan ruang belajar mengajar",
+              "Acuan dashboard web; penelitian ini menerapkannya pada ruang belajar mengajar"
+            ],
+            [
+              "9",
+              "Haryanto et al. (2024)",
+              "Monitoring IoT dengan metode rule-based untuk menentukan kategori kualitas udara",
+              "Kategori ditentukan secara sistematis dengan aturan yang jelas",
+              "Aturan dipakai untuk menentukan kategori, belum untuk memilih saran tindakan",
+              "Acuan teknik klasifikasi berbasis aturan; penelitian ini memakai aturan untuk kategori dan saran tindakan"
+            ],
+            [
+              "10",
+              "Prajapati et al. (2023)",
+              "Pemantauan polusi udara berbasis IoT dengan sensor gas, suhu, dan kelembapan",
+              "Parameter yang dipantau beragam dan data tersaji secara real-time",
+              "Belum menyertakan kategori setiap gas dan saran tindakan preventif",
+              "Mendukung pemakaian perangkat IoT sebagai sumber data pemantauan"
+            ],
+            [
+              "11",
+              "Wibowo et al. (2024)",
+              "Pemantauan kualitas udara dan emisi asap di halte bus dengan sensor MQ-135 dan MQ-2",
+              "Memakai sensor yang sama dan menunjukkan bahwa indikator sensor gas efektif untuk memantau perubahan kondisi udara",
+              "Akurasi absolut terbatas dan belum menyediakan rekomendasi tindakan preventif berbasis aturan",
+              "Acuan pemakaian MQ-135 dan MQ-2 sebagai indikator relatif kondisi udara"
+            ]
+          ],
+          "seperti": "Tabel 2.1 Penelitian Terdahulu",
+          "lebar": [
+            0.6,
+            2.0,
+            3.0,
+            2.6,
+            2.8,
+            3.0
+          ],
+          "rata_sel": "kiri"
+        }
+      ],
+      "ganti": "Penelitian terdahulu pada Tabel 2.1 dipilih karena berkaitan dengan metode dan teknik"
+    },
+    {
+      "id": "P2-2.10",
+      "cari": "Perlu ditegaskan bahwa kategori kualitas udara pada penelitian ini merupakan kategori hasil pengolahan",
+      "sisip_paragraf": [
+        "Di Indonesia, standar baku mutu kesehatan lingkungan untuk udara dalam ruang di permukiman, tempat rekreasi, serta tempat dan fasilitas umum diatur dalam Peraturan Menteri Kesehatan Nomor 2 Tahun 2023. Untuk gas yang juga dipantau dalam penelitian ini, peraturan tersebut menetapkan batas karbon monoksida (CO) sebesar 9 ppm dan karbon dioksida (CO₂) sebesar 1.000 ppm, keduanya sebagai rata-rata pengukuran 8 jam dengan gas analyzer, sedangkan amonia (NH₃) dan hidrogen (H₂) tidak diberi nilai baku mutu udara dalam ruang. Untuk amonia, peraturan yang sama hanya mensyaratkan udara dalam ruang terbebas dari bau tidak sedap, terutama dari H₂S dan amoniak (Kementerian Kesehatan Republik Indonesia, 2023).",
+        "Nilai baku mutu tersebut tidak dapat dibandingkan langsung dengan nilai ppm pada aplikasi ini. Baku mutu berlaku untuk konsentrasi absolut yang diukur dengan alat terkalibrasi dan dirata-ratakan selama 8 jam, sedangkan nilai yang diterima aplikasi adalah indikator relatif terhadap kondisi udara saat perangkat dinyalakan yang dibaca setiap 5 detik oleh sensor MQ yang tidak selektif terhadap satu jenis gas (subbab 2.5). Karena itu, penelitian ini memakai ambang dari Solihat et al. (2026), yang disusun untuk konfigurasi sensor MQ-135 dan MQ-2 serta rumus konversi yang sama dengan perangkat IoT yang digunakan, sebagai acuan kategori aplikasi. Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 dipakai sebagai acuan bahwa CO₂, CO, amonia, dan asap memang merupakan aspek kesehatan udara dalam ruang yang perlu diperhatikan, bukan sebagai ambang kategori aplikasi."
+      ],
+      "ganti": "Perlu ditegaskan bahwa kategori kualitas udara pada penelitian ini merupakan kategori hasil pengolahan"
+    },
+    {
+      "id": "P4-2.11",
+      "cari": "Rekomendasi tindakan preventif adalah saran tindakan yang diberikan kepada penghuni ruangan",
+      "sisip_paragraf": [
+        "Di Indonesia, Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 menetapkan persyaratan kesehatan udara dalam ruang, yaitu terdapat sirkulasi dan pertukaran udara melalui ventilasi, terhindar dari paparan asap, tidak berbau tidak sedap terutama dari H₂S dan amoniak, serta terbebas dari debu. Untuk mencegah penurunan kualitas udara akibat sumber pencemar kimia, peraturan tersebut menganjurkan antara lain penggunaan ventilasi alami atau mekanik agar terjadi pertukaran udara dan larangan merokok di dalam ruangan. Peraturan yang sama juga menyebutkan komunikasi, informasi, dan edukasi (KIE), termasuk melalui media elektronik, sebagai bagian dari upaya pencegahan penurunan kualitas udara (Kementerian Kesehatan Republik Indonesia, 2023). Anjuran tersebut sejalan dengan strategi peningkatan ventilasi dan pengendalian sumber polutan dari U.S. Environmental Protection Agency (2026b)."
+      ],
+      "ganti": "Rekomendasi tindakan preventif adalah saran tindakan yang diberikan kepada penghuni ruangan"
+    },
+    {
+      "id": "P4-3.10.1",
+      "cari": "Pemetaan ini merupakan rancangan peneliti yang bersifat umum dan bukan saran medis.",
+      "ganti": "Anjuran tersebut juga sejalan dengan Peraturan Menteri Kesehatan Nomor 2 Tahun 2023, yang mensyaratkan pertukaran udara melalui ventilasi dan udara dalam ruang yang terhindar dari paparan asap, serta menganjurkan ventilasi alami atau mekanik dan tidak merokok di dalam ruangan untuk mencegah penurunan kualitas udara (Kementerian Kesehatan Republik Indonesia, 2023). Penyampaian saran melalui aplikasi web dapat dipandang sebagai bentuk komunikasi, informasi, dan edukasi kepada penghuni ruangan. Pemetaan ini merupakan rancangan peneliti yang bersifat umum dan bukan saran medis."
+    },
+    {
+      "id": "P6-3.3",
+      "cari": "Keempat gas dipilih sesuai dengan kondisi Lab. DSK sebagai ruangan uji",
+      "sisip_paragraf": [
+        "Dari sisi aplikasi, konfigurasi sensor MQ-135 untuk CO₂ dan NH₃ serta MQ-2 untuk CO dan H₂ dipakai karena tiga alasan. Pertama, konfigurasi dan rumus konversinya sama dengan Solihat et al. (2026), sehingga ambang kategori pada Tabel 2.2 dapat diterapkan pada data yang sama jenisnya. Kedua, kedua sensor merupakan sensor gas semikonduktor berbiaya rendah untuk mendeteksi gas dan asap (Zhengzhou Winsen Electronics Technology, 2015a, 2015b) dan banyak dipakai pada sistem monitoring kualitas udara berbasis IoT (Fajar B et al., 2023; Wibowo et al., 2024). Ketiga, respons kedua sensor terhadap asap, gas mudah terbakar, dan amonia sesuai dengan kondisi Lab. DSK dan dengan persyaratan kesehatan udara dalam ruang yang meminta ruangan terhindar dari paparan asap dan bau amoniak (Kementerian Kesehatan Republik Indonesia, 2023). Konfigurasi ini dipakai untuk memantau perubahan kondisi udara, bukan untuk mengukur konsentrasi absolut setiap gas."
+      ],
+      "ganti": "Keempat gas dipilih sesuai dengan kondisi Lab. DSK sebagai ruangan uji"
+    },
+    {
+      "id": "V20-3.1-RnD",
+      "cari": "Metode R&D dipilih karena penelitian ini tidak hanya membangun aplikasi",
+      "ganti": "Metode R&D dipilih karena penelitian ini tidak hanya membangun aplikasi",
+      "sisip_paragraf": [
+        "Sugiyono (2019) menguraikan R&D sebagai rangkaian langkah yang dimulai dari potensi dan masalah serta pengumpulan data, dilanjutkan dengan desain produk beserta validasi dan revisinya, uji coba produk dan uji coba pemakaian, sampai produksi massal. Penelitian ini dikerjakan sampai tahap uji coba, yaitu prototipe aplikasi web yang diuji di laboratorium (Lab. DSK) melalui black-box testing, pengujian pada tiga kondisi ruangan, dan evaluasi pengguna dengan UEQ. Penelitian ini belum sampai pada tahap produksi massal maupun komersialisasi produk."
+      ]
+    },
+    {
+      "id": "P9-3.5",
+      "cari": "Tahap ini memperbaiki kesalahan yang ditemukan dan menambahkan fitur bila diperlukan agar sistem tetap dapat digunakan.",
+      "ganti": "Pada model Waterfall, tahap ini memperbaiki kesalahan dan menambahkan fitur setelah sistem digunakan. Pada penelitian ini, pemeliharaan terbatas pada perbaikan kesalahan yang ditemukan selama pengembangan dan pengujian, sedangkan pemeliharaan jangka panjang setelah aplikasi digunakan secara rutin berada di luar lingkup penelitian."
+    },
+    {
+      "id": "PUS-kemenkes",
+      "cari": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., & Danish, A. (2024).",
+      "sisip_paragraf": [
+        "Kementerian Kesehatan Republik Indonesia. (2023). *Peraturan Menteri Kesehatan Republik Indonesia Nomor 2 Tahun 2023 tentang Peraturan Pelaksanaan Peraturan Pemerintah Nomor 66 Tahun 2014 tentang Kesehatan Lingkungan*. Berita Negara Republik Indonesia Tahun 2023 Nomor 55. https://jdih.kemkes.go.id/storage/documents/pdfs/2023permenkes002.pdf"
+      ],
+      "ganti": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., & Danish, A. (2024)."
+    },
+    {
+      "id": "P21-sung",
+      "cari": "Akan tetapi, penelitian ini tidak secara khusus membahas penerapan sistem pada konteks kualitas udara dalam ruangan.",
+      "ganti": "Penelitian tersebut menerapkan dashboard pada pemantauan kualitas udara dalam ruangan, dengan penyajian yang berfokus pada visualisasi data sensor."
+    },
+    {
+      "id": "P21-wibowo",
+      "cari": "yang mengembangkan sistem monitoring kualitas udara dalam ruangan berbasis Internet of Things dengan memanfaatkan sensor gas",
+      "ganti": "yang mengembangkan sistem monitoring kualitas udara dan emisi asap berbasis Internet of Things di halte bus wilayah perkotaan dengan memanfaatkan sensor gas"
+    },
+    {
+      "id": "V19-1.1-gas-a",
+      "cari": "Keempat parameter ini dipilih karena dapat diperoleh…Keempat gas tersebut juga dipilih sesuai dengan kondisi ruangan yang menjadi studi kasus",
+      "ganti": "Keempat parameter ini dipilih karena berkaitan dengan kesehatan penghuni dan dengan sumber pencemar yang mungkin muncul di ruangan yang menjadi studi kasus"
+    },
+    {
+      "id": "V19-1.1-gas-b",
+      "cari": "Karena itu, CO dan H₂ dipakai untuk memantau kemunculan asap atau gas mudah terbakar di dalam ruangan.",
+      "ganti": "Karena itu, CO dan H₂ dipakai untuk memantau kemunculan asap atau gas mudah terbakar di dalam ruangan. Keterkaitan keempat gas dengan kesehatan juga sejalan dengan acuan di Indonesia: CO dan CO₂ termasuk parameter baku mutu udara dalam ruang, sedangkan udara dalam ruang disyaratkan terhindar dari paparan asap dan bau amoniak (Kementerian Kesehatan Republik Indonesia, 2023). Keempat gas tersebut dapat dibaca oleh sensor gas MQ-135 dan MQ-2 yang berbiaya terjangkau dan umum dipakai pada penelitian sejenis (Fajar B et al., 2023; Wibowo et al., 2024), sehingga perangkat IoT yang digunakan sesuai dengan kebutuhan pemantauan tersebut, bukan menjadi alasan utama pemilihan gas."
+    },
+    {
+      "id": "V19-2.2-gas",
+      "cari": "Kualitas udara dalam ruangan (Indoor Air Quality atau IAQ) merupakan kondisi",
+      "sisip_paragraf": [
+        "Keempat gas yang dipantau dalam penelitian ini berkaitan dengan kualitas udara dan kesehatan dengan cara yang berbeda. Karbon dioksida (CO₂) dihasilkan oleh penghuni melalui pernapasan, sehingga konsentrasinya di dalam ruangan meningkat seiring bertambahnya penghuni dan berkurangnya pertukaran udara. Karena itu, CO₂ telah lama dipakai sebagai indikator kecukupan ventilasi ruangan (Persily & de Jonge, 2017). Karbon monoksida (CO) adalah gas tidak berwarna dan tidak berbau yang berasal dari pembakaran tidak sempurna, termasuk asap rokok, dan pada kadar yang cukup tinggi dapat menimbulkan gangguan kesehatan mendadak hingga kematian (U.S. Environmental Protection Agency, 2026a). Amonia (NH₃) terdapat pada sebagian bahan pembersih dan pada kadar tinggi dapat mengiritasi kulit, mata, tenggorokan, dan paru-paru (Agency for Toxic Substances and Disease Registry, 2011). Hidrogen (H₂) merupakan gas mudah terbakar. Pada penelitian ini H₂ dibaca oleh sensor MQ-2 yang dirancang untuk mendeteksi gas mudah terbakar dan asap, sehingga nilainya dipakai sebagai indikator kemunculan asap atau gas mudah terbakar, bukan sebagai ukuran polutan beracun (Zhengzhou Winsen Electronics Technology, 2015b). Di Indonesia, CO dan CO₂ termasuk parameter baku mutu udara dalam ruang, sedangkan bau amoniak dan paparan asap termasuk dalam persyaratan kesehatan udara dalam ruang (Kementerian Kesehatan Republik Indonesia, 2023)."
+      ]
+    },
+    {
+      "id": "V19-2.10-SNI",
+      "cari": "Berdasarkan uraian tersebut, dalam penelitian ini klasifikasi kualitas udara digunakan",
+      "sebelum": true,
+      "sisip_paragraf": [
+        "Standar Nasional Indonesia (SNI) yang memuat nilai batas untuk gas-gas tersebut adalah SNI 19-0232-2005 tentang Nilai Ambang Batas (NAB) zat kimia di udara tempat kerja. Standar ini menetapkan NAB karbon monoksida sebesar 25 bds (bagian dalam sejuta atau ppm), karbon dioksida 5.000 bds, dan amonia 25 bds, sedangkan hidrogen tidak diberi nilai NAB numerik. NAB tersebut merupakan kadar rata-rata tertimbang waktu bagi tenaga kerja yang terpapar tidak lebih dari 8 jam per hari atau 40 jam per minggu, disertai batas paparan singkat untuk periode tidak lebih dari 15 menit (Badan Standardisasi Nasional, 2005).",
+        "Jika dibandingkan, baku mutu Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 untuk CO (9 ppm) lebih rendah daripada NAB SNI 19-0232-2005 (25 ppm). Perbedaan ini sesuai dengan peruntukannya: Permenkes berlaku untuk udara dalam ruang di permukiman, tempat rekreasi, serta tempat dan fasilitas umum, sedangkan SNI 19-0232-2005 berlaku untuk tenaga kerja di tempat kerja. Kedua acuan sama-sama menyatakan batas sebagai rata-rata dalam jangka waktu tertentu dari pengukuran dengan alat yang sesuai, sehingga keduanya tidak dapat dibandingkan langsung dengan nilai ppm relatif yang dibaca setiap 5 detik oleh aplikasi ini. Karena itu, kedua acuan Indonesia tersebut dipakai sebagai pembanding dan dasar relevansi gas, sedangkan ambang kategori aplikasi tetap mengikuti Solihat et al. (2026) yang disusun untuk konfigurasi sensor yang sama."
+      ]
+    },
+    {
+      "id": "V19-2.11-advisory",
+      "cari": "dan pemetaan tindakan ke setiap kategori merupakan rancangan peneliti, bukan standar kesehatan.",
+      "ganti": "dan pemetaan tindakan ke setiap kategori merupakan rancangan peneliti, bukan standar kesehatan. Karena itu, fitur ini disebut rekomendasi tindakan preventif, bukan health advisory. Anjuran kesehatan resmi, seperti pernyataan kehati-hatian pada AQI, disusun oleh lembaga berwenang berdasarkan konsentrasi polutan yang diukur dan kaitannya dengan risiko kesehatan (U.S. Environmental Protection Agency, 2026c), sedangkan saran pada aplikasi ini hanya memetakan kategori indikator relatif ke tindakan umum seperti meningkatkan ventilasi dan mengurangi sumber polutan."
+    },
+    {
+      "id": "V19-2.1-gap",
+      "cari": "Secara keseluruhan, penelitian terdahulu menunjukkan bahwa sistem monitoring",
+      "sisip_paragraf": [
+        "Berdasarkan perbandingan penelitian terdahulu dengan penelitian ini, celah penelitian (research gap) yang menjadi dasar penelitian ini ada tiga. Pertama, penelitian terdahulu umumnya menyajikan nilai sensor, grafik, atau label kategori, tetapi belum menunjukkan gas penyebab kategori dan belum menerjemahkannya menjadi saran tindakan preventif. Kedua, penelitian yang memakai aturan (Haryanto et al., 2024) menerapkannya untuk menentukan kategori, belum untuk memilih saran tindakan. Ketiga, pengujian pada penelitian terdahulu lebih banyak menilai pembacaan sensor dan perangkat, belum menguji respons aplikasi pada beberapa kondisi ruangan nyata dan belum mengevaluasi pengalaman pengguna. Penelitian ini mengisi ketiga celah tersebut pada ruang belajar mengajar, yaitu Lab. DSK."
+      ]
+    },
+    {
+      "id": "V19-2.17-kelebihan",
+      "cari": "Berdasarkan penjelasan tersebut, metode Waterfall digunakan dalam penelitian ini",
+      "sebelum": true,
+      "sisip_paragraf": [
+        "Sommerville (2016) menjelaskan bahwa kelebihan model Waterfall adalah setiap tahap menghasilkan dokumen sebelum tahap berikutnya dimulai, sehingga proses pengembangan terlihat jelas dan kemajuannya mudah dipantau. Model ini juga sejalan dengan model proses pada bidang rekayasa lainnya. Kekurangannya, pembagian tahap yang kaku membuat model ini sulit menyesuaikan diri bila kebutuhan berubah di tengah pengembangan. Karena itu, Waterfall tepat dipakai bila kebutuhan sudah dipahami dengan baik dan kecil kemungkinannya berubah secara drastis selama pengembangan (Pressman & Maxim, 2020; Sommerville, 2016)."
+      ]
+    },
+    {
+      "id": "V19-3.5-alasan",
+      "cari": "Metode pengembangan sistem yang digunakan dalam penelitian ini adalah metode Waterfall Model.",
+      "sisip_paragraf": [
+        "Waterfall dipilih karena kondisi pengembangan aplikasi ini memenuhi syarat pemakaian model tersebut, yaitu kebutuhan yang sudah jelas sejak awal dan kecil kemungkinannya berubah (Sommerville, 2016). Format data yang dikirim perangkat IoT, empat gas yang dipantau, ambang kategori dari Solihat et al. (2026), dan aturan rekomendasi telah ditetapkan sebelum pembangunan aplikasi dimulai. Aplikasi juga dikembangkan oleh satu orang dalam waktu penelitian yang terbatas, sehingga alur yang berurutan dengan hasil yang terdokumentasi pada setiap tahap memudahkan pengerjaan dan pelaporannya."
+      ]
+    },
+    {
+      "id": "V19-3.5-analisis",
+      "cari": "Hasilnya berupa kebutuhan fungsional dan non-fungsional sistem yang dirinci pada subbab 3.5.1.",
+      "ganti": "Hasilnya berupa 13 kebutuhan fungsional (KF-01 sampai KF-13) dan 6 kebutuhan non-fungsional (KNF-01 sampai KNF-06) yang dirinci pada subbab 3.5.1."
+    },
+    {
+      "id": "V19-3.5-desain",
+      "cari": "dan rancangan antarmuka (wireframe).",
+      "ganti": "dan rancangan antarmuka (wireframe). Rancangan tersebut dijelaskan pada subbab 3.6 sampai 3.8 dan menjadi acuan tahap implementasi."
+    },
+    {
+      "id": "V19-3.5-implementasi",
+      "cari": "serta bagian frontend untuk menampilkan informasi kepada pengguna.",
+      "ganti": "serta bagian frontend untuk menampilkan informasi kepada pengguna. Implementasi memakai Laravel, Livewire, Tailwind CSS, Chart.js, dan MySQL, dan hasilnya ditunjukkan pada subbab 4.1."
+    },
+    {
+      "id": "V19-3.5-pengujian",
+      "cari": "Tahap ini memastikan sistem berjalan sesuai kebutuhan melalui black-box testing (subbab 3.12) dan mengukur pengalaman pengguna dengan User Experience Questionnaire (UEQ) 26 butir.",
+      "ganti": "Tahap ini memastikan sistem berjalan sesuai kebutuhan melalui black-box testing (subbab 3.12) dan mengukur pengalaman pengguna dengan User Experience Questionnaire (UEQ) 26 butir. Setiap skenario pengujian disusun dari kebutuhan fungsional pada tahap analisis, dan hasilnya dijelaskan pada subbab 4.2 sampai 4.4."
+    },
+    {
+      "id": "V19-3.10.1-durasi",
+      "cari": "Fitur ini tidak memakai analisis tren, prediksi, maupun riwayat paparan.",
+      "ganti": "Fitur ini tidak memakai analisis tren, prediksi, maupun riwayat paparan. Fitur ini juga tidak menetapkan durasi paparan. Durasi pada acuan resmi, yaitu rata-rata 8 jam pada Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 serta 8 jam per hari dan paparan singkat 15 menit pada SNI 19-0232-2005, merupakan periode rata-rata pengukuran dengan alat yang sesuai (Badan Standardisasi Nasional, 2005; Kementerian Kesehatan Republik Indonesia, 2023), sehingga tidak dipakai untuk menilai pembacaan sensor setiap 5 detik. Saran pada setiap kategori karena itu tidak menyebutkan batas waktu berada di dalam ruangan."
+    },
+    {
+      "id": "V19-4.3-analisis",
+      "cari": "Pada ketiga skenario, data diterima rata-rata setiap 5 detik",
+      "sisip_paragraf": [
+        "Hasil ketiga skenario dapat dijelaskan dari cara perangkat menghitung nilai ppm dan dari teori yang digunakan. Pada skenario ruangan normal, nilai keempat gas berada di sekitar 0 ppm, dengan nilai tertinggi 5,25 ppm, karena baseline perangkat diukur pada kondisi ruangan yang sama saat perangkat dinyalakan. Nilai ppm menyatakan perubahan terhadap kondisi awal tersebut (subbab 2.5), sehingga pada kondisi yang tidak berubah nilainya mendekati nol, dan naik-turun kecil yang teramati merupakan fluktuasi pembacaan sensor di sekitar baseline. Hasil ini sesuai dengan harapan: tanpa sumber pencemar baru dan dengan ventilasi biasa, kategori tetap Baik.",
+        "Pada skenario ruangan tertutup, CO₂ di dalam ruangan bertambah dari pernapasan penghuni dan konsentrasinya meningkat ketika pertukaran udara berkurang, dengan laju kenaikan yang bergantung pada jumlah penghuni, tingkat aktivitas, volume ruangan, dan laju ventilasi (Persily & de Jonge, 2017). Menurut teori tersebut, kenaikan CO₂ akibat penutupan ruangan bersifat bertahap. Data pengujian tidak menunjukkan pola itu: CO₂ bernilai 0,00 ppm selama hampir 2 menit pertama, lalu muncul beberapa lonjakan sesaat sampai 13,92 ppm yang setiap kali turun kembali. NH₃ yang dibaca dari sensor MQ-135 yang sama juga naik sampai 11,13 ppm, sehingga perubahan tersebut berasal dari respons sensor MQ-135 secara keseluruhan dan tidak dapat dipastikan sebagai kenaikan CO₂ saja, mengingat sensor ini tidak selektif terhadap satu jenis gas (subbab 2.5). Penutupan ruangan selama 5 menit dengan jumlah penghuni saat pengujian kemungkinan terlalu singkat untuk menaikkan CO₂ secara berarti. Dengan demikian, kategori Baik yang tampil sesuai dengan data yang diterima, tetapi skenario ini belum dapat membuktikan respons aplikasi terhadap kenaikan CO₂ akibat ruangan tertutup.",
+        "Pada skenario ruangan berasap, nilai keempat gas naik tajam sejak pembacaan pertama, sesuai dengan lembar data yang menyatakan bahwa sensor MQ-135 dan MQ-2 peka terhadap asap (Zhengzhou Winsen Electronics Technology, 2015a, 2015b). Sumber asap yang dipakai, yaitu rokok elektronik, bekerja dengan memanaskan cairan sehingga menghasilkan aerosol yang dapat mengandung nikotin, partikel halus, senyawa organik volatil, dan perasa (Centers for Disease Control and Prevention, 2024). Karena aerosol tersebut berasal dari pemanasan cairan, bukan pembakaran, nilai berlabel CO yang mencapai 115,48 ppm tidak dapat dibaca sebagai kadar karbon monoksida yang sebenarnya, melainkan sebagai respons sensor yang tidak selektif terhadap aerosol tersebut. Hal yang sama berlaku untuk CO₂, NH₃, dan H₂ yang naik bersamaan dari satu sumber asap. Kategori yang berganti antara Sedang, Tidak Sehat, dan Berbahaya kemungkinan mengikuti hembusan aerosol yang tidak terus-menerus: kadar di dekat sensor naik setelah hembusan, lalu turun ketika aerosol menyebar ke udara ruangan. Pola ini sejalan dengan penjelasan bahwa aktivitas singkat yang menghasilkan polutan dapat menimbulkan kadar tinggi dalam waktu singkat sehingga memerlukan peningkatan ventilasi (U.S. Environmental Protection Agency, 2026b).",
+        "Jika dikaitkan dengan acuan Indonesia, kondisi pada skenario ruangan berasap termasuk hal yang perlu dihindari karena udara dalam ruang disyaratkan terhindar dari paparan asap (Kementerian Kesehatan Republik Indonesia, 2023). Saran Perlu Tindakan dan Segera Bertindak yang tampil, yaitu meningkatkan ventilasi dan menghentikan sumber polutan, sejalan dengan anjuran tersebut. Dengan demikian, aplikasi merespons perubahan kondisi udara yang nyata dengan kategori dan rekomendasi yang sesuai, walaupun angka ppm-nya tetap merupakan indikator relatif dan bukan kadar gas yang sebenarnya."
+      ]
+    },
+    {
+      "id": "V19-PUS-bsn",
+      "cari": "Atzori, L., Iera, A., & Morabito, G. (2010).",
+      "sisip_paragraf": [
+        "Badan Standardisasi Nasional. (2005). *Nilai ambang batas (NAB) zat kimia di udara tempat kerja* (SNI 19-0232-2005). https://pesta.bsn.go.id/produk/detail/6838-sni19-0232-2005"
+      ]
+    },
+    {
+      "id": "V19-PUS-cdc",
+      "cari": "Candra, J., & Hazimah. (2026).",
+      "sisip_paragraf": [
+        "Centers for Disease Control and Prevention. (2024, October 24). *About e-cigarettes (vapes)*. https://www.cdc.gov/tobacco/e-cigarettes/about.html"
+      ]
+    },
+    {
+      "id": "V19-URL-01",
+      "cari": "Agency for Toxic Substances and Disease Registry. (2011). ToxFAQsTM for ammonia. U.S. Department of Health and Human Services.",
+      "ganti": "Agency for Toxic Substances and Disease Registry. (2011). ToxFAQsTM for ammonia. U.S. Department of Health and Human Services. https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=10&toxid=2",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-02",
+      "cari": "Chart.js. (2026). Chart.js documentation.",
+      "ganti": "Chart.js. (2026). Chart.js documentation. https://www.chartjs.org/docs/latest/",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-03",
+      "cari": "Fielding, R. T. (2000). Architectural styles and the design of network-based software architectures [Disertasi doktoral]. University of California, Irvine.",
+      "ganti": "Fielding, R. T. (2000). Architectural styles and the design of network-based software architectures [Disertasi doktoral]. University of California, Irvine. https://ics.uci.edu/~fielding/pubs/dissertation/top.htm",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-04",
+      "cari": "International Organization for Standardization. (1985). Information processing — Documentation symbols and conventions for data, program and system flowcharts, program network charts and system resources charts (ISO 5807:1985).",
+      "ganti": "International Organization for Standardization. (1985). Information processing — Documentation symbols and conventions for data, program and system flowcharts, program network charts and system resources charts (ISO 5807:1985). https://www.iso.org/standard/11955.html",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-05",
+      "cari": "Laravel. (2026). Laravel documentation.",
+      "ganti": "Laravel. (2026). Laravel documentation. https://laravel.com/docs/13.x",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-06",
+      "cari": "Livewire. (2026). Livewire documentation.",
+      "ganti": "Livewire. (2026). Livewire documentation. https://livewire.laravel.com/docs/4.x",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-07",
+      "cari": "MQ-2 semiconductor sensor for combustible gas. (n.d.). [Lembar data]. Pololu.",
+      "ganti": "MQ-2 semiconductor sensor for combustible gas. (n.d.). [Lembar data]. Pololu. https://www.pololu.com/file/0J309/MQ2.pdf",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-08",
+      "cari": "Object Management Group. (2017). OMG Unified Modeling Language (OMG UML) (Formal/17-12-05).",
+      "ganti": "Object Management Group. (2017). OMG Unified Modeling Language (OMG UML) (Formal/17-12-05). https://www.omg.org/spec/UML/2.5.1",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-09",
+      "cari": "Oracle Corporation. (2026). MySQL 8.4 reference manual.",
+      "ganti": "Oracle Corporation. (2026). MySQL 8.4 reference manual. https://dev.mysql.com/doc/refman/8.4/en/",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-10",
+      "cari": "Journal of Machine Learning Research, 12(85), 2825–2830.",
+      "ganti": "Journal of Machine Learning Research, 12(85), 2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-11",
+      "cari": "Royce, W. W. (1970). Managing the development of large software systems. Proceedings of IEEE WESCON, 26, 1–9.",
+      "ganti": "Royce, W. W. (1970). Managing the development of large software systems. Proceedings of IEEE WESCON, 26, 1–9. https://www.praxisframework.org/files/royce1970.pdf",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-12",
+      "cari": "Schrepp, M. (2023). User Experience Questionnaire handbook.",
+      "ganti": "Schrepp, M. (2023). User Experience Questionnaire handbook. https://www.ueq-online.org/Material/Handbook.pdf",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-13",
+      "cari": "Tailwind Labs. (2026). Tailwind CSS documentation.",
+      "ganti": "Tailwind Labs. (2026). Tailwind CSS documentation. https://tailwindcss.com/docs",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-14",
+      "cari": "U.S. Environmental Protection Agency. (2024). Appendix G to Part 58: Uniform Air Quality Index (AQI) and Daily Reporting.",
+      "ganti": "U.S. Environmental Protection Agency. (2024). Appendix G to Part 58: Uniform Air Quality Index (AQI) and Daily Reporting. https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-58/appendix-Appendix%20G%20to%20Part%2058",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-15",
+      "cari": "U.S. Environmental Protection Agency. (2026a). Technical assistance document for the reporting of daily air quality – the Air Quality Index (AQI) (EPA-403/B-26-003). Office of Air Quality Planning and Standards.",
+      "ganti": "U.S. Environmental Protection Agency. (2026a). Technical assistance document for the reporting of daily air quality – the Air Quality Index (AQI) (EPA-403/B-26-003). Office of Air Quality Planning and Standards. https://document.airnow.gov/technical-assistance-document-for-the-reporting-of-daily-air-quailty.pdf",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-16",
+      "cari": "U.S. Environmental Protection Agency. (2026b, July). Carbon monoxide’s impact on indoor air quality.",
+      "ganti": "U.S. Environmental Protection Agency. (2026b, July). Carbon monoxide’s impact on indoor air quality. https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-17",
+      "cari": "U.S. Environmental Protection Agency. (2026c, August). Improving indoor air quality.",
+      "ganti": "U.S. Environmental Protection Agency. (2026c, August). Improving indoor air quality. https://www.epa.gov/indoor-air-quality-iaq/improving-indoor-air-quality",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-18",
+      "cari": "World Health Organization. (2026). Exposure & health impacts of air pollution.",
+      "ganti": "World Health Organization. (2026). Exposure & health impacts of air pollution. https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/exposure-air-pollution",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-19",
+      "cari": "Zhengzhou Winsen Electronics Technology. (2015a). Air quality gas sensor (Model: MQ135) manual [Lembar data].",
+      "ganti": "Zhengzhou Winsen Electronics Technology. (2015a). Air quality gas sensor (Model: MQ135) manual [Lembar data]. https://www.winsen-sensor.com/d/files/PDF/Semiconductor%20Gas%20Sensor/MQ135%20(Ver1.4)%20-%20Manual.pdf",
+      "tegak": true
+    },
+    {
+      "id": "V19-URL-20",
+      "cari": "Zhengzhou Winsen Electronics Technology. (2015b). Smoke sensor (Model: MQ-2) manual [Lembar data].",
+      "ganti": "Zhengzhou Winsen Electronics Technology. (2015b). Smoke sensor (Model: MQ-2) manual [Lembar data]. https://www.winsen-sensor.com/d/files/semiconductor/mq-2.pdf",
+      "tegak": true
+    }
+  ]
+}

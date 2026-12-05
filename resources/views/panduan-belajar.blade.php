@@ -100,7 +100,7 @@ footer a { color: var(--accent); }
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Bahan belajar sidang · SIMKU · naskah v19</div>
+    <div class="eyebrow">Bahan belajar sidang · SIMKU · naskah v20</div>
     <h1>Panduan Belajar SIMKU</h1>
     <p class="lead">Ringkasan skripsi dari latar belakang sampai kesimpulan, termasuk pengertian istilah seperti UEQ dan ERD, serta ringkasan cara kerja aplikasi web. Setiap bagian ditutup dengan potensi pertanyaan beserta jawaban dan rujukan subbab atau berkasnya.</p>
   </header>
@@ -124,7 +124,7 @@ footer a { color: var(--accent); }
 
   <main id="daftar" role="tabpanel"></main>
 @endverbatim
-  <footer>Isi bersandar pada naskah v19 dan kode aplikasi. Bila naskah direvisi, cocokkan ulang angka dan nomor subbab. Latihan tanya-jawab per topik juga ada di <a href="{{ route('latihan-sidang') }}">halaman latihan sidang</a>.</footer>
+  <footer>Isi bersandar pada naskah v20 dan kode aplikasi. Bila naskah direvisi, cocokkan ulang angka dan nomor subbab. Latihan tanya-jawab per topik juga ada di <a href="{{ route('latihan-sidang') }}">halaman latihan sidang</a>.</footer>
 </div>
 @verbatim
 <script>
@@ -147,14 +147,14 @@ const SKRIPSI = [
   qa: [
    {q: "Jelaskan penelitian Anda dalam satu menit.", a: ["Saya membangun aplikasi web SIMKU yang menerima data empat gas dari perangkat IoT setiap 5 detik, memvalidasinya, mengklasifikasikannya menjadi Baik, Sedang, Tidak Sehat, atau Berbahaya dengan ambang batas, menentukan gas penyebab utama, dan menampilkan saran tindakan preventif. Aplikasi diuji dengan 29 skenario black-box, tiga kondisi ruangan nyata di Lab. DSK, dan evaluasi pengalaman pengguna dengan UEQ."], ref: "Bab I, Bab V"},
    {q: "Apa yang baru dari penelitian ini?", a: ["Tiga hal: aplikasi menampilkan gas penyebab utama, memberi saran tindakan preventif berbasis aturan untuk setiap kategori, dan diuji fungsionalitasnya pada kondisi ruangan nyata serta dievaluasi dengan UEQ. Penelitian terdahulu umumnya berhenti pada nilai sensor, grafik, atau label kategori."], ref: "2.1, Tabel 2.2"},
-   {q: "Mengapa penelitian ini termasuk ranah RPL, bukan IoT?", a: ["Yang dikembangkan dan diuji adalah perangkat lunak: kebutuhan, rancangan, implementasi aplikasi web, dan pengujiannya. Perangkat IoT berada di luar lingkup dan hanya menjadi sumber data, sebagaimana digambarkan batasnya pada Gambar 3.1."], ref: "1.4, 3.2, Gambar 3.1"}
+   {q: "Mengapa penelitian ini termasuk ranah RPL, bukan IoT?", a: ["Yang dikembangkan dan diuji adalah perangkat lunak: kebutuhan, rancangan, implementasi aplikasi web, dan pengujiannya. Perangkat IoT berada di luar lingkup dan hanya menjadi sumber data."], ref: "1.4, 3.2"}
   ]
  },
  {
   id: "s-bab1", judul: "Bab I: latar belakang, rumusan, tujuan, batasan", ref: "1.1–1.6",
   isi: [
    {p: "Masalah: data sensor kualitas udara umumnya disajikan sebagai angka ppm dan grafik. Pengguna awam sulit menilai apakah angka itu berbahaya dan apa yang perlu dilakukan. Karena itu aplikasi perlu menerjemahkan data menjadi kategori, menunjukkan gas penyebab, dan memberi saran tindakan."},
-   {p: "Pemilihan empat gas dikaitkan dengan kondisi Lab. DSK: ruangan dipakai belajar mengajar dan kadang penuh mahasiswa (CO₂), AC terpasang tetapi tidak berfungsi sehingga pertukaran udara bergantung pada pintu dan jendela, mungkin dipakai praktikum seperti menyolder yang menimbulkan asap (CO dan H₂), dan dibersihkan dengan bahan pembersih (NH₃). Debu tidak dipantau karena perangkat tidak memiliki sensor partikulat."},
+   {p: "Pemilihan empat gas dikaitkan dengan kondisi Lab. DSK: ruangan dipakai belajar mengajar dan kadang penuh mahasiswa (CO₂), ruangan belum memiliki AC sehingga pertukaran udara bergantung pada pintu dan jendela, mungkin dipakai praktikum seperti menyolder yang menimbulkan asap (CO dan H₂), dan dibersihkan dengan bahan pembersih (NH₃). Debu tidak dipantau karena perangkat tidak memiliki sensor partikulat."},
    {ol: [
      "Rumusan 1: bagaimana merancang dan membangun sistem berbasis IoT untuk memantau kualitas udara ruangan secara real-time?",
      "Rumusan 2: bagaimana merancang sistem rekomendasi berbasis aturan yang memberi saran tindakan preventif sederhana berdasarkan kondisi terkini?",
@@ -316,13 +316,14 @@ const SKRIPSI = [
  {
   id: "s-bab3-metode", judul: "Bab III: metode R&D, objek, sumber data", ref: "3.1–3.4, Tabel 3.1–3.2",
   isi: [
-   {p: "Metode penelitian: Research and Development (R&D) dengan pendekatan pengembangan sistem; produknya aplikasi web yang divalidasi dengan black-box dan UEQ. Tahap pengembangan produk memakai model Waterfall, dan tahap pengujiannya sekaligus menjadi validasi produk dalam kerangka R&D."},
-   {p: "Lab. DSK dipilih karena: dipakai belajar mengajar mahasiswa Teknik Elektro UNRI (jurusan yang menaungi Prodi S1 Teknik Informatika), ada alat laboratorium sehingga mewakili ruang praktikum, dan AC terpasang tetapi tidak berfungsi sehingga udara tidak dikendalikan pendingin."},
+   {p: "Metode penelitian: Research and Development (R&D) dengan pendekatan pengembangan sistem; produknya aplikasi web yang divalidasi dengan black-box dan UEQ. Langkah R&D Sugiyono (2019) dimulai dari potensi dan masalah sampai produksi massal; penelitian ini dikerjakan sampai tahap uji coba, yaitu prototipe yang diuji di Lab. DSK dengan black-box, tiga kondisi ruangan, dan UEQ, tanpa produksi massal maupun komersialisasi. Tahap pengembangan produk memakai model Waterfall, dan tahap pengujiannya sekaligus menjadi validasi produk dalam kerangka R&D."},
+   {p: "Lab. DSK dipilih karena: dipakai belajar mengajar mahasiswa Teknik Elektro UNRI (jurusan yang menaungi Prodi S1 Teknik Informatika), ada alat laboratorium sehingga mewakili ruang praktikum, dan belum memiliki AC sehingga udara tidak dikendalikan pendingin."},
    {p: "Konfigurasi sensor dari sisi aplikasi: sama dengan Solihat et al. (2026) sehingga ambangnya berlaku, sensor murah dan umum dipakai, dan responsnya terhadap asap, gas mudah terbakar, serta amonia sesuai kondisi Lab. DSK dan persyaratan Permenkes. Teknik pengumpulan data: observasi data sensor, wawancara calon pengguna, studi literatur, dokumentasi pengujian, dan kuesioner UEQ."}
   ],
   qa: [
+   {q: "Sampai tahap mana penelitian R&D Anda?", a: ["Sampai tahap uji coba: prototipe aplikasi web diuji di laboratorium (Lab. DSK) melalui black-box testing, pengujian tiga kondisi ruangan, dan evaluasi pengguna dengan UEQ. Produksi massal dan komersialisasi tidak dilakukan."], ref: "3.1"},
    {q: "Apa hubungan R&D dan Waterfall?", a: ["R&D adalah metode penelitian, sedangkan Waterfall adalah model pengembangan perangkat lunak di dalam langkah desain dan pembuatan produk. Tahap pengujian Waterfall sekaligus menjadi validasi produk R&D."], ref: "3.1, 3.5"},
-   {q: "Mengapa ruang uji di Lab. DSK? Di foto ada AC.", a: ["Ruang belajar mahasiswa Teknik Elektro, ada alat laboratorium, dan AC yang terpasang tidak berfungsi, sehingga udara tidak dikendalikan pendingin dan efek membuka atau menutup ruangan dapat diamati."], ref: "3.2, Gambar 4.19"},
+   {q: "Mengapa ruang uji di Lab. DSK? Di foto ada AC.", a: ["Ruang belajar mahasiswa Teknik Elektro, ada alat laboratorium, dan udaranya tidak dikendalikan pendingin, sehingga efek membuka atau menutup ruangan dapat diamati.", "Perhatikan: naskah v20 menulis ruangan belum memiliki AC, sedangkan Gambar 4.19 memperlihatkan AC. Siapkan penjelasan lisan bila ditanya, misalnya AC tersebut tidak berfungsi saat pengujian."], ref: "3.2, Gambar 4.19"},
    {q: "Siapa yang diwawancara dan apa hasilnya?", a: ["Naskah menyebut wawancara dengan calon pengguna untuk mengetahui informasi dan bentuk tampilan yang dibutuhkan. Siapkan jawaban lisan atau bukti tentang narasumber dan hasilnya, karena belum dirinci di naskah."], ref: "3.4"}
   ]
  },
@@ -330,8 +331,8 @@ const SKRIPSI = [
   id: "s-bab3-rancang", judul: "Bab III: kebutuhan, arsitektur, dan perancangan", ref: "3.5–3.8",
   isi: [
    {p: "Kebutuhan fungsional ada 13 (KF-01 sampai KF-13): menerima data JSON lewat API, memvalidasi dan mencatat data ditolak, mengklasifikasikan per gas, menentukan kategori keseluruhan dan penyebab utama, menentukan rekomendasi, menyimpan data dan hasil olahan, serta tujuh halaman (Beranda, Detail Ruangan, Riwayat, Rekomendasi, Status Perangkat, Panduan, Kuesioner). Kebutuhan non-fungsional ada 6: aksesibilitas tanpa login, pembaruan otomatis 5 detik, integritas data, kemudahan penggunaan, kemudahan pemeliharaan (ambang dan teks di berkas konfigurasi), dan batasan informasi."},
-   {p: "Arsitektur tiga lapisan (Gambar 3.1): IoT Layer (perangkat, di luar lingkup), Processing Layer (validasi, klasifikasi, rekomendasi, penyimpanan di MySQL), dan Presentation Layer (tujuh halaman Livewire untuk pengguna)."},
-   {p: "Perancangan: flowchart sistem (Gambar 3.2); use case diagram dengan dua aktor dan sepuluh use case UC-01 sampai UC-10 beserta skenario (Tabel 3.5–3.14); tiga activity diagram (penerimaan dan pengolahan data, melihat Beranda dan rekomendasi, mengisi kuesioner); ERD (Gambar 3.7); dan wireframe tujuh halaman (Gambar 3.8–3.15)."},
+   {p: "Arsitektur tiga lapisan: IoT Layer (perangkat, di luar lingkup), Processing Layer (validasi, klasifikasi, rekomendasi, penyimpanan di MySQL), dan Presentation Layer (tujuh halaman Livewire untuk pengguna)."},
+   {p: "Perancangan: flowchart sistem (Gambar 3.1); use case diagram dengan dua aktor dan sepuluh use case UC-01 sampai UC-10 beserta skenario (Tabel 3.5–3.14); tiga activity diagram (penerimaan dan pengolahan data, melihat Beranda dan rekomendasi, mengisi kuesioner); ERD (Gambar 3.6); dan wireframe tujuh halaman (Gambar 3.7–3.14)."},
    {tabel: {kepala: ["Tabel basis data", "Isi", "Relasi"], baris: [
      ["rooms", "Ruangan (kode, nama, deskripsi)", "Satu ruangan memiliki nol atau banyak perangkat"],
      ["nodes", "Perangkat (kode AIR-001, nama, status aktif)", "room_id boleh kosong; satu perangkat memiliki nol atau banyak pembacaan"],
@@ -340,11 +341,11 @@ const SKRIPSI = [
      ["ueq_responses", "Jawaban 26 butir UEQ dan nama opsional", "Berdiri sendiri"]]}}
   ],
   qa: [
-   {q: "Jelaskan arsitektur sistem Anda.", a: ["Tiga lapisan: perangkat IoT mengirim JSON lewat HTTP POST ke /api/telemetry; Processing Layer di Laravel memvalidasi, mengklasifikasikan, menentukan rekomendasi, lalu menyimpan ke MySQL; Presentation Layer menampilkan tujuh halaman yang diperbarui setiap 5 detik. Garis putus-putus pada Gambar 3.1 menandai batas lingkup pengembangan."], ref: "3.6, Gambar 3.1"},
+   {q: "Jelaskan arsitektur sistem Anda.", a: ["Tiga lapisan: perangkat IoT mengirim JSON lewat HTTP POST ke /api/telemetry; Processing Layer di Laravel memvalidasi, mengklasifikasikan, menentukan rekomendasi, lalu menyimpan ke MySQL; Presentation Layer menampilkan tujuh halaman yang diperbarui setiap 5 detik."], ref: "3.6"},
    {q: "Siapa saja aktornya dan berapa use case?", a: ["Dua aktor: Pengguna dan Perangkat IoT. Ada sepuluh use case, dari Menerima dan Memvalidasi Data ppm sampai Mengisi Kuesioner UEQ."], ref: "3.7.2, Tabel 3.5–3.14"},
    {q: "Jelaskan ERD Anda.", a: ["Lima tabel: rooms, nodes, sensor_logs, telemetry_rejections, ueq_responses. rooms ke nodes satu ke banyak (room_id boleh kosong), nodes ke sensor_logs satu ke banyak (node_id wajib). telemetry_rejections dan ueq_responses tidak berelasi karena data ditolak bisa berasal dari perangkat tak terdaftar dan jawaban kuesioner tidak terkait perangkat."], ref: "3.7.5, Gambar 3.7"},
    {q: "Mengapa kategori dan rekomendasi disimpan, bukan dihitung ulang setiap tampil?", a: ["Agar setiap data pembacaan menyimpan hasil olahan saat diterima, riwayat dan CSV tetap konsisten, dan halaman tidak perlu menghitung ulang."], ref: "KF-06, 4.1.1"},
-   {q: "Ada berapa kebutuhan non-fungsional?", a: ["Enam, KNF-01 sampai KNF-06. Gambar 2.1 juga sudah diperbaiki menjadi enam."], ref: "Tabel 3.4"}
+   {q: "Ada berapa kebutuhan non-fungsional?", a: ["Enam, KNF-01 sampai KNF-06."], ref: "Tabel 3.4"}
   ]
  },
  {
@@ -421,7 +422,7 @@ const SKRIPSI = [
    {ul: [
      "Batasan 1: nilai ppm indikator relatif terhadap baseline.",
      "Batasan 2: ambang Tabel 2.3 acuan kategori aplikasi, bukan baku mutu resmi.",
-     "Batasan 3: satu ruangan (AC tidak berfungsi) dan satu perangkat; responden terbatas mahasiswa yang belajar di sana.",
+     "Batasan 3: satu ruangan tanpa pendingin udara dan satu perangkat; responden terbatas mahasiswa yang belajar di sana.",
      "Batasan 4: Cronbach's alpha UEQ di bawah 0,7."]},
    {ol: [
      "Saran 1: kalibrasi sensor terhadap alat ukur acuan.",
