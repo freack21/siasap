@@ -1,0 +1,35 @@
+{
+ "keterangan": "Revisi v17: empat entri daftar pustaka dikoreksi sesuai halaman artikel aslinya (Kamran et al., 2024; Khoeriah Utami et al., 2025; Prajapati et al., 2023; Shinde et al., 2017). Shinde ditulis tiga penulis sehingga sitasinya menjadi Shinde et al. (2017). Bukti tautan: docs/naskah/terbaru/daftar-pustaka-bukti.md. Sitasi Shinde dan itemData keempat karya di field Mendeley diperbarui lebih dulu dengan perbarui_field_sitasi.py (field tetap utuh).",
+ "revisi": [
+  {
+   "id": "PUSTAKA-kamran2024",
+   "cari": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., & Danish, A. (2024).…07(01).",
+   "ganti": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., Danish, A., & Rehman, A. U. (2024). Air Quality and Carbon Monoxide Monitoring Using IOT-based System. *Journal of Computing & Biomedical Informatics*, *7*(01), 476–483. https://jcbi.org/index.php/Main/article/view/313",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-khoeriahutami2025",
+   "cari": "Khoeriah Utami, B., Rizqi Fajri, M., & Dwi Chaerani, A. (2025).…25–29.",
+   "ganti": "Khoeriah Utami, B., Rizqi Fajri, M., Johan, & Dwi Chaerani, A. (2025). Sistem Internet Of Things (IoT) Untuk Pemantauan Kualitas Udara Dalam Ruangan. *Jurnal Sains dan Teknologi*, *2*(2), 25–29. https://jurnal.globalscients.com/index.php/jsit/article/view/774",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-prajapati2023",
+   "cari": "Prajapati, K., Patel, H., Yadav, C., Shah, D., & Gandhi, S. (2023).…2–6.",
+   "ganti": "Prajapati, K., Patel, H., Yadav, C., Shah, D., & Gandhi, S. (2023). Advanced Air Pollution Monitoring System with Real-Time Data acquisition. *International Journal of Engineering Research & Technology*, *12*(8). https://doi.org/10.5281/zenodo.18280469",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-shinde2017",
+   "cari": "Shinde, S. R., & Karode, A. H. (2017).…103–108.",
+   "ganti": "Shinde, S. R., Karode, A. H., & Suralkar, S. R. (2017). Review on IoT Based Environment Monitoring System. *International Journal of Electronics and Communication Engineering and Technology*, *8*(2), 103–108. https://iaeme.com/Home/article_id/IJECET_08_02_014",
+   "tegak": true
+  },
+  {
+   "id": "TABEL-2.1-prajapati",
+   "cari": "Advanced Air Pollution Monitoring System with Real - Time Data acquisition",
+   "ganti": "Advanced Air Pollution Monitoring System with Real-Time Data acquisition",
+   "urutan": 1
+  }
+ ]
+}
