@@ -1,0 +1,47 @@
+{
+ "keterangan": "Revisi v15: diagram arsitektur sistem (Gambar 3.1 baru, poin 11), Gambar 2.1 Waterfall dibuat ulang beresolusi tinggi dengan jumlah kebutuhan non-fungsional yang benar (6) dan tahap pemeliharaan yang selaras dengan subbab 3.5, serta ringkasan Sung dan Hsiao (2021) dan Wibowo et al. (2024) di subbab 2.1 diselaraskan dengan judul penelitiannya. Rujukan wireframe Halaman Panduan Sistem melengkapi kedua bagiannya.",
+ "revisi": [
+  {
+   "id": "P11-3.6",
+   "cari": "Pembagian ini bertujuan memisahkan fungsi sistem secara modular sehingga memudahkan pengembangan, pemeliharaan, dan pengujian.",
+   "ganti": "Pembagian ini bertujuan memisahkan fungsi sistem secara modular sehingga memudahkan pengembangan, pemeliharaan, dan pengujian. Hubungan ketiga lapisan, termasuk batas antara perangkat keras IoT yang berada di luar lingkup penelitian dan aplikasi web yang dikembangkan, ditunjukkan pada Gambar 3.1."
+  },
+  {
+   "id": "P11-3.6-gambar",
+   "cari": "Dashboard dirancang agar mudah dipahami sehingga pengguna dapat mengambil langkah preventif",
+   "ganti": "Dashboard dirancang agar mudah dipahami sehingga pengguna dapat mengambil langkah preventif",
+   "sisip_paragraf": [
+    {
+     "gambar": "/tmp/claude-0/-home-user-siasap/c0f0d03e-0d3c-59a9-91f3-f06d148d76b5/scratchpad/naskah-v15/3-arsitektur.png",
+     "lebar_cm": 13.5
+    },
+    {
+     "teks": "Gambar 3.1 Arsitektur Sistem SIMKU",
+     "gaya": "Heading5"
+    }
+   ]
+  },
+  {
+   "id": "GBR-2.1",
+   "cari": "Gambar 2.1 Diagram Desain Sistem Menggunakan Metode Waterfall",
+   "utuh": true,
+   "ganti_gambar": "/tmp/claude-0/-home-user-siasap/c0f0d03e-0d3c-59a9-91f3-f06d148d76b5/scratchpad/naskah-v15/2-waterfall.png",
+   "lebar_cm": 14.0
+  },
+  {
+   "id": "P21-sung",
+   "cari": "Akan tetapi, penelitian ini tidak secara khusus membahas penerapan sistem pada konteks kualitas udara dalam ruangan.",
+   "ganti": "Penelitian tersebut menerapkan dashboard pada pemantauan kualitas udara dalam ruangan, dengan penyajian yang berfokus pada visualisasi data sensor."
+  },
+  {
+   "id": "P21-wibowo",
+   "cari": "yang mengembangkan sistem monitoring kualitas udara dalam ruangan berbasis Internet of Things dengan memanfaatkan sensor gas",
+   "ganti": "yang mengembangkan sistem monitoring kualitas udara dan emisi asap berbasis Internet of Things di halte bus wilayah perkotaan dengan memanfaatkan sensor gas"
+  },
+  {
+   "id": "F14-panduan",
+   "cari": "diimplementasikan sesuai wireframe pada Gambar 3.11 dalam dua bagian",
+   "ganti": "diimplementasikan sesuai wireframe pada Gambar 3.10 dan Gambar 3.11 dalam dua bagian"
+  }
+ ]
+}
