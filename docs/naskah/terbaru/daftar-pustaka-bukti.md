@@ -1,4 +1,4 @@
-# Bukti daftar pustaka naskah v19
+# Bukti daftar pustaka naskah v20
 
 69 entri, semuanya punya tautan (dan DOI bila ada). Diperiksa 5 Desember 2026.
 
@@ -32,9 +32,9 @@ Jenis bukti: **DOI** = terdaftar di Crossref/DOI.org dan judulnya cocok; **Halam
 | 24 | Hoffer (2016). Modern database management | Katalog | https://openlibrary.org/books/OL28422980M |  |
 | 25 | International Organization for Standardization (1985). Information processing — Documentation symbols and conventions for data, program | Cloudflare | https://www.iso.org/standard/11955.html |  |
 | 26 | Kafidhah (2026). Article Implementation of the Waterfall Model in the Design and Development of a | DOI | https://doi.org/10.55732/40sz5917 |  |
-| 27 | Kamran (2024). Air Quality and Carbon Monoxide Monitoring Using IOT-based System | Halaman | https://jcbi.org/index.php/Main/article/view/313 | Dikoreksi di naskah v19. Sebelumnya: 5 penulis tanpa nama jurnal. Asli: 6 penulis (+ Attique Ur Rehman), Journal of Computing & Biomedical Informatics, 7(01), 476–483. |
+| 27 | Kamran (2024). Air Quality and Carbon Monoxide Monitoring Using IOT-based System | Halaman | https://jcbi.org/index.php/Main/article/view/313 | Di naskah v20 masih tertulis seperti v13 (tidak diubah); data asli ada di koreksi-pustaka-mendeley.bib. Di v13: 5 penulis tanpa nama jurnal. Asli: 6 penulis (+ Attique Ur Rehman), Journal of Computing & Biomedical Informatics, 7(01), 476–483. |
 | 28 | Kementerian Kesehatan Republik Indonesia (2023). Peraturan Menteri Kesehatan Republik Indonesia Nomor 2 Tahun 2023 tentang Peratu | Halaman | https://jdih.kemkes.go.id/storage/documents/pdfs/2023permenkes002.pdf |  |
-| 29 | Khoeriah Utami (2025). Sistem Internet of Things (IoT) untuk pemantauan kualitas udara dalam ruangan | Halaman | https://jurnal.globalscients.com/index.php/jsit/article/view/774 | Dikoreksi di naskah v19. Sebelumnya: judul diawali "Jurnal Sains dan Teknologi" (salah baca PDF) dan penulis Johan terlewat. ISSN 3063-9980. |
+| 29 | Khoeriah Utami (2025). Sistem Internet of Things (IoT) untuk pemantauan kualitas udara dalam ruangan | Halaman | https://jurnal.globalscients.com/index.php/jsit/article/view/774 | Di naskah v20 masih tertulis seperti v13 (tidak diubah); data asli ada di koreksi-pustaka-mendeley.bib. Di v13: judul diawali "Jurnal Sains dan Teknologi" (salah baca PDF) dan penulis Johan terlewat. ISSN 3063-9980. |
 | 30 | Laravel (2026). Laravel documentation | Halaman | https://laravel.com/docs/13.x |  |
 | 31 | Laugwitz (2008). Construction and evaluation of a user experience questionnaire | DOI | https://doi.org/10.1007/978-3-540-89350-9_6 |  |
 | 32 | Lestari (2025). Sistem monitoring dan deteksi kebocoran gas LPG berbasis IoT dengan notifikasi r | DOI | https://doi.org/10.58794/jekin.v5i3.1644 |  |
@@ -48,7 +48,7 @@ Jenis bukti: **DOI** = terdaftar di Crossref/DOI.org dan judulnya cocok; **Halam
 | 40 | Oracle Corporation (2026). MySQL 8.4 reference manual | Halaman | https://dev.mysql.com/doc/refman/8.4/en/ |  |
 | 41 | Pedregosa (2011). Scikit-learn : Machine Learning in Python | Halaman | https://jmlr.org/papers/v12/pedregosa11a.html |  |
 | 42 | Persily (2017). Carbon dioxide generation rates for building occupants | DOI | https://doi.org/10.1111/ina.12383 |  |
-| 43 | Prajapati (2023). Advanced air pollution monitoring system with real-time data acquisition | DOI | https://www.ijert.org/advanced-air-pollution-monitoring-system-with-real-time-data-acquisition | Dikoreksi di naskah v19. Sebelumnya: tanpa nama jurnal. Asli: International Journal of Engineering Research & Technology (IJERT), 12(8); DOI Zenodo. |
+| 43 | Prajapati (2023). Advanced air pollution monitoring system with real-time data acquisition | DOI | https://www.ijert.org/advanced-air-pollution-monitoring-system-with-real-time-data-acquisition | Di naskah v20 masih tertulis seperti v13 (tidak diubah); data asli ada di koreksi-pustaka-mendeley.bib. Di v13: tanpa nama jurnal. Asli: International Journal of Engineering Research & Technology (IJERT), 12(8); DOI Zenodo. |
 | 44 | Pratrian (2026). Development of Web and Mobile Health Services Information System Using Waterfall | DOI | https://doi.org/10.31294/co-science.v6i1.10072 |  |
 | 45 | Pressman (2020). Software engineering: A practitioner's approach | Katalog | https://openlibrary.org/books/OL28345690M |  |
 | 46 | Putri Adisti (2025). Implementasi Sistem Dashboard Untuk Visualisasi Data Monitoring Penagihan Dengan | DOI | https://doi.org/10.36040/jati.v9i2.12744 |  |
@@ -59,7 +59,7 @@ Jenis bukti: **DOI** = terdaftar di Crossref/DOI.org dan judulnya cocok; **Halam
 | 51 | Santoso (2016). Measuring user experience of the student-centered e-learning environment | DOI | https://doi.org/10.9743/jeo.2016.1.5 |  |
 | 52 | Schrepp (2023). User Experience Questionnaire handbook | Halaman | https://www.ueq-online.org/Material/Handbook.pdf |  |
 | 53 | Schrepp (2017). Construction of a benchmark for the User Experience Questionnaire (UEQ) | DOI | https://doi.org/10.9781/ijimai.2017.445 |  |
-| 54 | Shinde (2017). Review on IoT based environment monitoring system | Halaman | https://iaeme.com/Home/article_id/IJECET_08_02_014 | Dikoreksi di naskah v19. Sebelumnya: judul terpotong, tanpa jurnal. Asli: "Review on IoT Based Environment Monitoring System", + penulis S. R. Suralkar, IJECET 8(2), 103–108. |
+| 54 | Shinde (2017). Review on IoT based environment monitoring system | Halaman | https://iaeme.com/Home/article_id/IJECET_08_02_014 | Di naskah v20 masih tertulis seperti v13 (tidak diubah); data asli ada di koreksi-pustaka-mendeley.bib. Di v13: judul terpotong, tanpa jurnal. Asli: "Review on IoT Based Environment Monitoring System", + penulis S. R. Suralkar, IJECET 8(2), 103–108. |
 | 55 | Solihat (2026). Sistem pemantauan kualitas udara berbasis ESP32 menggunakan sensor gas MQ-135 da | DOI | https://doi.org/10.23960/jitet.v14i1.5568 |  |
 | 56 | Sommerville (2016). Software engineering | Katalog | https://openlibrary.org/books/OL28179584M |  |
 | 57 | Sugiyono (2019). Metode penelitian kuantitatif, kualitatif, dan R&D | Katalog | https://inlislite.ipdn.ac.id/opac/detail-opac?id=2980 |  |
