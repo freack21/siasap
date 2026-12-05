@@ -100,7 +100,7 @@ footer a { color: var(--accent); }
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Bahan belajar sidang · SIMKU · naskah v18</div>
+    <div class="eyebrow">Bahan belajar sidang · SIMKU · naskah v19</div>
     <h1>Panduan Belajar SIMKU</h1>
     <p class="lead">Ringkasan skripsi dari latar belakang sampai kesimpulan, termasuk pengertian istilah seperti UEQ dan ERD, serta ringkasan cara kerja aplikasi web. Setiap bagian ditutup dengan potensi pertanyaan beserta jawaban dan rujukan subbab atau berkasnya.</p>
   </header>
@@ -124,7 +124,7 @@ footer a { color: var(--accent); }
 
   <main id="daftar" role="tabpanel"></main>
 @endverbatim
-  <footer>Isi bersandar pada naskah v18 dan kode aplikasi. Bila naskah direvisi, cocokkan ulang angka dan nomor subbab. Latihan tanya-jawab per topik juga ada di <a href="{{ route('latihan-sidang') }}">halaman latihan sidang</a>.</footer>
+  <footer>Isi bersandar pada naskah v19 dan kode aplikasi. Bila naskah direvisi, cocokkan ulang angka dan nomor subbab. Latihan tanya-jawab per topik juga ada di <a href="{{ route('latihan-sidang') }}">halaman latihan sidang</a>.</footer>
 </div>
 @verbatim
 <script>
@@ -173,7 +173,8 @@ const SKRIPSI = [
   ],
   qa: [
    {q: "Apa masalah utama yang ingin diselesaikan?", a: ["Data sensor masih berupa angka ppm dan grafik yang sulit dipahami pengguna awam dan belum disertai saran tindakan. Aplikasi menerjemahkannya menjadi kategori, penyebab utama, dan saran."], ref: "1.1"},
-   {q: "Mengapa empat gas itu yang dipilih?", a: ["CO₂ berkaitan dengan jumlah penghuni dan ventilasi; CO dan H₂ dengan asap atau gas mudah terbakar, misalnya dari praktikum menyolder; NH₃ dengan bahan pembersih. Keempatnya bisa dibaca sensor MQ-135 dan MQ-2 yang murah dan umum dipakai."], ref: "1.1, 3.3"},
+   {q: "Mengapa empat gas itu yang dipilih?", a: ["CO₂ berkaitan dengan jumlah penghuni dan ventilasi; CO dan H₂ dengan asap atau gas mudah terbakar, misalnya dari praktikum menyolder; NH₃ dengan bahan pembersih. Ketiganya juga aspek kesehatan udara dalam ruang menurut Permenkes 2/2023 (baku mutu CO dan CO₂, bebas asap dan bau amoniak). Baru setelah itu: keempatnya bisa dibaca sensor MQ-135 dan MQ-2 yang murah dan umum dipakai. Jadi alasannya kesehatan dan studi kasus, perangkat hanya menyesuaikan."], ref: "1.1, 2.2, 3.3"},
+   {q: "Apa kaitan setiap gas dengan kesehatan?", a: ["CO₂ dari pernapasan, indikator kecukupan ventilasi (Persily & de Jonge, 2017). CO tidak berwarna dan tidak berbau, dari pembakaran tidak sempurna, berbahaya pada kadar tinggi (EPA). NH₃ dari bahan pembersih, iritan mata, tenggorokan, dan paru-paru pada kadar tinggi (ATSDR). H₂ gas mudah terbakar; dipakai sebagai indikator asap atau gas mudah terbakar, bukan ukuran polutan beracun."], ref: "2.2"},
    {q: "Di proposal ada prediksi 10 menit. Sekarang di mana?", a: ["Prediksi dan analisis tren dikeluarkan dari lingkup sesuai masukan seminar proposal agar fokus RPL dan tidak overclaim. Sistem hanya menyajikan kondisi terkini; grafik dan riwayat hanya ditampilkan."], ref: "1.4 butir 8, 3.10.1"},
    {q: "Mengapa tanpa login?", a: ["Informasi kualitas udara ruangan bersifat publik bagi penghuni, sehingga aktor hanya Pengguna dan Perangkat IoT tanpa panel administrator."], ref: "1.4 butir 10, 3.7.2"},
    {q: "Debu tidak diukur, padahal ruangan dimasuki dengan sepatu. Mengapa?", a: ["Perangkat hanya memiliki sensor gas. Pengukuran partikulat berada di luar lingkup dan menjadi saran penelitian berikutnya."], ref: "1.4 butir 5, 5.2 butir 4"}
@@ -191,10 +192,10 @@ const SKRIPSI = [
    {p: "Gap: penelitian terdahulu umumnya berhenti pada nilai ppm dan label kategori, belum menunjukkan gas penyebab dan saran tindakan preventif, dan pengujiannya lebih banyak pada keakuratan sensor, belum pada fungsionalitas aplikasi di kondisi ruangan nyata dan pengalaman pengguna."}
   ],
   qa: [
-   {q: "Apa gap penelitian Anda?", a: ["Penyebab utama dan saran tindakan preventif berbasis aturan belum disajikan pada penelitian terdahulu, dan pengujian belum mencakup fungsionalitas aplikasi di beberapa kondisi ruangan nyata serta evaluasi UEQ."], ref: "2.1"},
+   {q: "Apa gap penelitian Anda?", a: ["Tiga celah dari Tabel 2.2: (1) penelitian terdahulu berhenti pada nilai, grafik, atau label kategori, belum menunjukkan gas penyebab dan saran tindakan; (2) aturan dipakai untuk kategori (Haryanto et al., 2024), belum untuk memilih saran; (3) pengujian menilai sensor dan perangkat, belum respons aplikasi di beberapa kondisi ruangan nyata dan belum ada evaluasi UEQ. Penelitian ini mengisinya di ruang belajar Lab. DSK."], ref: "2.1, Tabel 2.2"},
    {q: "Mengapa referensi itu yang dipilih?", a: ["Karena berkaitan dengan metode dan teknik penelitian: arsitektur monitoring IoT dan web, pemakaian sensor MQ sebagai indikator relatif, klasifikasi berbasis aturan, dan prediksi sebagai pembanding."], ref: "2.1 (paragraf sintesis), Tabel 2.2"},
    {q: "Apa beda penelitian Anda dengan Haryanto et al. (2024)?", a: ["Keduanya memakai aturan untuk menentukan kategori. Penelitian ini memakai aturan untuk dua keperluan: kategori setiap gas dan pemilihan saran tindakan untuk setiap kategori, ditambah gas penyebab utama."], ref: "Tabel 2.2 baris 9"},
-   {q: "Bisakah semua pustaka ditunjukkan sumbernya?", a: ["Bisa. Seluruh 67 entri daftar pustaka punya DOI atau URL yang sudah diperiksa; daftarnya di docs/naskah/terbaru/daftar-pustaka-bukti.md dan berkas impor Mendeley daftar-pustaka-lengkap.ris. Buku cetak dibuktikan dengan catatan katalog berisi ISBN."], ref: "Daftar Pustaka"},
+   {q: "Bisakah semua pustaka ditunjukkan sumbernya?", a: ["Bisa. Seluruh 69 entri daftar pustaka punya DOI atau URL yang sudah diperiksa; daftarnya di docs/naskah/terbaru/daftar-pustaka-bukti.md dan berkas impor Mendeley daftar-pustaka-lengkap.ris. Buku cetak dibuktikan dengan catatan katalog berisi ISBN."], ref: "Daftar Pustaka"},
    {q: "Apa kekurangan penelitian terdahulu menurut Anda?", a: ["Rangkumannya ada di kolom Kekurangan Tabel 2.2, misalnya belum ada saran tindakan, informasi masih berupa nilai dan grafik, atau konteksnya bukan ruang belajar."], ref: "Tabel 2.2"}
   ]
  },
@@ -244,6 +245,7 @@ const SKRIPSI = [
   qa: [
    {q: "Dari mana angka ambang 50, 100, 150 ppm untuk CO₂?", a: ["Dari Solihat et al. (2026), yang memakai sensor MQ-135 dan MQ-2 dengan rumus konversi yang sama dengan perangkat penelitian ini. Ambang ini acuan kategori aplikasi, bukan baku mutu resmi."], ref: "2.10, Tabel 2.3, 1.4 butir 9"},
    {q: "Referensi Indonesia apa yang dipakai untuk kualitas udara ruangan?", a: ["Permenkes Nomor 2 Tahun 2023. Dipakai di tiga tempat: (1) pembanding ambang, yaitu baku mutu CO 9 ppm dan CO₂ 1.000 ppm rata-rata 8 jam di subbab 2.10, beserta alasan tidak bisa dibandingkan langsung; (2) dasar bahwa CO₂, CO, amonia, dan asap memang aspek kesehatan udara dalam ruang, sehingga empat gas yang diklasifikasikan relevan; (3) dasar saran tindakan, yaitu persyaratan ventilasi, terhindar dari asap, bebas bau amoniak, anjuran ventilasi alami atau mekanik, dan KIE lewat media elektronik di subbab 2.11 dan 3.10.1."], ref: "2.10, 2.11, 3.10.1"},
+   {q: "Apakah ada SNI yang bisa dibandingkan?", a: ["SNI 19-0232-2005 tentang NAB zat kimia di udara tempat kerja: CO 25 ppm, CO₂ 5.000 ppm, NH₃ 25 ppm, H₂ tanpa NAB numerik. NAB adalah rata-rata tertimbang waktu untuk tenaga kerja maksimal 8 jam per hari atau 40 jam per minggu, dengan paparan singkat 15 menit. Permenkes 2/2023 lebih ketat (CO 9 ppm) karena untuk udara dalam ruang yang dipakai masyarakat umum. Keduanya tidak bisa dibandingkan langsung dengan nilai relatif setiap 5 detik, jadi dipakai sebagai pembanding dan dasar relevansi gas."], ref: "2.10"},
    {q: "Mengapa tidak memakai standar Indonesia?", a: ["Permenkes Nomor 2 Tahun 2023 berlaku untuk konsentrasi absolut yang diukur alat terkalibrasi dan dirata-ratakan 8 jam, sedangkan SIMKU menerima indikator relatif setiap 5 detik dari sensor yang tidak selektif. Peraturan itu dipakai sebagai acuan bahwa CO₂, CO, amonia, dan asap adalah aspek kesehatan udara dalam ruang, bukan sebagai ambang kategori."], ref: "2.10"},
    {q: "Bagaimana kategori keseluruhan ditentukan? Mengapa terburuk?", a: ["Diambil dari kategori terburuk di antara keempat gas, karena satu gas yang buruk sudah cukup menandakan penurunan kualitas udara (pendekatan konservatif)."], ref: "3.9.2"},
    {q: "Berapa kategori untuk CO₂ 49,99 ppm dan 50 ppm?", a: ["49,99 ppm Baik, 50 ppm Sedang, karena batasnya eksklusif. Ini diuji dengan analisis nilai batas pada Tabel 4.4."], ref: "2.15, Tabel 4.4"}
@@ -263,7 +265,8 @@ const SKRIPSI = [
   ],
   qa: [
    {q: "Dari mana sumber isi rekomendasi?", a: ["Jenis tindakan dari tiga strategi U.S. EPA, tingkat urgensi dari prinsip penyampaian AQI, dan selaras dengan persyaratan serta anjuran Permenkes Nomor 2 Tahun 2023. Pemetaannya ke empat kategori adalah rancangan peneliti yang umum dan bukan saran medis."], ref: "2.11, 3.10.1"},
-   {q: "Apakah ini health advisory?", a: ["Bukan. Ini tindakan preventif sederhana yang umum, bukan saran medis atau diagnosis; hal itu juga dinyatakan di halaman Rekomendasi dan Panduan."], ref: "3.10.1"},
+   {q: "Apakah ini health advisory?", a: ["Bukan, namanya rekomendasi tindakan preventif. Anjuran kesehatan resmi seperti pernyataan kehati-hatian AQI disusun lembaga berwenang dari konsentrasi terukur dan risiko kesehatan. SIMKU hanya memetakan kategori indikator relatif ke tindakan umum (ventilasi, kurangi sumber), bukan saran medis atau diagnosis."], ref: "2.11, 3.10.1"},
+   {q: "Dari mana durasi paparan untuk rekomendasi?", a: ["Rekomendasi tidak memakai durasi paparan, hanya kategori data terbaru. Angka 8 jam (Permenkes, SNI) dan 15 menit (SNI) adalah periode rata-rata pengukuran dengan alat yang sesuai, sehingga tidak dipakai untuk pembacaan setiap 5 detik. Saran juga tidak menyebut batas waktu berada di ruangan."], ref: "3.10.1"},
    {q: "Mengapa tidak memakai machine learning atau fuzzy?", a: ["Aturan berbasis kategori mudah diterapkan real-time, transparan, dan setiap kategori menghasilkan satu saran pasti sehingga mudah diuji. Prediksi juga berada di luar lingkup."], ref: "3.10.4"},
    {q: "Mengapa rekomendasi hanya dari kategori keseluruhan, bukan per gas?", a: ["Agar saran tunggal dan jelas bagi pengguna awam. Informasi per gas tetap tampil sebagai kategori setiap gas dan penyebab utama di samping rekomendasi."], ref: "3.10.1"}
   ]
@@ -301,7 +304,9 @@ const SKRIPSI = [
    {p: "Jawaban 1–7 diubah ke −3 sampai +3. Butir 3, 4, 5, 9, 10, 12, 17, 18, 19, 21, 23, 24, dan 25 dibalik karena kata positifnya di kiri. Rata-rata skala > 0,8 berarti positif, −0,8 sampai 0,8 netral, < −0,8 negatif. Cronbach's alpha > 0,7 menandakan butir dalam satu skala konsisten. Rata-rata skala dibandingkan benchmark Schrepp et al. (2017): Excellent, Good, Above Average, Below Average, Bad. Versi Bahasa Indonesia: Santoso et al. (2016)."}
   ],
   qa: [
-   {q: "Mengapa Waterfall, bukan Agile?", a: ["Kebutuhan aplikasi sudah ditentukan sejak awal sehingga tahapan bisa dijalankan berurutan dan sistematis serta mudah didokumentasikan."], ref: "2.14, 3.5"},
+   {q: "Mengapa Waterfall, bukan Agile?", a: ["Waterfall tepat bila kebutuhan sudah jelas dan kecil kemungkinannya berubah (Sommerville, 2016; Pressman & Maxim, 2020). Di sini format data perangkat, empat gas, ambang Solihat, dan aturan rekomendasi sudah tetap sebelum pembangunan, dan aplikasi dikerjakan satu orang dalam waktu terbatas."], ref: "2.14, 3.5"},
+   {q: "Apa kelebihan dan kekurangan Waterfall?", a: ["Kelebihan: setiap tahap menghasilkan dokumen sebelum lanjut, sehingga proses terlihat dan kemajuan mudah dipantau. Kekurangan: tahapnya kaku, sulit menyesuaikan diri bila kebutuhan berubah di tengah jalan."], ref: "2.14"},
+   {q: "Bagaimana Waterfall diterapkan di aplikasi Anda?", a: ["Analisis kebutuhan: 13 KF dan 6 KNF (3.5.1). Desain: arsitektur, flowchart, use case, activity diagram, ERD, wireframe (3.6–3.8). Implementasi: Laravel, Livewire, Tailwind CSS, Chart.js, MySQL (4.1). Pengujian: black-box dari kebutuhan dan UEQ (4.2–4.4). Pemeliharaan: terbatas pada perbaikan selama pengembangan."], ref: "3.5"},
    {q: "Mengapa black-box, bukan white-box?", a: ["Tujuannya memastikan fungsi sesuai kebutuhan pengguna, jadi diuji dari masukan dan keluaran tanpa melihat kode, dengan equivalence partitioning dan boundary value analysis."], ref: "2.15"},
    {q: "Mengapa UEQ, bukan SUS?", a: ["UEQ mengukur aspek kegunaan (efisiensi, kejelasan, ketepatan) sekaligus pengalaman (stimulasi, kebaruan), memiliki benchmark, dan sudah tersedia versi Bahasa Indonesia."], ref: "2.16"},
    {q: "Mengapa sebagian butir UEQ dibalik?", a: ["Posisi kata positif diacak; pada 13 butir kata positifnya di kiri, sehingga nilainya dibalik agar +3 selalu berarti paling positif."], ref: "2.16.2, 3.12.6"},
@@ -315,7 +320,7 @@ const SKRIPSI = [
    {tabel: {kepala: ["Langkah", "Status"], baris: [
      ["1 Potensi dan masalah", "Dilakukan"], ["2 Pengumpulan data", "Dilakukan"], ["3 Desain produk", "Dilakukan"],
      ["4 Validasi desain", "Tidak dilakukan terpisah"], ["5 Revisi desain", "Tidak dilakukan terpisah"],
-     ["6 Uji coba produk", "Dilakukan (black-box dan tiga kondisi ruangan)"], ["7 Revisi produk", "Tidak dilakukan; hasil uji coba dievaluasi di 4.5"],
+     ["6 Uji coba produk", "Dilakukan (black-box dan tiga kondisi ruangan)"], ["7 Revisi produk", "Tidak diperlukan"],
      ["8 Uji coba pemakaian", "Dilakukan terbatas (UEQ)"], ["9 Revisi produk", "Tidak dilakukan; jadi saran"], ["10 Produksi massal", "Tidak dilakukan"]]}},
    {p: "Produk berhenti pada prototipe yang diuji di satu ruangan, tanpa produksi massal atau komersialisasi."},
    {p: "Lab. DSK dipilih karena: dipakai belajar mengajar mahasiswa Teknik Elektro UNRI (jurusan yang menaungi Prodi S1 Teknik Informatika), ada alat laboratorium sehingga mewakili ruang praktikum, dan AC terpasang tetapi tidak berfungsi sehingga udara tidak dikendalikan pendingin."},
@@ -323,7 +328,7 @@ const SKRIPSI = [
   ],
   qa: [
    {q: "Sampai tahap mana penelitian R&D Anda?", a: ["Sampai uji coba produk dan uji coba pemakaian terbatas. Validasi desain oleh ahli, revisi berdasarkan uji pemakaian, dan produksi massal tidak dilakukan; produk berupa prototipe yang diuji di Lab. DSK."], ref: "3.1, Tabel 3.1"},
-   {q: "Mengapa revisi produk (langkah 7) tidak dilakukan, padahal ada hasil sesuai sebagian?", a: ["Hasil uji coba tetap dievaluasi di subbab 4.5. Tidak ditemukan kesalahan fungsi karena 29 skenario black-box Valid dan kategori 180 data sesuai ambang. Hasil sesuai sebagian pada ruangan tertutup berasal dari kondisi pengujian, yaitu CO₂ tidak mencapai ambang Sedang, bukan dari kesalahan aplikasi, sehingga yang perlu diulang adalah pengujiannya, dan itu menjadi saran (5.2)."], ref: "Tabel 3.1 langkah 7, 4.5, 5.2"},
+   {q: "Mengapa revisi produk (langkah 7) tidak diperlukan, padahal ada hasil sesuai sebagian?", a: ["Uji coba tidak menemukan kesalahan fungsi: 29 skenario black-box Valid dan kategori 180 data sesuai ambang. Hasil sesuai sebagian pada ruangan tertutup berasal dari kondisi pengujian, yaitu CO₂ tidak mencapai ambang Sedang, bukan dari kesalahan aplikasi. Jadi yang perlu diulang pengujiannya, bukan produknya, dan itu dicatat sebagai keterbatasan dan saran."], ref: "Tabel 3.1, 4.5, 5.2"},
    {q: "Apa hubungan R&D dan Waterfall?", a: ["R&D adalah metode penelitian, sedangkan Waterfall adalah model pengembangan perangkat lunak di dalam langkah desain dan pembuatan produk. Tahap pengujian Waterfall sekaligus menjadi validasi produk R&D."], ref: "3.1, 3.5"},
    {q: "Mengapa ruang uji di Lab. DSK? Di foto ada AC.", a: ["Ruang belajar mahasiswa Teknik Elektro, ada alat laboratorium, dan AC yang terpasang tidak berfungsi, sehingga udara tidak dikendalikan pendingin dan efek membuka atau menutup ruangan dapat diamati."], ref: "3.2, Gambar 4.19"},
    {q: "Siapa yang diwawancara dan apa hasilnya?", a: ["Naskah menyebut wawancara dengan calon pengguna untuk mengetahui informasi dan bentuk tampilan yang dibutuhkan. Siapkan jawaban lisan atau bukti tentang narasumber dan hasilnya, karena belum dirinci di naskah."], ref: "3.4"}
@@ -392,6 +397,8 @@ const SKRIPSI = [
   qa: [
    {q: "Mengapa skenario ruangan tertutup hanya sesuai sebagian?", a: ["CO₂ tidak naik bertahap dan tidak mencapai ambang Sedang dalam 5 menit, sehingga perubahan kategori yang diharapkan tidak teramati. Aplikasi tetap bekerja benar: puncak CO₂ 13,92 ppm masih di bawah ambang Sedang 50 ppm, jadi kategori Baik memang yang seharusnya tampil. Yang tidak terjadi adalah kenaikan CO₂ yang diharapkan dari kondisi ruangan, bukan kesalahan klasifikasi. Durasi 5 menit kemungkinan terlalu singkat dan penghuninya sedikit, sehingga pengujian ulang dengan durasi lebih lama dijadikan saran."], ref: "4.3"},
    {q: "Mengapa CO₂ dan NH₃ ikut tinggi saat berasap?", a: ["Karena sensor MQ-135 tidak selektif dan merespons asap; yang dinilai adalah kesesuaian kategori dan rekomendasi dengan nilai yang diterima, bukan ketepatan ppm per gas."], ref: "4.3, 2.5"},
+   {q: "Rokok elektronik tidak membakar, kenapa CO sampai 115 ppm?", a: ["Rokok elektronik memanaskan cairan menjadi aerosol (CDC, 2024), jadi angka berlabel CO itu bukan kadar karbon monoksida sebenarnya, melainkan respons MQ-2 yang tidak selektif terhadap aerosol. Kategori naik-turun karena hembusan tidak terus-menerus: kadar dekat sensor naik lalu turun saat aerosol menyebar."], ref: "4.3"},
+   {q: "Apakah hasil ruangan tertutup sesuai teori?", a: ["Teorinya CO₂ naik bertahap dari pernapasan saat ventilasi berkurang, lajunya tergantung jumlah penghuni, aktivitas, volume, dan ventilasi (Persily & de Jonge, 2017). Data menunjukkan lonjakan sesaat, bukan kenaikan bertahap, dan NH₃ dari sensor yang sama juga naik, jadi itu respons sensor MQ-135 secara umum. Skenario ini belum membuktikan respons terhadap kenaikan CO₂."], ref: "4.3"},
    {q: "Apakah pengujian ini menilai akurasi ppm?", a: ["Tidak. Yang dinilai apakah kategori dan rekomendasi berubah mengikuti kondisi ruangan dan sesuai ambang serta aturan."], ref: "4.3"},
    {q: "Mengapa nilai banyak yang 0,00 ppm?", a: ["Nilai dihitung relatif terhadap baseline; 0,00 berarti tidak ada kenaikan dibanding kondisi saat perangkat dinyalakan."], ref: "4.3, 2.5"}
   ]
@@ -407,10 +414,10 @@ const SKRIPSI = [
    {p: "Keenam skala positif dan batas bawah interval 95% semuanya di atas 0,8. Butir tertinggi: rumit–sederhana (2,19) dan jelas–membingungkan (2,15). Terendah: kreatif–monoton dan bermanfaat–kurang bermanfaat (1,22). Cronbach's alpha keenam skala di bawah 0,7, sehingga hasil dibaca sebagai gambaran umum kesan responden. Pembalikan butir sudah diperiksa dan benar: rata-rata jawaban mentah butir yang kata positifnya di kiri 2,44, butir lainnya 5,67, dan hanya 7% jawaban butir positif-kiri yang condong negatif."}
   ],
   qa: [
-   {q: "Mengapa 34 masuk tetapi hanya 27 diolah?", a: ["Tujuh jawaban dikeluarkan dengan heuristik Handbook UEQ (Schrepp, 2023) karena selisih nilai butir dalam satu skala lebih dari 3 pada tiga skala atau lebih, yang menandakan jawaban tidak konsisten. Tidak ada yang menjawab nilai sama lebih dari 15 butir."], ref: "4.4"},
+   {q: "Di basis data ada 34 jawaban, mengapa yang diolah 27?", a: ["Tujuh jawaban dikeluarkan dengan heuristik Handbook UEQ (Schrepp, 2023) karena selisih nilai butir dalam satu skala lebih dari 3 pada tiga skala atau lebih, yang menandakan jawaban tidak konsisten. Tidak ada yang menjawab nilai sama lebih dari 15 butir."], ref: "4.4"},
    {q: "Jawaban mana yang dikeluarkan dan apa buktinya?", a: ["Id 3, 73, 77, 86, 87, 90, dan 95; masing-masing rentangnya lebih dari 3 pada 3–4 skala. Buktinya berkas docs/naskah/terbaru/ueq-bukti-penyaringan.csv: 34 jawaban tanpa nama, rentang tiap skala, jumlah skala yang melanggar, dan statusnya. Perhitungan ulang dari data mentah menghasilkan 27 id yang sama dengan yang diolah."], ref: "4.4, ueq-bukti-penyaringan.csv"},
    {q: "Bagaimana Anda memastikan pembalikan butir sudah benar?", a: ["Butir dan urutan kiri-kanan di formulir sama dengan versi resmi UEQ Bahasa Indonesia, dan daftar butir yang dibalik sesuai versi resmi. Datanya juga menunjukkan responden membaca arah dengan benar: butir positif-kiri rata-rata mentah 2,44, butir positif-kanan 5,67, dan hanya 7% jawaban butir positif-kiri yang condong ke sisi negatif. Korelasi butir dengan total skalanya mendekati nol baik pada butir yang dibalik maupun tidak, jadi alpha rendah bukan akibat salah balik."], ref: "4.4"},
-   {q: "Alpha Anda rendah bahkan negatif. Bagaimana menyikapinya?", a: ["Jujur diakui sebagai keterbatasan: jawaban dalam satu skala belum konsisten, sehingga rata-rata skala dibaca sebagai gambaran umum, bukan ukuran yang andal per skala. Pembalikan butir sudah diperiksa dan bukan penyebabnya. Variasi antarresponden yang kecil (simpangan baku skala 0,45–0,87) dan jumlah responden yang terbatas dapat membuat alpha tidak stabil, tetapi penyebab pastinya tidak dapat dipastikan dari data ini. Jangan menebak lebih jauh dari itu."], ref: "4.4, 4.5 batasan keempat"},
+   {q: "Alpha Anda rendah bahkan negatif. Bagaimana menyikapinya?", a: ["Jujur diakui sebagai keterbatasan: jawaban dalam satu skala belum konsisten, sehingga rata-rata skala dibaca sebagai gambaran umum, bukan ukuran yang andal per skala. Naskah menyebut dua kemungkinan penyebab: variasi antarresponden kecil karena hampir semua positif, atau responden belum memperhatikan butir yang kata positifnya di kiri. Bila didesak soal yang kedua, sampaikan bahwa pembalikan sudah diperiksa dan benar (rata-rata mentah butir positif-kiri 2,44 vs positif-kanan 5,67). Variasi antarresponden yang kecil (simpangan baku skala 0,45–0,87) dan jumlah responden yang terbatas dapat membuat alpha tidak stabil, tetapi penyebab pastinya tidak dapat dipastikan dari data ini. Jangan menebak lebih jauh dari itu."], ref: "4.4, 4.5 batasan keempat"},
    {q: "Skala mana yang tertinggi dan apa artinya?", a: ["Perspicuity (1,94, Excellent): responden menilai aplikasi mudah dipahami, sesuai tujuan menyajikan kategori dan saran bagi pengguna awam."], ref: "4.4, 4.5"},
    {q: "Butir terendah apa dan apa tindak lanjutnya?", a: ["Kreatif–monoton dan bermanfaat–kurang bermanfaat (1,22). Tindak lanjutnya menjadi saran 5: fitur pemberitahuan dan tampilan yang lebih menarik."], ref: "4.4, 5.2"}
   ]
@@ -429,7 +436,7 @@ const SKRIPSI = [
      "Saran 2: pengujian di beberapa ruangan dengan durasi ruangan tertutup lebih lama.",
      "Saran 3: fitur pemberitahuan saat kualitas udara memburuk.",
      "Saran 4: parameter tambahan seperti suhu, kelembapan, PM2.5 dengan ambang resmi.",
-     "Saran 5: perbaikan dari butir UEQ terendah, serta evaluasi UEQ dengan responden lebih banyak dan lebih beragam."]}
+     "Saran 5: perbaikan dari butir UEQ terendah, responden lebih banyak, dan penjelasan bahwa kata positif sebagian butir ada di kiri."]}
   ],
   qa: [
    {q: "Apakah ketiga tujuan tercapai?", a: ["Ya. Tujuan 1 dan 2 tercapai penuh; tujuan 3 tercapai dengan catatan skenario tertutup sesuai sebagian dan konsistensi UEQ yang rendah."], ref: "4.5, 5.1"},
