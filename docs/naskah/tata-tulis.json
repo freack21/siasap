@@ -39,7 +39,7 @@
     "VOC",
     "Chart.js"
   ],
-  "istilah_asing": [
+  "istilah_asing": ["gas analyzer", 
     "system development approach",
     "rule-based method",
     "threshold-based classification",

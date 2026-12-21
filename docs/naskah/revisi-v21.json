@@ -1,0 +1,1068 @@
+{
+ "keterangan": "Revisi v21 dari naskah v20 setelah sidang (11 Desember 2026), mengikuti lembar kontrol perbaikan tiga penguji: spesifikasi hosting (3.11.6, 4.1, 4.3), penjelasan Cronbach's alpha negatif (4.4, 4.5), kontribusi Rekayasa Perangkat Lunak (1.5, 4.5), penghapusan wawancara, discretization/scikit-learn, mesin inferensi, dan interval 5-10 detik, dasar ambang dan rekomendasi (Tabel 2.4), alasan kategori keseluruhan (2.10, 4.5), penegasan amonia (3.3), saran dipersingkat (5.2), perbaikan penelitian terdahulu dan daftar pustaka, serta tata tulis sesuai Pedoman Penulisan Skripsi FT UR. Bukti verifikasi pustaka: docs/naskah/terbaru/daftar-pustaka-bukti.md. Sebelum patch, itemData field Mendeley dan sitasi Shinde diperbarui dengan perbarui_field_sitasi.py (--kunci anist2025,truong2021,kafidhah2026,khoeriahutami2025,fajarb2023,adisti2025,kamran2024,who2026,prajapati2023,shinde2017,pratrian2026,fikri2025,sung2021,hariyanti2011,wahyudi2025,candra2026,nazli2024,dineshkumar2021,lestari2025,wibowo2024,rivangga2024 --teks \"Shinde dan Karode (2017)=Shinde et al. (2017)\").",
+ "revisi": [
+  {
+   "id": "P1-1a",
+   "lokasi": "3.11.2",
+   "cari": "Aplikasi dapat memakai SQLite pada tahap pengembangan, sedangkan penerapan memakai MySQL.",
+   "ganti": "Selama pengembangan, aplikasi dijalankan di komputer pengembang dengan basis data SQLite, sedangkan aplikasi yang dipakai pada pengujian dan evaluasi pengguna diterapkan pada *shared hosting* dengan basis data MySQL (Tabel 3.17)."
+  },
+  {
+   "id": "P1-1b",
+   "lokasi": "3.11.6 (baru)",
+   "cari": "Pengujian Sistem",
+   "utuh": true,
+   "sebelum": true,
+   "sisip_paragraf": [
+    {
+     "teks": "Lingkungan Penerapan",
+     "gaya": "Heading3"
+    },
+    {
+     "teks": "Aplikasi diterapkan secara daring (*online*) pada layanan *shared hosting* Hostinger, yaitu layanan yang menempatkan beberapa situs pada satu server dengan batas sumber daya untuk setiap akun. Penerapan daring dipilih agar perangkat IoT dapat mengirim data melalui internet dan pengguna dapat membuka aplikasi dari peramban tanpa harus berada di jaringan yang sama dengan server. Perangkat IoT mengirim data ke *endpoint* /api/telemetry melalui HTTPS, dan aplikasi dibuka melalui alamat https://siasap.ptsigmamutuindonesia.com. Spesifikasi lingkungan penerapan ditunjukkan pada Tabel 3.17.",
+     "gaya": "Normal"
+    },
+    {
+     "teks": "Tabel 3.17 Spesifikasi Lingkungan Penerapan Aplikasi",
+     "gaya": "Heading4"
+    },
+    {
+     "tabel": [
+      [
+       "No",
+       "Komponen",
+       "Spesifikasi"
+      ],
+      [
+       "1",
+       "Jenis layanan",
+       "*Shared hosting* Hostinger"
+      ],
+      [
+       "2",
+       "Prosesor",
+       "1 *core* CPU"
+      ],
+      [
+       "3",
+       "Memori (RAM)",
+       "2.048 MB"
+      ],
+      [
+       "4",
+       "Penyimpanan",
+       "100 GB dengan batas 400.000 *inode*"
+      ],
+      [
+       "5",
+       "Batas proses",
+       "80 proses serentak dan 40 *PHP worker*"
+      ],
+      [
+       "6",
+       "*Bandwidth*",
+       "Tidak dibatasi"
+      ],
+      [
+       "7",
+       "Perangkat lunak server",
+       "PHP 8.3 dan basis data MySQL yang disediakan layanan *hosting*"
+      ],
+      [
+       "8",
+       "Protokol akses",
+       "HTTPS dengan sertifikat SSL"
+      ],
+      [
+       "9",
+       "Lingkungan pengembangan",
+       "Komputer pengembang dengan basis data SQLite"
+      ]
+     ],
+     "seperti": "Tabel 3.16 Teknologi Pada Sistem",
+     "lebar": [
+      1,
+      4,
+      8
+     ],
+     "rata_sel": "kiri"
+    },
+    {
+     "teks": "Spesifikasi tersebut mencukupi pemakaian pada penelitian ini, yaitu satu perangkat yang mengirim data setiap 5 detik atau sekitar 17.280 data per hari, dan pengguna yang membuka halaman yang diperbarui setiap 5 detik. Setiap kiriman data dan setiap pembaruan halaman dilayani oleh satu proses PHP, sehingga batas 40 *PHP worker* menjadi batas jumlah permintaan yang dapat dilayani bersamaan. Karena sumber daya server dibagi dengan akun lain dan hanya memiliki satu *core* CPU, penerapan untuk banyak ruangan atau banyak pengguna sekaligus memerlukan pengujian beban terlebih dahulu dan kemungkinan layanan dengan sumber daya khusus.",
+     "gaya": "Normal"
+    }
+   ]
+  },
+  {
+   "id": "P1-1c",
+   "lokasi": "4.1",
+   "cari": "Aplikasi dibuka melalui peramban dan dapat digunakan tanpa login.",
+   "ganti": "Aplikasi diterapkan secara daring pada *shared hosting* dengan spesifikasi pada Tabel 3.17, sehingga dapat dibuka melalui peramban dari jaringan mana pun dan digunakan tanpa *login*."
+  },
+  {
+   "id": "P1-1d",
+   "lokasi": "4.3",
+   "cari": "Aplikasi dijalankan pada laptop yang terhubung ke jaringan WiFi, dan tampilan diamati melalui peramban Google Chrome.",
+   "ganti": "Perangkat terhubung ke internet melalui jaringan WiFi dan mengirim data ke aplikasi pada *shared hosting* (subbab 3.11.6), sedangkan tampilan aplikasi diamati melalui peramban Google Chrome pada laptop."
+  },
+  {
+   "id": "P1-1e",
+   "lokasi": "3.1",
+   "cari": "menguji kesesuaian fungsi terhadap kebutuhan (Tabel 3.17–3.22)",
+   "ganti": "menguji kesesuaian fungsi terhadap kebutuhan (Tabel 3.18 sampai Tabel 3.22)"
+  },
+  {
+   "id": "P1-2a",
+   "lokasi": "4.4 hlm. 139",
+   "cari": "Nilai Cronbach's alpha keenam skala berada di bawah 0,7…di sebelah kiri.",
+   "ganti": "Nilai Cronbach's *alpha* keenam skala berada di bawah 0,7, yaitu antara −0,62 pada Perspicuity dan 0,48 pada Efficiency, dan bernilai negatif pada Perspicuity, Dependability, dan Stimulation. Cronbach's *alpha* mengukur konsistensi suatu skala, yaitu sejauh mana butir-butir dalam satu skala mengukur hal yang sama, dan dihitung dari jumlah butir dalam skala dan rata-rata korelasi antarbutir dalam skala tersebut (Schrepp, 2023). Nilai *alpha* menjadi negatif bila rata-rata korelasi antarbutir negatif, yaitu bila responden yang memberi nilai lebih tinggi pada satu butir cenderung memberi nilai lebih rendah pada butir lain dalam skala yang sama.",
+   "sisip_paragraf": [
+    "Untuk menelusuri penyebabnya, korelasi setiap butir dengan jumlah nilai butir lain dalam skalanya dihitung dari 27 jawaban yang diolah. Pada Perspicuity, keempat butir berkorelasi negatif dengan butir lainnya, yaitu antara −0,11 dan −0,28, sedangkan pada Dependability dan Stimulation korelasinya berada antara −0,21 dan 0,06. Dengan demikian, perbedaan nilai antarresponden pada satu butir tidak diikuti perbedaan yang searah pada butir lain dalam skala yang sama.",
+    "Kondisi tersebut dapat dijelaskan oleh tiga hal. Pertama, jawaban responden terkumpul di sisi positif. Dari 702 jawaban butir (27 responden × 26 butir), hanya 51 jawaban atau 7,3% yang mengarah ke istilah negatif, sehingga perbedaan antarresponden kecil, misalnya simpangan baku Perspicuity hanya 0,45. Ketika hampir semua responden memberi nilai tinggi, selisih kecil antarjawaban lebih banyak berasal dari variasi acak dalam memilih nilai daripada dari perbedaan penilaian yang sesungguhnya, sehingga korelasi antarbutir mendekati nol dan dapat bernilai negatif. Kedua, jumlah responden kecil. Schrepp (2023) menyatakan bahwa Cronbach's *alpha* sangat peka terhadap efek pengambilan sampel, sehingga pada sampel kecil, misalnya 20 sampai 40 responden, nilai *alpha* yang rendah dapat merupakan efek sampel dan belum tentu menunjukkan masalah konsistensi skala. Ketiga, kesalahan membaca arah butir bukan penyebab utama. Jawaban yang mengarah ke istilah negatif tersebar hampir sama antara 13 butir yang istilah positifnya berada di sebelah kiri (25 jawaban) dan 13 butir lainnya (26 jawaban), sehingga tidak terdapat tanda bahwa responden membalik arah penilaian pada butir-butir tersebut.",
+    "Schrepp (2023) menganjurkan agar skala dengan *alpha* rendah ditafsirkan dengan hati-hati dan, pada sampel kecil, kesimpulan diambil dengan memeriksa rata-rata setiap butir dalam skala. Pada Tabel 4.11, seluruh 26 butir memiliki rata-rata positif, yaitu antara 1,22 dan 2,19, dan tidak ada butir yang bernilai negatif atau mendekati nol. Batas bawah interval kepercayaan 95% setiap skala juga berada di atas 0,8. Dengan demikian, hasil evaluasi tetap dapat dipercaya untuk menyimpulkan bahwa responden menilai aplikasi secara positif, karena kesimpulan tersebut didukung oleh setiap butir, bukan hanya oleh rata-rata skala. Sebaliknya, karena konsistensi setiap skala belum terbukti, hasil ini belum dapat dipakai untuk membandingkan secara tegas kekuatan aplikasi antarskala, dan kategori benchmark pada Tabel 4.10 dibaca sebagai gambaran, bukan peringkat yang pasti."
+   ]
+  },
+  {
+   "id": "P1-2b",
+   "lokasi": "4.5",
+   "cari": "Keempat, nilai Cronbach's alpha keenam skala UEQ berada di bawah 0,7, sehingga hasil UEQ dibaca sebagai gambaran umum kesan responden, bukan ukuran yang andal untuk setiap skala.",
+   "ganti": "Keempat, nilai Cronbach's *alpha* keenam skala UEQ berada di bawah 0,7 karena jawaban terkumpul di sisi positif dan jumlah responden kecil (subbab 4.4), sehingga hasil UEQ dipakai untuk menyimpulkan penilaian positif secara umum, bukan untuk membandingkan kekuatan aplikasi antarskala."
+  },
+  {
+   "id": "P1-3a",
+   "lokasi": "4.5 (akhir)",
+   "cari": "Dibandingkan dengan penelitian terdahulu pada subbab 2.1 yang umumnya berhenti pada nilai sensor",
+   "sisip_paragraf": [
+    "Walaupun rekomendasi hanya ditentukan dari kategori keseluruhan, pemantauan setiap gas tetap tersedia. Pada pengujian ruangan berasap, misalnya, data pertama menampilkan kategori Berbahaya dengan penyebab utama CO dan H₂, lalu penyebab utama mencakup CO₂ dan NH₃ pada 48 dari 60 data (subbab 4.3). Pengguna karena itu dapat mengetahui gas yang berubah tanpa harus membandingkan seluruh nilai ppm.",
+    "Dari sisi Rekayasa Perangkat Lunak, kontribusi utama penelitian ini tidak terletak pada adanya *dashboard* pemantauan, karena *dashboard* serupa telah banyak dibuat pada penelitian terdahulu, tetapi pada cara aplikasi dirancang, diuji, dan dievaluasi agar informasinya dapat diperiksa dan mudah dipelihara. Kontribusi tersebut adalah sebagai berikut.",
+    {
+     "teks": "1.\tKetertelusuran kebutuhan sampai pengujian. Setiap kebutuhan fungsional (KF-01 sampai KF-13) dipetakan ke *use case*, diuraikan dalam skenario *use case*, lalu diturunkan menjadi kasus uji *black-box* (Tabel 3.18 sampai Tabel 3.21), sehingga setiap fungsi yang dinyatakan berjalan dapat ditelusuri ke kebutuhan dan bukti pengujiannya.",
+     "butir": true
+    },
+    {
+     "teks": "2.\tPemisahan ambang dan aturan dari kode program. Ambang kategori (Tabel 2.3) dan aturan rekomendasi (Tabel 3.15) disimpan dalam berkas konfigurasi yang terpisah dari logika pengolahan (KNF-05), sehingga ambang dapat diganti, misalnya ketika tersedia ambang hasil kalibrasi atau acuan lain, tanpa mengubah kode pengolahan.",
+     "butir": true
+    },
+    {
+     "teks": "3.\tPenjagaan integritas data dari perangkat. Data yang tidak lengkap atau formatnya salah ditolak sebelum disimpan dan dicatat beserta alasannya (KNF-03 dan Tabel 4.2), sehingga kesalahan pada perangkat tidak mencemari data historis dan tetap dapat ditelusuri.",
+     "butir": true
+    },
+    {
+     "teks": "4.\tPengujian berlapis. Kebenaran logika diuji dengan data uji, termasuk nilai tepat pada setiap batas ambang (Tabel 4.4), perilaku sistem diuji dengan perangkat nyata pada tiga kondisi ruangan (subbab 4.3), dan pengalaman pengguna diukur dengan UEQ (subbab 4.4). Ketiga lapis ini memisahkan pertanyaan apakah logika benar, apakah sistem merespons kondisi nyata, dan apakah pengguna dapat memakainya.",
+     "butir": true
+    }
+   ]
+  },
+  {
+   "id": "P1-3b",
+   "lokasi": "1.5",
+   "cari": "Menjadi referensi dalam pengembangan sistem monitoring berbasis IoT yang terintegrasi dengan pengolahan dan penyajian data dalam bidang Rekayasa Perangkat Lunak.",
+   "ganti": "Menjadi referensi penerapan Rekayasa Perangkat Lunak pada aplikasi pemantauan berbasis IoT, yaitu ketertelusuran kebutuhan sampai kasus uji, pemisahan ambang dan aturan dari kode program, validasi data dari perangkat, serta pengujian fungsional yang dilengkapi pengujian pada kondisi nyata dan evaluasi pengguna."
+  },
+  {
+   "id": "P1-4a",
+   "lokasi": "3.4",
+   "cari": "Wawancara",
+   "utuh": true,
+   "hapus": "paragraf"
+  },
+  {
+   "id": "P1-4b",
+   "lokasi": "3.4",
+   "cari": "Wawancara dilakukan dengan calon pengguna untuk",
+   "hapus": "paragraf"
+  },
+  {
+   "id": "P1-4c",
+   "lokasi": "3.5, 3.5.1",
+   "cari": "observasi, wawancara, dan studi literatur",
+   "ganti": "observasi dan studi literatur",
+   "semua": true
+  },
+  {
+   "id": "P1-4d",
+   "lokasi": "2.10",
+   "cari": "Dalam konteks pengolahan data, proses mengubah nilai kontinu menjadi kategori diskrit",
+   "hapus": "paragraf"
+  },
+  {
+   "id": "P1-4e",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Pedregosa, F., Varoquaux, G.",
+   "hapus": "paragraf"
+  },
+  {
+   "id": "P1-4f",
+   "lokasi": "2.11",
+   "cari": "Sistem ini terdiri atas kumpulan aturan, memori kerja yang berisi fakta, dan mekanisme inferensi…mudah diperiksa dan diubah.",
+   "ganti": "Karena setiap keputusan dapat ditelusuri ke aturan yang memicunya, sistem berbasis aturan bersifat transparan serta mudah diperiksa dan diubah. Pada aplikasi ini, aturan disimpan sebagai daftar pasangan kategori dan saran, sehingga pencocokan cukup dilakukan dengan memilih aturan yang kategorinya sama dengan kategori keseluruhan."
+  },
+  {
+   "id": "P1-4g",
+   "lokasi": "1.7",
+   "cari": "Bagian ini berisi tentang alat dan bahan penelitian yang dilakukan…teknik menguji hasil olahan data.",
+   "ganti": "Bab ini berisi metode penelitian, objek penelitian, sumber data, teknik pengumpulan data, metode pengembangan sistem dengan model Waterfall, arsitektur dan perancangan sistem, pengolahan data indikator kualitas udara, aturan rekomendasi tindakan preventif, implementasi beserta lingkungan penerapan, serta rancangan pengujian sistem."
+  },
+  {
+   "id": "P1-4h",
+   "lokasi": "1.7",
+   "cari": "Bab ini menjelaskan tentang hasil perancangan dan analisa…parameter-parameter uji yang telah ditetapkan.",
+   "ganti": "Bab ini menyajikan hasil implementasi aplikasi, hasil pengujian *black-box*, hasil pengujian pada tiga kondisi ruangan, hasil evaluasi pengalaman pengguna dengan UEQ, serta pembahasan hasil tersebut terhadap tujuan penelitian."
+  },
+  {
+   "id": "P1-4i",
+   "lokasi": "1.4 butir 8",
+   "cari": "secara berkala dengan interval 5–10 detik",
+   "ganti": "secara berkala setiap 5 detik"
+  },
+  {
+   "id": "P1-4j",
+   "lokasi": "3.12",
+   "cari": "sesuai interval pengiriman 5–10 detik",
+   "ganti": "sesuai interval pengiriman setiap 5 detik"
+  },
+  {
+   "id": "P2-2",
+   "lokasi": "2.11",
+   "cari": "Pada penelitian ini, masukan aturan hanya berupa kategori kualitas udara keseluruhan (KU)",
+   "sisip_paragraf": [
+    {
+     "teks": "Dasar penentuan ambang dan rekomendasi pada aplikasi dirangkum pada Tabel 2.4. Angka ambang kategori hanya berasal dari Solihat et al. (2026), karena acuan tersebut disusun untuk sensor MQ-135 dan MQ-2 seperti pada perangkat penelitian ini. Peraturan Menteri Kesehatan Nomor 2 Tahun 2023, SNI 19-0232-2005, dan pedoman U.S. Environmental Protection Agency dipakai sebagai dasar pemilihan gas, cara menentukan kategori keseluruhan, serta isi dan tingkat saran tindakan. Angka pada standar nasional tidak dipakai sebagai ambang aplikasi karena standar tersebut berlaku untuk konsentrasi absolut rata-rata 8 jam yang diukur dengan alat terkalibrasi (subbab 2.10).",
+     "gaya": "Normal"
+    },
+    {
+     "teks": "Tabel 2.4 Dasar Penentuan Ambang Batas dan Rekomendasi",
+     "gaya": "Heading4"
+    },
+    {
+     "tabel": [
+      [
+       "No",
+       "Unsur pada Aplikasi",
+       "Acuan",
+       "Cara Dipakai"
+      ],
+      [
+       "1",
+       "Ambang kategori setiap gas (Tabel 2.3)",
+       "Solihat et al. (2026)",
+       "Dipakai langsung sebagai batas kategori Baik, Sedang, Tidak Sehat, dan Berbahaya"
+      ],
+      [
+       "2",
+       "Pemilihan CO₂ dan CO",
+       "Kementerian Kesehatan Republik Indonesia (2023); Persily dan de Jonge (2017); U.S. Environmental Protection Agency (2026b)",
+       "Dasar bahwa CO₂ dan CO merupakan parameter udara dalam ruang; angka baku mutunya hanya menjadi pembanding"
+      ],
+      [
+       "3",
+       "Pemilihan NH₃",
+       "Kementerian Kesehatan Republik Indonesia (2023); Badan Standardisasi Nasional (2005); Agency for Toxic Substances and Disease Registry (2011)",
+       "Dasar bahwa amonia perlu dikendalikan di dalam ruang; angka NAB tidak dipakai sebagai ambang"
+      ],
+      [
+       "4",
+       "Pemilihan H₂ sebagai penanda asap dan gas mudah terbakar",
+       "Kementerian Kesehatan Republik Indonesia (2023); Zhengzhou Winsen Electronics Technology (2015b)",
+       "Dasar pemantauan asap dan gas mudah terbakar dengan sensor MQ-2"
+      ],
+      [
+       "5",
+       "Kategori keseluruhan dari gas terburuk",
+       "U.S. Environmental Protection Agency (2024)",
+       "Kategori keseluruhan mengikuti gas dengan kategori terburuk, dan gas tersebut ditampilkan sebagai penyebab utama"
+      ],
+      [
+       "6",
+       "Jenis tindakan pada saran",
+       "U.S. Environmental Protection Agency (2026c); Kementerian Kesehatan Republik Indonesia (2023)",
+       "Saran berisi peningkatan ventilasi dan pengendalian sumber polutan (Tabel 3.15)"
+      ],
+      [
+       "7",
+       "Tingkat urgensi saran",
+       "U.S. Environmental Protection Agency (2026a)",
+       "Saran makin tegas seiring kategori memburuk: Normal, Waspada, Perlu Tindakan, dan Segera Bertindak"
+      ]
+     ],
+     "seperti": "Tabel 2.3 Ambang Batas Kategori Indikator Kualitas Udara Ruangan",
+     "lebar": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "rata_sel": "kiri"
+    }
+   ]
+  },
+  {
+   "id": "P2-3",
+   "lokasi": "2.10",
+   "cari": "Setiap batas pada Tabel 2.3 bersifat eksklusif.",
+   "sisip_paragraf": [
+    "Penentuan kategori keseluruhan dari gas yang kategorinya paling buruk mengikuti cara pelaporan Air Quality Index (AQI). Pada AQI, indeks setiap polutan dihitung terlebih dahulu, lalu indeks tertinggi dilaporkan sebagai AQI, dan polutan yang menghasilkan indeks tertinggi tersebut disebut polutan utama (*main pollutant*) (U.S. Environmental Protection Agency, 2024). Cara ini dipakai karena kondisi udara ruangan ditentukan oleh gas yang paling bermasalah. Tiga gas yang berkategori Baik tidak mengurangi risiko dari satu gas yang berkategori Berbahaya, sehingga merata-ratakan kategori justru dapat menyembunyikan kondisi yang perlu segera ditindaklanjuti.",
+    "Kategori keseluruhan tidak menggantikan informasi setiap gas. Kategori keseluruhan berfungsi sebagai ringkasan agar pengguna awam langsung mengetahui tingkat kewaspadaan dan saran yang perlu diikuti, sedangkan nilai ppm dan kategori keempat gas tetap ditampilkan pada Beranda, grafik setiap gas ditampilkan pada Detail Ruangan, dan kategori setiap gas ditampilkan pada Riwayat (KF-07 sampai KF-09). Bila beberapa gas berada pada kategori terburuk yang sama, semua gas tersebut ditampilkan sebagai penyebab utama, sehingga pengguna tetap mengetahui gas yang perlu diperhatikan."
+   ]
+  },
+  {
+   "id": "P2-4",
+   "lokasi": "3.3",
+   "cari": "Keempat gas dipilih sesuai dengan kondisi Lab. DSK sebagai ruangan uji (subbab 3.2)",
+   "sisip_paragraf": [
+    "Di antara keempat gas, pemilihan NH₃ perlu ditegaskan karena amonia tidak diberi nilai baku mutu udara dalam ruang. Gas NH₃ tetap dipantau karena tiga alasan. Pertama, sumbernya terdapat di ruangan uji. Amonia dipakai pada sebagian bahan pembersih rumah tangga dan dapat terlepas ke udara saat bahan tersebut digunakan (Agency for Toxic Substances and Disease Registry, 2011), sedangkan lantai Lab. DSK dibersihkan karena dimasuki dengan alas kaki. Kedua, amonia diakui sebagai pencemar yang perlu dikendalikan dalam acuan nasional. Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 secara khusus mensyaratkan udara dalam ruang tidak berbau tidak sedap, terutama dari H₂S dan amoniak (Kementerian Kesehatan Republik Indonesia, 2023), dan SNI 19-0232-2005 menetapkan nilai ambang batas amonia sebesar 25 bds di udara tempat kerja (Badan Standardisasi Nasional, 2005). Ketiga, paparan amonia di udara dapat mengiritasi mata, hidung, dan tenggorokan (Agency for Toxic Substances and Disease Registry, 2011), dan sensor MQ-135 pada perangkat peka terhadap NH₃ (Zhengzhou Winsen Electronics Technology, 2015a), sehingga perubahannya dapat dipantau tanpa sensor tambahan."
+   ]
+  },
+  {
+   "id": "P3-2a",
+   "lokasi": "5.2",
+   "cari": "Berdasarkan hasil dan batasan penelitian ini, saran untuk pengembangan selanjutnya adalah sebagai berikut.",
+   "ganti": "Saran prioritas untuk pengembangan selanjutnya adalah sebagai berikut."
+  },
+  {
+   "id": "P3-2b",
+   "lokasi": "5.2 butir 1",
+   "cari": "Nilai ppm yang dipakai masih merupakan indikator relatif…sebagai kadar gas yang sebenarnya.",
+   "ganti": "Sensor perlu dikalibrasi terhadap alat ukur acuan bersama pengembang perangkat IoT, agar nilai ppm dan kategori dapat dibaca sebagai kadar gas yang sebenarnya, bukan hanya indikator relatif."
+  },
+  {
+   "id": "P3-2c",
+   "lokasi": "5.2 butir 2",
+   "cari": "Pengujian dilakukan pada satu ruangan tanpa pendingin udara…dengan responden dari pengguna setiap ruangan.",
+   "ganti": "Pengujian dan evaluasi UEQ perlu diulang pada beberapa ruangan dengan jumlah penghuni dan sumber polutan yang berbeda, durasi ruangan tertutup yang lebih lama, dan responden yang lebih banyak, agar respons terhadap kenaikan CO₂ dan konsistensi setiap skala UEQ dapat dibuktikan."
+  },
+  {
+   "id": "P3-2d",
+   "lokasi": "5.2 butir 3",
+   "cari": "Aplikasi baru menyampaikan informasi ketika halamannya dibuka.…ketika kualitas udara memburuk.",
+   "ganti": "Fitur pemberitahuan, misalnya melalui notifikasi peramban atau aplikasi pesan, perlu ditambahkan agar pengguna segera mengetahui ketika kualitas udara memburuk tanpa harus membuka aplikasi."
+  },
+  {
+   "id": "P3-2e",
+   "lokasi": "5.2 butir 4",
+   "cari": "Parameter yang dipantau dapat ditambah sesuai kemampuan perangkat",
+   "hapus": "paragraf"
+  },
+  {
+   "id": "P3-2f",
+   "lokasi": "5.2 butir 5",
+   "cari": "Pengembangan berikutnya dapat membuat manfaat informasi lebih terasa",
+   "hapus": "paragraf"
+  },
+  {
+   "id": "TT-awal-01",
+   "lokasi": "awal kalimat",
+   "cari": "NH₃ dapat berasal dari bahan pembersih",
+   "ganti": "Gas NH₃ dapat berasal dari bahan pembersih",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-02",
+   "lokasi": "awal kalimat",
+   "cari": "CO berasal dari pembakaran yang tidak sempurna",
+   "ganti": "Gas CO berasal dari pembakaran yang tidak sempurna",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-03",
+   "lokasi": "awal kalimat",
+   "cari": "IAQ dipengaruhi oleh berbagai faktor",
+   "ganti": "Kualitas udara dalam ruangan (IAQ) dipengaruhi oleh berbagai faktor",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-04",
+   "lokasi": "awal kalimat",
+   "cari": "REST disusun dari sejumlah batasan",
+   "ganti": "Gaya arsitektur REST disusun dari sejumlah batasan",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-05",
+   "lokasi": "awal kalimat",
+   "cari": "JSON dapat merepresentasikan empat tipe primitif",
+   "ganti": "Format JSON dapat merepresentasikan empat tipe primitif",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-06",
+   "lokasi": "awal kalimat",
+   "cari": "NAB tersebut merupakan kadar rata-rata",
+   "ganti": "Nilai NAB tersebut merupakan kadar rata-rata",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-07",
+   "lokasi": "awal kalimat",
+   "cari": "UML dikelola oleh Object Management Group",
+   "ganti": "Bahasa pemodelan UML dikelola oleh Object Management Group",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-08",
+   "lokasi": "awal kalimat",
+   "cari": "ERD pada penelitian ini memakai notasi",
+   "ganti": "Rancangan ERD pada penelitian ini memakai notasi",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-09",
+   "lokasi": "awal kalimat",
+   "cari": "UEQ terdiri atas 26 butir berbentuk",
+   "ganti": "Kuesioner UEQ terdiri atas 26 butir berbentuk",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-10",
+   "lokasi": "awal kalimat",
+   "cari": "UEQ telah tersedia dalam berbagai bahasa.",
+   "ganti": "Kuesioner UEQ telah tersedia dalam berbagai bahasa.",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-11",
+   "lokasi": "awal kalimat",
+   "cari": "CO₂ bernilai 0,00 ppm sampai pukul 17.51.54 WIB",
+   "ganti": "Nilai CO₂ tetap 0,00 ppm sampai pukul 17.51.54 WIB",
+   "tegak": true
+  },
+  {
+   "id": "TT-awal-12",
+   "lokasi": "awal kalimat",
+   "cari": "NH₃ yang dibaca dari sensor MQ-135 yang sama juga naik",
+   "ganti": "Nilai NH₃ yang dibaca dari sensor MQ-135 yang sama juga naik",
+   "tegak": true
+  },
+  {
+   "id": "TT-judul-1",
+   "lokasi": "Tabel 3.16",
+   "cari": "Teknologi Pada Sistem",
+   "ganti": "Teknologi pada Sistem",
+   "semua": true
+  },
+  {
+   "id": "TT-judul-2",
+   "lokasi": "Gambar 4.12",
+   "cari": "Beranda Sebelum dan Sesudah Data Baru Diterima",
+   "ganti": "Beranda sebelum dan sesudah Data Baru Diterima",
+   "semua": true
+  },
+  {
+   "id": "TT-judul-3",
+   "lokasi": "Tabel 3.24 lama",
+   "cari": "Benchmark UEQ (Schrepp et al., 2017)",
+   "ganti": "Benchmark UEQ",
+   "semua": true
+  },
+  {
+   "id": "TT-sumber-1",
+   "lokasi": "Tabel 3.24 lama",
+   "cari": "Nilai pada Tabel 3.24 merupakan batas bawah rata-rata skala",
+   "sebelum": true,
+   "sisip_paragraf": [
+    {
+     "teks": "Sumber : (Schrepp et al., 2017)",
+     "gaya": "Source"
+    }
+   ]
+  },
+  {
+   "id": "TT-sumber-2",
+   "lokasi": "Tabel 3.23 lama",
+   "cari": "Benchmark UEQ (Schrepp et al., 2017)",
+   "sebelum": true,
+   "sisip_paragraf": [
+    {
+     "teks": "Sumber : (Schrepp, 2023)",
+     "gaya": "Source"
+    }
+   ]
+  },
+  {
+   "id": "REF-fikri-bab1a",
+   "lokasi": "1.1 paragraf 1",
+   "cari": "Data penelitian memperlihatkan bahwa pengukuran kualitas udara dalam ruangan sangat diperlukan…tidak terdeteksi oleh indera manusia",
+   "ganti": "Sistem pemantauan kualitas udara berbasis IoT dapat menyediakan informasi kualitas udara secara *real-time* yang mudah diakses sehingga mendukung kesadaran lingkungan dan langkah pencegahan"
+  },
+  {
+   "id": "REF-sung-bab1",
+   "lokasi": "1.1 paragraf Rekayasa Perangkat Lunak",
+   "cari": "Studi menunjukkan bahwa perancangan arsitektur sistem yang baik dapat meningkatkan efektivitas…(Sung & Hsiao, 2021).",
+   "ganti": "Arsitektur perangkat lunak menentukan susunan komponen sistem dan cara komponen tersebut saling berinteraksi, sehingga memengaruhi kemudahan sistem untuk dikembangkan dan dipelihara (Sommerville, 2016)."
+  },
+  {
+   "id": "REF-fikri-bab1b",
+   "lokasi": "1.1 paragraf dashboard",
+   "cari": "Penelitian menunjukkan bahwa dashboard berbasis web mampu meningkatkan efektivitas pemantauan data sensor secara real-time",
+   "ganti": "Penelitian menunjukkan bahwa *dashboard* berbasis web dengan grafik dan tabel *real-time* dapat menjadi solusi yang efisien untuk pemantauan kualitas udara"
+  },
+  {
+   "id": "REF-khoeriah",
+   "lokasi": "2.1",
+   "cari": "Sistem ini menggunakan sensor kualitas udara yang mengirimkan data secara berkala ke server…mudah dipahami pengguna awam.",
+   "ganti": "Sistem ini memakai mikrokontroler ESP32 dan satu sensor MQ-135, lalu mengirimkan data melalui protokol MQTT untuk ditampilkan secara *real-time* pada *dashboard* web. Pengujian menunjukkan respons yang cepat terhadap perubahan gas dan pengiriman data yang stabil, sedangkan notifikasi otomatis dan kendali ventilasi disebutkan sebagai pengembangan selanjutnya. Informasi yang disajikan masih berupa nilai pembacaan sensor dan belum diterjemahkan menjadi kategori kondisi udara yang mudah dipahami pengguna awam."
+  },
+  {
+   "id": "REF-rivangga",
+   "lokasi": "2.1",
+   "cari": "mengkaji penggunaan data sensor kualitas udara berbasis IoT untuk melakukan prediksi…berfokus pada penyajian kondisi terkini secara real-time.",
+   "ganti": "membuat perangkat IoT untuk mengukur CO, PM10, dan PM2.5 di ruang publik terbuka, menghitung nilai dan kategori ISPU, menampilkannya pada panel P5, serta menyimpan data pada layanan *cloud* untuk diolah menjadi prediksi nilai ISPU menggunakan AutoML Vertex AI. Perangkat berhasil menghitung dan menampilkan kategori ISPU, tetapi dua kali pengujian model prediksi belum menghasilkan keluaran prediksi. Penelitian yang diusulkan tidak menempuh arah prediksi dan berfokus pada penyajian kondisi terkini secara *real-time*."
+  },
+  {
+   "id": "REF-sung-a",
+   "lokasi": "2.1",
+   "cari": "mengembangkan sistem visualisasi data IoT berbasis web dalam bentuk dashboard.…dengan penyajian yang berfokus pada visualisasi data sensor.",
+   "ganti": "membangun sistem pemantauan kualitas udara dalam ruangan berbasis arsitektur IoT rumah pintar menggunakan Arduino Uno, modul WiFi ESP8266, serta sensor partikulat halus, CO, dan CO₂. Kualitas udara dinilai dengan menggabungkan AQI dan indeks CO₂ ASHRAE, kemudian logika *fuzzy* dipakai untuk menentukan kapan pemurni udara, jendela, dan ventilasi diaktifkan. Data ditampilkan pada aplikasi desktop berbasis C# dengan warna yang mencerminkan indeks AQI."
+  },
+  {
+   "id": "REF-sung-b",
+   "lokasi": "2.1",
+   "cari": "Namun, sebagian penelitian masih berfokus pada penyajian nilai sensor dan belum menerjemahkannya menjadi kategori kondisi udara beserta saran tindakan preventif.",
+   "ganti": "Namun, sebagian penelitian masih berfokus pada penyajian nilai sensor, sedangkan penelitian yang sudah memiliki kategori umumnya berhenti pada peringatan atau kendali otomatis dan belum memberikan saran tindakan preventif yang dapat dilakukan pengguna."
+  },
+  {
+   "id": "REF-candra",
+   "lokasi": "2.1",
+   "cari": "mengembangkan sistem pemantauan kualitas udara dalam ruangan berbasis Internet of Things yang mampu menampilkan data secara real-time.…membantu pengguna dalam mengetahui kondisi lingkungan ruangan.",
+   "ganti": "mengembangkan sistem pemantauan kualitas udara dalam ruangan berbasis Internet of Things yang mengukur suhu, kelembapan, dan CO₂, lalu menampilkannya secara *real-time* pada aplikasi seluler disertai notifikasi otomatis ketika kadar polutan meningkat. Pengukuran selama tujuh hari di beberapa ruangan menunjukkan dapur berada pada kategori *Poor Air*, sedangkan ruang tamu dan kamar tidur berada pada kategori *Fresh Air*."
+  },
+  {
+   "id": "REF-lestari",
+   "lokasi": "2.1",
+   "cari": "mengembangkan sistem monitoring kualitas udara berbasis Internet of Things yang memanfaatkan sensor gas untuk mendeteksi kondisi udara dalam ruangan.…dapat dibaca pengguna awam.",
+   "ganti": "mengembangkan sistem pemantauan dan deteksi kebocoran gas LPG berbasis IoT yang menggunakan sensor MQ-2, mikrokontroler ESP32, dan protokol MQTT untuk mengirimkan notifikasi ke aplikasi seluler, serta dilengkapi alarm suara dan lampu indikator sebagai peringatan lokal. Pengujian pada skala rumah tangga menunjukkan bahwa sistem mendeteksi kebocoran LPG pada ambang 800 ppm, mengirimkan notifikasi dalam waktu rata-rata 3,1 detik, dan mencapai tingkat keberhasilan deteksi 98%. Berbeda dengan penelitian tersebut yang berfokus pada deteksi kebocoran satu jenis gas dengan peringatan melalui aplikasi seluler dan alarm, penelitian ini memantau empat gas indikator kualitas udara dalam ruangan dan menyajikannya melalui aplikasi web dalam bentuk kategori dan saran tindakan."
+  },
+  {
+   "id": "REF-kamran",
+   "lokasi": "2.1",
+   "cari": "Sistem ini memanfaatkan sensor untuk mendeteksi gas karbon monoksida, karbon dioksida, suhu, dan kelembaban udara.…di lingkungan tertentu.",
+   "ganti": "Sistem ini mengukur suhu dan kelembapan (DHT-11), CO₂ (MQ-135), dan CO (MQ-7) menggunakan NodeMCU ESP32. Data ditampilkan pada aplikasi seluler Blynk, sistem memberikan peringatan ketika parameter melampaui batas normal, dan motor servo digunakan untuk membuka atau menutup pintu dan jendela secara otomatis."
+  },
+  {
+   "id": "REF-haryanto",
+   "lokasi": "2.1",
+   "cari": "Sistem ini memanfaatkan sensor untuk mengukur beberapa parameter lingkungan yang kemudian diproses menggunakan aturan tertentu untuk menentukan kategori kualitas udara.",
+   "ganti": "Sistem ini memantau O₃, CO, PM10, suhu, kelembapan, dan hujan, lalu menentukan kategori ISPU menggunakan 27 aturan serta mengirimkan notifikasi melalui Telegram ketika kategori Sedang atau Tidak Sehat."
+  },
+  {
+   "id": "REF-prajapati",
+   "lokasi": "2.1",
+   "cari": "mengembangkan sistem pemantauan kualitas udara berbasis Internet of Things yang memanfaatkan berbagai sensor lingkungan…secara lebih efektif dan efisien.",
+   "ganti": "mengembangkan sistem pemantauan polusi udara berbasis Arduino dengan sensor gas MQ-135 dan modul WiFi ESP8266 yang mencatat data ke *server* jarak jauh dan menampilkannya pada aplikasi Android. Sistem menampilkan status kualitas udara berdasarkan ambang ppm, misalnya *Poor Air, Open Windows*, serta membunyikan *buzzer* pada kondisi berbahaya."
+  },
+  {
+   "id": "REF-wibowo",
+   "lokasi": "2.1",
+   "cari": "yang mengembangkan sistem monitoring kualitas udara dan emisi asap berbasis Internet of Things di halte bus…belum menyediakan rekomendasi tindakan preventif berbasis aturan.",
+   "ganti": "yang merancang sistem pemantauan kualitas udara dan emisi asap luar ruangan di halte bus wilayah perkotaan menggunakan sensor MQ-135 dan MQ-2, sensor suhu dan kelembapan DHT22, serta ESP32. Data ditampilkan pada *dashboard* web dan aplikasi seluler Blynk, kualitas udara dikelompokkan berdasarkan rentang AQI dengan indikator LED berwarna, dan notifikasi dikirim melalui *email* ketika ambang terlampaui. Penelitian tersebut menyarankan kalibrasi perangkat terhadap alat ukur polusi udara terstandar agar data lebih akurat. Penyajiannya masih terbatas pada nilai, kategori AQI, dan peringatan, serta belum menyediakan rekomendasi tindakan preventif berbasis aturan."
+  },
+  {
+   "id": "REF-T1-khoeriah",
+   "lokasi": "Tabel 2.1",
+   "cari": "Sistem memanfaatkan sensor kualitas udara yang mengirimkan data ke server dan menampilkan informasi dalam bentuk grafik historis pada aplikasi web.",
+   "ganti": "ESP32 dan sensor MQ-135 mengirimkan data melalui MQTT dan menampilkannya secara *real-time* pada *dashboard* web.",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-rivangga-judul",
+   "lokasi": "Tabel 2.1",
+   "cari": "Implementation Of Cloud Computing in Air Quality Level Prediction Based On The Internet Of Things",
+   "ganti": "Implementasi Cloud Computing pada Prediksi Tingkat Kualitas Udara Berbasis Internet of Things",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-rivangga-metode",
+   "lokasi": "Tabel 2.1",
+   "cari": "Analisis Data Sensor",
+   "ganti": "IoT dan *Cloud Computing*",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-rivangga",
+   "lokasi": "Tabel 2.1",
+   "cari": "Data historis dari sensor IoT digunakan untuk melakukan analisis dan menghasilkan prediksi kondisi kualitas udara pada waktu tertentu.",
+   "ganti": "Perangkat menghitung dan menampilkan kategori ISPU, tetapi model prediksi berbasis *cloud* belum menghasilkan keluaran.",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-sung-metode",
+   "lokasi": "Tabel 2.1",
+   "cari": "Dashboard Web",
+   "ganti": "IoT dan Kendali *Fuzzy*",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-sung",
+   "lokasi": "Tabel 2.1",
+   "cari": "Sistem dashboard berbasis web mampu menampilkan visualisasi data sensor secara real-time dalam bentuk grafik dan indikator visual.",
+   "ganti": "Kategori AQI ditampilkan dengan warna pada aplikasi desktop, dan logika *fuzzy* mengendalikan pemurni udara, jendela, dan ventilasi.",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-candra-nama",
+   "lokasi": "Tabel 2.1",
+   "cari": "Candra",
+   "ganti": "Candra dan Hazimah",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-candra-judul",
+   "lokasi": "Tabel 2.1",
+   "cari": "IoT-Based Smart Air Quality System : A Real-time",
+   "ganti": "IoT-Based Smart Air Quality System: A Real-time"
+  },
+  {
+   "id": "REF-T1-candra",
+   "lokasi": "Tabel 2.1",
+   "cari": "Sistem monitoring kualitas udara dalam ruangan mampu menampilkan data sensor secara real-time untuk memudahkan pemantauan kondisi lingkungan.",
+   "ganti": "Suhu, kelembapan, dan CO₂ ditampilkan secara *real-time* pada aplikasi seluler beserta kategori dan notifikasi otomatis.",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-kamran",
+   "lokasi": "Tabel 2.1",
+   "cari": "Sistem mampu memantau karbon monoksida, karbon dioksida, suhu, dan kelembaban udara serta memberikan informasi tingkat polusi udara secara berkelanjutan.",
+   "ganti": "Sistem memantau CO, CO₂, suhu, dan kelembapan, memberi peringatan, dan menggerakkan servo untuk membuka atau menutup pintu dan jendela.",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-prajapati-judul",
+   "lokasi": "Tabel 2.1",
+   "cari": "with Real - Time Data acquisition",
+   "ganti": "with Real-Time Data acquisition",
+   "urutan": 1
+  },
+  {
+   "id": "REF-T1-prajapati",
+   "lokasi": "Tabel 2.1",
+   "cari": "Sistem memanfaatkan berbagai sensor lingkungan untuk mendeteksi tingkat polusi udara dan menampilkan data monitoring kepada pengguna.",
+   "ganti": "Sistem menampilkan status kualitas udara berdasarkan ambang ppm pada aplikasi Android dan membunyikan *buzzer* pada kondisi berbahaya.",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T1-wibowo",
+   "lokasi": "Tabel 2.1",
+   "cari": "Hasil penelitian menunjukkan bahwa pendekatan berbasis indikator sensor gas dapat digunakan untuk memantau perubahan kondisi udara secara efektif, meskipun memiliki keterbatasan dalam akurasi absolut dibandingkan dengan alat ukur standar laboratorium.",
+   "ganti": "Sistem menampilkan nilai dan kategori AQI pada *dashboard* web dan aplikasi seluler Blynk, dengan notifikasi *email* ketika ambang terlampaui.",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-khoeriah-fokus",
+   "lokasi": "Tabel 2.2",
+   "cari": "IoT terintegrasi aplikasi web; data berkala disimpan di basis data dan ditampilkan sebagai nilai dan grafik historis",
+   "ganti": "ESP32 dan MQ-135; data dikirim melalui MQTT ke *dashboard* web",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-khoeriah-lebih",
+   "lokasi": "Tabel 2.2",
+   "cari": "Data dapat diakses dari jarak jauh dan riwayatnya tersimpan",
+   "ganti": "Data dapat dipantau dari jarak jauh melalui *dashboard* web",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-khoeriah-kaitan",
+   "lokasi": "Tabel 2.2",
+   "cari": "Acuan penyimpanan data dan halaman Riwayat; penelitian ini menambahkan kategori setiap gas dan keseluruhan",
+   "ganti": "Acuan pengiriman data sensor ke *dashboard* web; penelitian ini menambahkan kategori setiap gas dan keseluruhan",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-rivangga-fokus",
+   "lokasi": "Tabel 2.2",
+   "cari": "Prediksi kualitas udara dari data historis sensor IoT dengan cloud computing",
+   "ganti": "Perhitungan kategori ISPU dan prediksi kualitas udara dengan *cloud computing*",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-rivangga-lebih",
+   "lokasi": "Tabel 2.2",
+   "cari": "Memanfaatkan data historis untuk informasi prediktif",
+   "ganti": "Menghitung kategori ISPU dan menyimpan data di *cloud* untuk analisis",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-rivangga-kurang",
+   "lokasi": "Tabel 2.2",
+   "cari": "Berfokus pada prediksi, bukan penyajian kondisi terkini kepada pengguna",
+   "ganti": "Model prediksi belum menghasilkan keluaran",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-sung-fokus",
+   "lokasi": "Tabel 2.2",
+   "cari": "Sistem pemantauan kualitas udara dalam ruangan berbasis arsitektur IoT dengan dashboard web",
+   "ganti": "Pemantauan dan pengendalian kualitas udara dalam ruangan berbasis IoT dengan logika *fuzzy*",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-sung-lebih",
+   "lokasi": "Tabel 2.2",
+   "cari": "Grafik dan indikator visual memudahkan pemantauan dibandingkan data mentah",
+   "ganti": "Kategori AQI ditampilkan dengan warna dan dilengkapi kendali otomatis",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-sung-kurang",
+   "lokasi": "Tabel 2.2",
+   "cari": "Penyajian berfokus pada visualisasi data sensor, belum disertai saran tindakan preventif",
+   "ganti": "Antarmuka desktop, bukan web; tindakan berupa kendali otomatis, bukan saran bagi pengguna",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-sung-kaitan",
+   "lokasi": "Tabel 2.2",
+   "cari": "Acuan penyajian data melalui dashboard dan indikator visual",
+   "ganti": "Acuan penyajian kategori dengan warna",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-candra-fokus",
+   "lokasi": "Tabel 2.2",
+   "cari": "Pemantauan kualitas udara dalam ruangan berbasis IoT dengan beberapa sensor dan tampilan real-time",
+   "ganti": "Pemantauan suhu, kelembapan, dan CO₂ dalam ruangan berbasis IoT dengan aplikasi seluler",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-candra-lebih",
+   "lokasi": "Tabel 2.2",
+   "cari": "Informasi kondisi udara ruangan tersedia secara langsung",
+   "ganti": "Menampilkan kategori dan notifikasi otomatis serta diuji di beberapa ruangan",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-kamran-kurang",
+   "lokasi": "Tabel 2.2",
+   "cari": "Informasi berupa tingkat polusi, belum disertai saran tindakan preventif",
+   "ganti": "Tindakan dilakukan otomatis melalui aktuator dan peringatan; belum menyajikan kategori setiap gas, gas penyebab, dan saran tindakan tertulis bagi pengguna",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-prajapati-fokus",
+   "lokasi": "Tabel 2.2",
+   "cari": "Pemantauan polusi udara berbasis IoT dengan sensor gas, suhu, dan kelembapan",
+   "ganti": "Pemantauan polusi udara berbasis IoT dengan sensor gas MQ-135 dan aplikasi Android",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-prajapati-lebih",
+   "lokasi": "Tabel 2.2",
+   "cari": "Parameter yang dipantau beragam dan data tersaji secara real-time",
+   "ganti": "Menampilkan status dan saran sederhana berdasarkan ambang ppm",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-prajapati-kurang",
+   "lokasi": "Tabel 2.2",
+   "cari": "Belum menyertakan kategori setiap gas dan saran tindakan preventif",
+   "ganti": "Status dan saran masih untuk satu nilai polusi keseluruhan, belum per gas dan belum menunjukkan gas penyebab",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-wibowo-lebih",
+   "lokasi": "Tabel 2.2",
+   "cari": "Memakai sensor yang sama dan menunjukkan bahwa indikator sensor gas efektif untuk memantau perubahan kondisi udara",
+   "ganti": "Memakai sensor yang sama (MQ-135 dan MQ-2) dengan kategori AQI serta tampilan web dan aplikasi seluler",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-wibowo-kurang",
+   "lokasi": "Tabel 2.2",
+   "cari": "Akurasi absolut terbatas dan belum menyediakan rekomendasi tindakan preventif berbasis aturan",
+   "ganti": "Belum dikalibrasi terhadap alat terstandar dan belum menyediakan saran tindakan preventif",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-T2-wibowo-kaitan",
+   "lokasi": "Tabel 2.2",
+   "cari": "Acuan pemakaian MQ-135 dan MQ-2 sebagai indikator relatif kondisi udara",
+   "ganti": "Acuan pemakaian sensor MQ-135 dan MQ-2",
+   "utuh": true,
+   "tegak": true
+  },
+  {
+   "id": "REF-ringkas-1",
+   "lokasi": "2.1 setelah Tabel 2.2",
+   "cari": "penelitian tentang sistem monitoring berbasis IoT dan aplikasi web, yaitu penelitian nomor",
+   "ganti": "penelitian tentang sistem monitoring berbasis IoT dengan antarmuka web atau aplikasi, yaitu penelitian nomor"
+  },
+  {
+   "id": "REF-ringkas-2",
+   "lokasi": "2.1 setelah Tabel 2.2",
+   "cari": "menjadi acuan pemakaian sensor MQ-135 dan MQ-2 sebagai indikator relatif kondisi udara.",
+   "ganti": "menjadi acuan pemakaian sensor MQ-135 dan MQ-2 untuk pemantauan kualitas udara berbasis IoT."
+  },
+  {
+   "id": "REF-celah-1",
+   "lokasi": "2.1",
+   "cari": "Sebagian penelitian telah mengklasifikasikan data sensor ke dalam kategori kualitas udara dan menampilkannya melalui halaman web, seperti yang dilakukan Solihat et al. (2026).…evaluasi pengalaman pengguna terhadap aplikasi yang digunakan.",
+   "ganti": "Sebagian penelitian telah mengklasifikasikan data sensor ke dalam kategori kualitas udara, seperti Haryanto et al. (2024), Rivangga et al. (2024), dan Solihat et al. (2026). Namun, informasi yang disajikan umumnya berhenti pada nilai, label kategori untuk satu indeks keseluruhan, peringatan, atau kendali otomatis. Prajapati et al. (2023) sudah menampilkan saran sederhana, tetapi untuk satu nilai polusi keseluruhan. Penelitian-penelitian tersebut belum menunjukkan gas yang menjadi penyebab kategori dan belum memetakan setiap kategori ke saran tindakan preventif bertingkat yang dapat dilakukan pengguna. Selain itu, pengujian pada penelitian-penelitian tersebut umumnya masih berfokus pada keakuratan pembacaan sensor, pengiriman data, dan kategori yang dihasilkan. Pengujian belum mencakup respons aplikasi web terhadap skenario perubahan kondisi ruangan, dan penelitian pemantauan kualitas udara yang ditinjau belum mengevaluasi pengalaman pengguna terhadap aplikasinya."
+  },
+  {
+   "id": "REF-celah-2",
+   "lokasi": "2.1",
+   "cari": "Pertama, penelitian terdahulu umumnya menyajikan nilai sensor, grafik, atau label kategori, tetapi belum menunjukkan gas penyebab kategori dan belum menerjemahkannya menjadi saran tindakan preventif.",
+   "ganti": "Pertama, penelitian terdahulu umumnya menyajikan nilai sensor, grafik, label kategori, peringatan, atau kendali otomatis, tetapi belum menunjukkan gas penyebab kategori dan belum memetakan setiap kategori ke saran tindakan preventif bertingkat bagi pengguna."
+  },
+  {
+   "id": "REF-celah-3",
+   "lokasi": "2.1",
+   "cari": "Ketiga, pengujian pada penelitian terdahulu lebih banyak menilai pembacaan sensor dan perangkat, belum menguji respons aplikasi pada beberapa kondisi ruangan nyata dan belum mengevaluasi pengalaman pengguna.",
+   "ganti": "Ketiga, pengujian pada penelitian terdahulu lebih banyak menilai pembacaan sensor, pengiriman data, dan kategori yang dihasilkan; penelitian pemantauan kualitas udara yang ditinjau belum menguji respons aplikasi web terhadap skenario perubahan kondisi ruangan dan belum mengevaluasi pengalaman pengguna terhadap aplikasinya."
+  },
+  {
+   "id": "REF-nazli",
+   "lokasi": "2.2",
+   "cari": "Studi “Indoor Air Quality…teknologi berbasis jaringan.",
+   "ganti": "Kajian tersebut menelusuri basis data Scopus dan menemukan 1.729 literatur tentang IAQ yang terbit pada 2018–2023, dengan jumlah publikasi yang terus meningkat hingga 330 artikel pada 2023. Bidang kajian utamanya adalah teknik (*engineering*) dan ilmu lingkungan (*environmental science*), sedangkan negara penyumbang terbesar adalah Amerika Serikat, Tiongkok, dan Inggris."
+  },
+  {
+   "id": "REF-shinde-1",
+   "lokasi": "2.3",
+   "cari": "Shinde et al. (2017) membahas penerapan IoT dalam sistem pemantauan lingkungan…seperti kualitas udara, suhu, dan kelembaban.",
+   "ganti": "Shinde et al. (2017) mengulas sistem pemantauan lingkungan berbasis IoT yang memakai sensor suhu, kelembapan, intensitas cahaya, dan tekanan."
+  },
+  {
+   "id": "REF-shinde-2",
+   "lokasi": "2.3",
+   "cari": "seperti menelusuri kembali kondisi kualitas udara pada waktu tertentu",
+   "ganti": "seperti menelusuri kembali kondisi lingkungan pada waktu tertentu"
+  },
+  {
+   "id": "REF-truong",
+   "lokasi": "2.3",
+   "cari": "Data yang diperoleh dari sensor kemudian dikirimkan melalui jaringan internet menuju server atau sistem cloud untuk disimpan dan dianalisis.…kondisi kualitas udara secara real-time.",
+   "ganti": "Sistem tersebut mengukur PM2.5, PM10, CO₂, suhu, dan kelembapan. Data dikirim melalui jaringan nirkabel LoRa ke *gateway*, lalu diunggah ke *server* basis data *real-time* untuk perhitungan AQI dan ditampilkan pada halaman web berupa peta interaktif dan grafik."
+  },
+  {
+   "id": "REF-dinesh",
+   "lokasi": "2.3",
+   "cari": "juga menyebutkan dalam mengembangkan sistem pemantauan kualitas udara berbasis Internet of Things…secara lebih mudah dan efisien.",
+   "ganti": "mengembangkan sistem pelaporan kualitas udara *real-time* berbasis Internet of Things yang memantau O₃, SO₂, CO, dan partikulat menggunakan sensor yang dibaca mikrokontroler Arduino. Data dikirim ke sistem *cloud* melalui modul WiFi, dan hasil pemantauannya dapat diakses melalui halaman situs *cloud* sehingga pengguna dapat memantau kondisi lingkungan dari jarak jauh."
+  },
+  {
+   "id": "REF-falahuddin",
+   "lokasi": "2.4",
+   "cari": "Penelitian berjudul “Performance of the Indoor…pada sistem pernapasan manusia",
+   "ganti": "Penelitian lain mengembangkan alat pemantauan kualitas udara dalam ruangan berbasis IoT untuk PM1, PM2.5, PM10, CO, dan CO₂ menggunakan sensor PMS5003, MQ-7, MH-Z19, DHT11, dan mikrokontroler ESP8266, dengan visualisasi grafik pada *dashboard* ThingSpeak. Persentase *error* pengukuran yang diperoleh sebesar 16,34% (PM2.5), 7,71% (PM10), 24,90% (CO₂), 3,40% (suhu), dan 5,67% (kelembapan), sedangkan sensor CO masih memerlukan kalibrasi. Hasil tersebut menunjukkan bahwa sensor berbiaya rendah dapat dipakai untuk memantau kondisi udara dalam ruangan secara berkelanjutan, tetapi nilainya belum setara dengan alat ukur terkalibrasi"
+  },
+  {
+   "id": "REF-falahuddin-2",
+   "lokasi": "2.4",
+   "cari": "Jurnal tersebut menjelaskan bahwa penggunaan teknologi IoT memungkinkan",
+   "ganti": "Penggunaan teknologi IoT memungkinkan"
+  },
+  {
+   "id": "REF-anist",
+   "lokasi": "2.4",
+   "cari": "Penelitian lain berjudul “Design and Implementation of an IoT-Based Air Quality…server, dan aplikasi pengguna",
+   "ganti": "Penelitian lain merancang sistem yang tidak hanya memantau, tetapi juga mengendalikan kualitas udara. Sensor gas MQ-2 dan MQ-7 dibaca oleh mikrokontroler ESP8266, nilainya ditampilkan pada LCD, *buzzer* berbunyi sebagai peringatan, dan pemurni udara diaktifkan secara otomatis melalui *driver* motor L293D ketika gas berbahaya terdeteksi. Modul WiFi ESP8266 memungkinkan data dikirim ke platform *cloud*, sedangkan pemantauan jarak jauh disebutkan sebagai pengembangan selanjutnya"
+  },
+  {
+   "id": "REF-anist-2",
+   "lokasi": "2.4",
+   "cari": "Selain fungsi monitoring, sistem yang dikembangkan dalam penelitian tersebut juga menunjukkan potensi untuk dikembangkan ke arah sistem pengendalian kualitas udara, misalnya dengan",
+   "ganti": "Penelitian tersebut juga menunjukkan bahwa sistem pemantauan dapat dikembangkan menjadi sistem pengendalian kualitas udara, yaitu dengan"
+  },
+  {
+   "id": "REF-fikri-26",
+   "lokasi": "2.6",
+   "cari": "Dengan adanya penyimpanan data pada server, sistem tidak hanya mampu menampilkan kondisi terkini…oleh banyak pengguna secara bersamaan.",
+   "ganti": "Penelitian ini memperlihatkan bahwa pemanfaatan aplikasi web dalam sistem IoT memungkinkan kondisi kualitas udara dipantau secara *real-time*."
+  },
+  {
+   "id": "REF-hariyanti",
+   "lokasi": "2.7",
+   "cari": "seperti grafik garis, diagram batang, tabel data, maupun indikator tertentu",
+   "ganti": "seperti grafik, tabel, maupun indikator tertentu"
+  },
+  {
+   "id": "REF-gunawan",
+   "lokasi": "2.7",
+   "cari": "mengembangkan sistem dashboard berbasis web yang digunakan untuk memantau berbagai indikator dalam suatu sistem secara real-time.…melalui jaringan internet.",
+   "ganti": "mengembangkan sistem *dashboard* berbasis web untuk memantau instrumen akreditasi program studi menggunakan model *Extreme Programming*. Pengujian *black-box* menunjukkan sistem berjalan sesuai harapan, dan evaluasi dengan *User Experience Questionnaire* (UEQ) menghasilkan nilai *Efficiency* 2,11 (kategori *excellent*) serta *Attractiveness* 1,69 dan *Dependability* 1,68 (kategori *good*)."
+  },
+  {
+   "id": "REF-persily",
+   "lokasi": "4.3 ruangan tertutup",
+   "cari": "dengan laju kenaikan yang bergantung pada jumlah penghuni, tingkat aktivitas, volume ruangan, dan laju ventilasi",
+   "ganti": "dengan laju pembangkitan per orang yang bergantung pada ukuran tubuh dan tingkat aktivitas fisik"
+  },
+  {
+   "id": "PUSTAKA-adisti",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Agency for Toxic Substances and Disease Registry. (2011).…faqid=10&toxid=2",
+   "ganti": "Adisti, K. P., & Nugraha, I. (2025). Implementasi Sistem Dashboard Untuk Visualisasi Data Monitoring Penagihan Dengan Menggunakan Google Looker Studio. *JATI (Jurnal Mahasiswa Teknik Informatika)*, *9*(2), 1854–1861. https://doi.org/10.36040/jati.v9i2.12744",
+   "tegak": true,
+   "sisip_paragraf": [
+    "Agency for Toxic Substances and Disease Registry. (2011). *ToxFAQs™ for ammonia*. U.S. Department of Health and Human Services. https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=10&toxid=2"
+   ]
+  },
+  {
+   "id": "PUSTAKA-adisti-hapus",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Putri Adisti, K., & Nugraha, I. (2025).",
+   "hapus": "paragraf"
+  },
+  {
+   "id": "PUSTAKA-anist",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Anist, A., A, M. A. I., & Muralikrishnan, K. (2025).…10.5220/0013914100004919",
+   "ganti": "Anist, A., Mohammed, A., & Muralikrishnan, K. (2025). Design and Implementation of an IoT-Based Air Quality Monitoring and Control System. In *Proceedings of the 1st International Conference on Research and Development in Information, Communication, and Computing Technologies* (Vol. 4, pp. 413–420). SciTePress. https://doi.org/10.5220/0013914100004919",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-candra",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Smart Air Quality System : A Real-Time",
+   "ganti": "Smart Air Quality System: A Real-Time"
+  },
+  {
+   "id": "PUSTAKA-dinesh",
+   "lokasi": "Daftar Pustaka",
+   "cari": "(6). https://doi.org/10.1088/1742-6596/1964/6/062081",
+   "ganti": "(6), Artikel 062081. https://doi.org/10.1088/1742-6596/1964/6/062081",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-wahyudi-hapus",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Enal Wahyudi, A., Kurniyan Sari, S., Aziz, F., & Jeffry, J. (2025).",
+   "hapus": "paragraf"
+  },
+  {
+   "id": "PUSTAKA-wahyudi",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Wibowo, H. H. W., Zulkhairi, & Kurniasari, L. (2024).",
+   "sebelum": true,
+   "sisip_paragraf": [
+    "Wahyudi, A. E., Sari, S. K., Aziz, F., & Jeffry. (2025). Implementation of an Internet of Things (IoT)-Based Air Quality Monitoring System for Enhancing Indoor Environments. *Journal of System and Computer Engineering (JSCE)*, *6*(1), 124–130. https://doi.org/10.61628/jsce.v6i1.1466"
+   ]
+  },
+  {
+   "id": "PUSTAKA-fajar",
+   "lokasi": "Daftar Pustaka",
+   "cari": "(2), 1. https://doi.org/10.26858/jmtik.v6i2.45943",
+   "ganti": "(2), 1–8. https://doi.org/10.26858/jmtik.v6i2.45943",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-fikri",
+   "lokasi": "Daftar Pustaka",
+   "cari": "424–443. https://journal.sinov.id/index.php/juisik",
+   "ganti": "424–443. https://doi.org/10.55606/juisik.v5i2.1326",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-hariyanti",
+   "lokasi": "Daftar Pustaka",
+   "cari": "13–20. https://doi.org/10.12962/j24068535.v9i1.a63",
+   "ganti": "*9*(1), 13–20. https://doi.org/10.12962/j24068535.v9i1.a63",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-kafidhah",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Kafidhah, K., Machlul Alamin, M., Maulana, A. A., Al Uthaimin, M. M., & Nabilla, S. N. (2026).…index.php/JIGEN/",
+   "ganti": "Kafidhah, K., Alamin, M. M., Maulana, A. A., Al Uthaimin, M. M., & Nabilla, S. N. (2026). Implementation of the Waterfall Model in the Design and Development of a Web-Based Cashier Information System. *Journal of Informatics, Game Engineering, and Networking (JIGEN)*, *1*(1), 11–22. https://doi.org/10.55732/40sz5917",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-kamran",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., & Danish, A. (2024).…07(01).",
+   "ganti": "Kamran, M., Salahuddin, H., Kashif, I., Bashir, U., Danish, A., & Rehman, A. U. (2024). Air Quality and Carbon Monoxide Monitoring Using IOT-based System. *Journal of Computing & Biomedical Informatics*, *7*(1), 476–483. https://jcbi.org/index.php/Main/article/view/313",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-khoeriah",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Khoeriah Utami, B., Rizqi Fajri, M., & Dwi Chaerani, A. (2025).…25–29.",
+   "ganti": "Khoeriah Utami, B., Fajri, M. R., Johan, & Chaerani, A. D. (2025). Sistem Internet Of Things (IoT) Untuk Pemantauan Kualitas Udara Dalam Ruangan. *Jurnal Sains dan Teknologi*, *2*(2), 25–29. https://jurnal.globalscients.com/index.php/jsit/article/view/774",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-nazli",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Indoor Air Quality : Bibliometric",
+   "ganti": "Indoor Air Quality: Bibliometric"
+  },
+  {
+   "id": "PUSTAKA-prajapati",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Prajapati, K., Patel, H., Yadav, C., Shah, D., & Gandhi, S. (2023).…2–6.",
+   "ganti": "Prajapati, K., Patel, H., Yadav, C., Shah, D., & Gandhi, S. (2023). Advanced Air Pollution Monitoring System with Real-Time Data acquisition. *International Journal of Engineering Research & Technology*, *12*(8). https://doi.org/10.5281/zenodo.18280469",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-pratrian",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Pratrian, Y., Hendriyan, Y., & Kahfi, A. H. (2026).…index.php/co-science",
+   "ganti": "Pratrian, Y., Hendriyan, Y., & Kahfi, A. H. (2026). Development of Web and Mobile Health Services Information System Using Waterfall Method. *Computer Science (CO-SCIENCE)*, *6*(1), 39–47. https://doi.org/10.31294/co-science.v6i1.10072",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-shinde",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Shinde, S. R., & Karode, A. H. (2017).…103–108.",
+   "ganti": "Shinde, S. R., Karode, A. H., & Suralkar, S. R. (2017). Review on IoT Based Environment Monitoring System. *International Journal of Electronics and Communication Engineering and Technology*, *8*(2), 103–108. https://iaeme.com/Home/article_id/IJECET_08_02_014",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-sung-1",
+   "lokasi": "Daftar Pustaka",
+   "cari": "Eurasip Journal on Wireless",
+   "ganti": "EURASIP Journal on Wireless"
+  },
+  {
+   "id": "PUSTAKA-sung-2",
+   "lokasi": "Daftar Pustaka",
+   "cari": "(1), 1–41. https://doi.org/10.1186/s13638-021-02030-1",
+   "ganti": "(1), Artikel 153. https://doi.org/10.1186/s13638-021-02030-1",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-truong",
+   "lokasi": "Daftar Pustaka",
+   "cari": "(3), 139–145. https://doi.org/10.18178",
+   "ganti": "(5), 139–145. https://doi.org/10.18178",
+   "tegak": true
+  },
+  {
+   "id": "PUSTAKA-who",
+   "lokasi": "Daftar Pustaka",
+   "cari": "air-quality-and-health/health-impacts/exposure-air-pollution",
+   "ganti": "air-quality-energy-and-health/health-impacts/exposure-air-pollution",
+   "tegak": true
+  }
+ ]
+}
