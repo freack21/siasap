@@ -90,27 +90,46 @@
     {
       "kunci": "adisti2025",
       "cocok": {
-        "family": "Adisti",
+        "family": "Putri Adisti",
         "tahun": "2025"
       },
-      "keterangan": "DOI belum ada; nama jurnal resmi memakai singkatan JATI.",
+      "keterangan": "DOI belum ada; nama jurnal resmi memakai singkatan JATI. Nama keluarga penulis pertama Adisti (Kirana Putri Adisti).",
       "bukti": {
         "container-title, DOI": "https://api.crossref.org/works/10.36040/jati.v9i2.12744"
       },
       "itemData": {
         "container-title": "JATI (Jurnal Mahasiswa Teknik Informatika)",
-        "DOI": "10.36040/jati.v9i2.12744"
+        "DOI": "10.36040/jati.v9i2.12744",
+        "author": [
+          {
+            "dropping-particle": "",
+            "family": "Adisti",
+            "given": "Kirana Putri",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Nugraha",
+            "given": "I.",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          }
+        ]
       }
     },
     {
       "kunci": "anist2025",
       "cocok": {
         "family": "Anist",
-        "tahun": "2026"
+        "tahun": "2025"
       },
-      "keterangan": "Makalah prosiding (bukan artikel jurnal): nama prosiding, volume 4, penerbit SciTePress; tahun terbit prosiding 2025 (bukan 2026).",
+      "keterangan": "Makalah prosiding (bukan artikel jurnal): nama prosiding, volume 4, penerbit SciTePress; tahun terbit prosiding 2025 (bukan 2026). Diverifikasi ulang 21 Desember 2026 (revisi sidang v21).",
       "bukti": {
-        "type, container-title, volume, publisher, issued": "https://www.scitepress.org/Link.aspx?doi=10.5220/0013914100004919 ; https://api.crossref.org/works/10.5220/0013914100004919"
+        "type, container-title, volume, publisher, issued": "https://www.scitepress.org/Link.aspx?doi=10.5220/0013914100004919 ; https://api.crossref.org/works/10.5220/0013914100004919",
+        "author, page": "https://api.crossref.org/works/10.5220/0013914100004919"
       },
       "itemData": {
         "type": "paper-conference",
@@ -123,7 +142,36 @@
         },
         "container-title": "Proceedings of the 1st International Conference on Research and Development in Information, Communication, and Computing Technologies",
         "volume": "4",
-        "publisher": "SciTePress"
+        "publisher": "SciTePress",
+        "author": [
+          {
+            "dropping-particle": "",
+            "family": "Anist",
+            "given": "A.",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Mohammed",
+            "given": "A.",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          },
+          {
+            "dropping-particle": "",
+            "family": "Muralikrishnan",
+            "given": "K.",
+            "non-dropping-particle": "",
+            "parse-names": false,
+            "suffix": ""
+          }
+        ],
+        "title": "Design and Implementation of an IoT-Based Air Quality Monitoring and Control System",
+        "page": "413-420",
+        "DOI": "10.5220/0013914100004919"
       }
     },
     {
@@ -132,10 +180,10 @@
         "B et al."
       ],
       "cocok": {
-        "family": "B",
+        "family": "Fajar B",
         "tahun": "2023"
       },
-      "keterangan": "Penulis pertama diparse Mendeley sebagai \"B, Muhammad Fajar\"; nama terdaftar di penerbit: Muhammad Fajar B (nama keluarga \"Fajar B\"). Nama jurnal dan DOI dilengkapi.",
+      "keterangan": "Penulis pertama diparse Mendeley sebagai \"B, Muhammad Fajar\"; nama terdaftar di penerbit: Muhammad Fajar B (nama keluarga \"Fajar B\"). Nama jurnal dan DOI dilengkapi. Diverifikasi ulang 21 Desember 2026 (revisi sidang v21).",
       "bukti": {
         "author, container-title, volume, issue, DOI": "https://api.crossref.org/works/10.26858/jmtik.v6i2.45943",
         "page 1-8": "https://api.crossref.org/works/10.59562/mediatik.v6i2.1388 (DOI baru artikel yang sama di journal.unm.ac.id/index.php/MediaTIK/article/view/1388)"
@@ -184,7 +232,8 @@
           }
         ],
         "container-title": "Jurnal MediaTIK",
-        "DOI": "10.26858/jmtik.v6i2.45943"
+        "DOI": "10.26858/jmtik.v6i2.45943",
+        "page": "1-8"
       }
     },
     {
@@ -349,7 +398,7 @@
         "Hananta et al."
       ],
       "cocok": {
-        "family": "Hananta",
+        "family": "Wibowo",
         "tahun": "2024"
       },
       "keterangan": "Penulis sebenarnya Hendri Hananta Wahyu Wibowo, Zulkhairi, dan Lilis Kurniasari (Mendeley: Hananta, Wibowo, Kurniasari); nama jurnal dan DOI dilengkapi.",
@@ -477,7 +526,7 @@
         "family": "Kafidhah",
         "tahun": "2026"
       },
-      "keterangan": "Penulis lima orang (Mendeley hanya dua); nama jurnal dan DOI dilengkapi.",
+      "keterangan": "Penulis lima orang (Mendeley hanya dua); nama jurnal dan DOI dilengkapi. Diverifikasi ulang 21 Desember 2026 (revisi sidang v21).",
       "bukti": {
         "author, container-title, DOI": "https://journal.unusida.ac.id/index.php/jigen/article/view/1979 ; https://api.crossref.org/works/10.55732/40sz5917"
       },
@@ -524,8 +573,9 @@
             "suffix": ""
           }
         ],
-        "container-title": "Journal of Informatics, Game Engineering, and Networking",
-        "DOI": "10.55732/40sz5917"
+        "container-title": "Journal of Informatics, Game Engineering, and Networking (JIGEN)",
+        "DOI": "10.55732/40sz5917",
+        "title": "Implementation of the Waterfall Model in the Design and Development of a Web-Based Cashier Information System"
       }
     },
     {
@@ -843,12 +893,16 @@
         "family": "Truong",
         "tahun": "2021"
       },
-      "keterangan": "Nama jurnal belum ada.",
+      "keterangan": "Nama jurnal belum ada. Diverifikasi ulang 21 Desember 2026 (revisi sidang v21).",
       "bukti": {
-        "container-title": "http://www.ijesd.org/show-168-1851-1.html ; https://api.crossref.org/works/10.18178/ijesd.2021.12.5.1331"
+        "container-title": "http://www.ijesd.org/show-168-1851-1.html ; https://api.crossref.org/works/10.18178/ijesd.2021.12.5.1331",
+        "issue": "https://doi.org/10.18178/IJESD.2021.12.5.1331"
       },
       "itemData": {
-        "container-title": "International Journal of Environmental Science and Development"
+        "container-title": "International Journal of Environmental Science and Development",
+        "volume": "12",
+        "issue": "5",
+        "page": "139-145"
       }
     },
     {
@@ -872,7 +926,7 @@
     {
       "kunci": "wahyudi2025",
       "cocok": {
-        "family": "Wahyudi",
+        "family": "Enal Wahyudi",
         "tahun": "2025"
       },
       "keterangan": "Penulis keempat Jeffry belum ada; nama jurnal dan DOI dilengkapi.",
@@ -921,10 +975,10 @@
     {
       "kunci": "who2026",
       "cocok": {
-        "family": "WHO",
+        "family": "World Health Organization",
         "tahun": "2026"
       },
-      "keterangan": "URL belum ada; penulis lembaga ditulis lengkap (APA 7).",
+      "keterangan": "URL belum ada; penulis lembaga ditulis lengkap (APA 7). Diverifikasi ulang 21 Desember 2026 (revisi sidang v21).",
       "bukti": {
         "URL, title": "https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/exposure-air-pollution"
       },
@@ -939,7 +993,7 @@
             "suffix": ""
           }
         ],
-        "URL": "https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/exposure-air-pollution"
+        "URL": "https://www.who.int/teams/environment-climate-change-and-health/air-quality-energy-and-health/health-impacts/exposure-air-pollution"
       },
       "alias": [
         "WHO"
@@ -951,7 +1005,7 @@
         "family": "Kamran",
         "tahun": "2024"
       },
-      "keterangan": "Penulis keenam (Attique Ur Rehman) terlewat; nama jurnal, halaman, dan URL dilengkapi dari halaman artikel.",
+      "keterangan": "Penulis keenam (Attique Ur Rehman) terlewat; nama jurnal, halaman, dan URL dilengkapi dari halaman artikel. Diverifikasi ulang 21 Desember 2026 (revisi sidang v21).",
       "bukti": {
         "author, container-title, page, URL": "https://jcbi.org/index.php/Main/article/view/313"
       },
@@ -1008,7 +1062,7 @@
         ],
         "container-title": "Journal of Computing & Biomedical Informatics",
         "volume": "7",
-        "issue": "01",
+        "issue": "1",
         "page": "476-483",
         "URL": "https://jcbi.org/index.php/Main/article/view/313"
       }
@@ -1019,7 +1073,7 @@
         "family": "Khoeriah Utami",
         "tahun": "2025"
       },
-      "keterangan": "Judul diawali nama jurnal (salah baca PDF) dan penulis ketiga Johan terlewat; ISBN keliru dihapus, ISSN dan URL dari halaman artikel.",
+      "keterangan": "Judul diawali nama jurnal (salah baca PDF) dan penulis ketiga Johan terlewat; ISBN keliru dihapus, ISSN dan URL dari halaman artikel. Diverifikasi ulang 21 Desember 2026 (revisi sidang v21).",
       "bukti": {
         "author, title, container-title, URL": "https://jurnal.globalscients.com/index.php/jsit/article/view/774 (OAI-PMH oai:jurnal.globalscients.com/oai:article/774)"
       },
@@ -1035,8 +1089,8 @@
           },
           {
             "dropping-particle": "",
-            "family": "Rizqi Fajri",
-            "given": "Muhammad",
+            "family": "Fajri",
+            "given": "Muhammad Rizqi",
             "non-dropping-particle": "",
             "parse-names": false,
             "suffix": ""
@@ -1051,8 +1105,8 @@
           },
           {
             "dropping-particle": "",
-            "family": "Dwi Chaerani",
-            "given": "Annisya",
+            "family": "Chaerani",
+            "given": "Annisya Dwi",
             "non-dropping-particle": "",
             "parse-names": false,
             "suffix": ""

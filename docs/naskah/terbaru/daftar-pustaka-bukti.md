@@ -75,3 +75,54 @@ Jenis bukti: **DOI** = terdaftar di Crossref/DOI.org dan judulnya cocok; **Halam
 | 67 | World Health Organization (2026). Exposure & health impacts of air pollution | Halaman | https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/exposure-air-pollution |  |
 | 68 | Zhengzhou Winsen Electronics Technology (2015). Air quality gas sensor (Model: MQ135) manual | Cloudflare | https://www.winsen-sensor.com/d/files/PDF/Semiconductor%20Gas%20Sensor/MQ135%20(Ver1.4)%20-%20Manual.pdf |  |
 | 69 | Zhengzhou Winsen Electronics Technology (2015). Smoke sensor (Model: MQ-2) manual | Cloudflare | https://www.winsen-sensor.com/d/files/semiconductor/mq-2.pdf |  |
+
+## Verifikasi ulang revisi sidang (naskah v21, 21 Desember 2026)
+
+Semua karya penelitian terdahulu dicek ulang terhadap metadata Crossref, halaman artikel, dan teks lengkap bila dapat diunduh (Prajapati, Kamran, Shinde, Wibowo, Haryanto, Hariyanti, Rivangga, Anist, Sung & Hsiao). Daftar pustaka v21 berisi 68 entri (Pedregosa et al., 2011 dihapus bersama paragraf diskretisasi), semuanya disitasi di naskah.
+
+### Metadata yang dibetulkan di daftar pustaka v21
+
+| Pustaka | Perbaikan | Bukti |
+|---|---|---|
+| Adisti & Nugraha (2025) | Nama keluarga penulis pertama Adisti (Kirana Putri Adisti), bukan "Putri Adisti"; urutan abjad ikut berpindah | https://doi.org/10.36040/jati.v9i2.12744 |
+| Anist et al. (2025) | Penulis kedua "Mohammed, A." (Crossref); format prosiding APA dengan halaman 413–420 | https://api.crossref.org/works/10.5220/0013914100004919 |
+| Candra & Hazimah (2026) | Spasi sebelum titik dua pada judul dihapus | https://doi.org/10.47709/cnahpc.v8i1.7173 |
+| Dineshkumar et al. (2021) | Nomor artikel 062081 ditambahkan | https://doi.org/10.1088/1742-6596/1964/6/062081 |
+| Fajar B et al. (2023) | Halaman 1–8 | https://doi.org/10.26858/jmtik.v6i2.45943 |
+| Fikri et al. (2025) | DOI menggantikan tautan beranda jurnal | https://doi.org/10.55606/juisik.v5i2.1326 |
+| Hariyanti et al. (2011) | Volume dan nomor 9(1) | https://doi.org/10.12962/j24068535.v9i1.a63 |
+| Kafidhah et al. (2026) | Kata "Article" di depan judul dihapus; nama jurnal JIGEN lengkap; DOI | https://doi.org/10.55732/40sz5917 |
+| Kamran et al. (2024) | Penulis keenam (Rehman), jurnal, halaman 476–483, tautan artikel | https://jcbi.org/index.php/Main/article/view/313 |
+| Khoeriah Utami et al. (2025) | Penulis "Johan" ditambahkan; judul tidak lagi tercampur nama jurnal; tautan artikel | https://jurnal.globalscients.com/index.php/jsit/article/view/774 |
+| Nazli et al. (2024) | Spasi sebelum titik dua pada judul dihapus | https://doi.org/10.1002/tqem.22297 |
+| Prajapati et al. (2023) | Jurnal IJERT 12(8); halaman "2–6" dihapus karena PDF terbitan tidak bernomor halaman; DOI Zenodo | https://doi.org/10.5281/zenodo.18280469 |
+| Pratrian et al. (2026) | Jurnal Computer Science (CO-SCIENCE), halaman 39–47, DOI | https://doi.org/10.31294/co-science.v6i1.10072 |
+| Shinde et al. (2017) | Tiga penulis (Suralkar ditambahkan), judul lengkap, jurnal IJECET; sitasi di naskah menjadi "Shinde et al. (2017)" | https://iaeme.com/Home/article_id/IJECET_08_02_014 |
+| Sung & Hsiao (2021) | Nomor artikel 153 menggantikan halaman "1–41"; nama jurnal EURASIP | https://doi.org/10.1186/s13638-021-02030-1 |
+| Truong et al. (2021) | Nomor terbitan 5, bukan 3 | https://doi.org/10.18178/IJESD.2021.12.5.1331 |
+| Wahyudi et al. (2025) | Nama keluarga penulis pertama Wahyudi (Abdi Enal Wahyudi), bukan "Enal Wahyudi"; urutan abjad ikut berpindah | https://doi.org/10.61628/jsce.v6i1.1466 |
+| World Health Organization (2026) | Tautan lama dialihkan ke alamat baru | https://www.who.int/teams/environment-climate-change-and-health/air-quality-energy-and-health/health-impacts/exposure-air-pollution |
+
+Koreksi ini juga ada di `koreksi-pustaka-mendeley.bib` (28 karya) agar Refresh Mendeley tidak mengembalikan data lama.
+
+### Isi penelitian terdahulu yang disesuaikan dengan sumber
+
+- **Lestari et al. (2025):** isinya deteksi kebocoran gas LPG (MQ-2, ESP32, MQTT, ambang 800 ppm, notifikasi 3,1 detik, keberhasilan 98%), bukan pemantauan kualitas udara dalam ruangan.
+- **Sung & Hsiao (2021):** antarmukanya aplikasi desktop C# dengan kendali fuzzy (pemurni udara, jendela, ventilasi), bukan dashboard web. Sitasinya di Bab I tentang arsitektur perangkat lunak diganti Sommerville (2016).
+- **Rivangga et al. (2024):** model prediksi AutoML dua kali gagal menghasilkan keluaran, sehingga klaim "informasi prediktif yang bermanfaat" dihapus.
+- **Khoeriah Utami et al. (2025):** satu sensor MQ-135, MQTT, dashboard web; tidak ada basis data dan grafik historis.
+- **Kamran et al. (2024), Prajapati et al. (2023), Anist et al. (2025):** sudah memiliki peringatan, saran sederhana ("Poor Air, Open Windows"), atau kendali otomatis, sehingga rumusan celah penelitian dipersempit menjadi belum menunjukkan gas penyebab dan belum memetakan setiap kategori ke saran tindakan bertingkat bagi pengguna.
+- **Candra & Hazimah (2026):** aplikasi seluler, diuji tujuh hari di beberapa ruangan, sehingga celah ketiga dirumuskan sebagai belum menguji respons aplikasi web terhadap skenario perubahan kondisi ruangan.
+- **Wibowo et al. (2024):** luar ruangan (halte bus), Blynk, kategori AQI, notifikasi email; klaim efektivitas dan akurasi yang tidak ada di sumber dihapus.
+- **Shinde et al. (2017), Dineshkumar et al. (2021), Truong et al. (2021):** parameter dibetulkan (Shinde tidak mengukur kualitas udara; Dineshkumar O₃, SO₂, CO, partikulat; Truong memakai LoRa).
+- **Falahuddin et al. (2025):** error pengukuran (CO₂ 24,90%) dituliskan, bukan "keandalan yang baik".
+- **Nazli et al. (2024):** 1.729 literatur Scopus 2018–2023, bidang utama teknik dan ilmu lingkungan.
+- **Gunawan et al. (2023), Hariyanti et al. (2011), Fikri et al. (2025), Persily & de Jonge (2017):** kalimat disesuaikan dengan isi abstrak.
+- **Permenkes 2/2023:** baku mutu CO 9 ppm dan CO₂ 1.000 ppm untuk udara dalam ruang permukiman dan tempat umum sudah sesuai lampiran (tabel parameter kimia tambahan).
+
+### Masih perlu dicek manual di peramban
+
+- **Solihat et al. (2026):** halaman 1592–1599 dan isi ambang Tabel 2.3, karena situs Unila menolak akses otomatis.
+- **Winsen MQ-2 (2015b):** Manual versi 1.4 tampaknya berjudul "Flammable Gas Sensor (Model: MQ-2)", bukan "Smoke sensor". Cocokkan judul dengan PDF-nya.
+- **SNI 19-0232-2005:** situs BSN tidak bisa diakses. Ada kabar SNI ini masuk usulan abolisi BSN (April 2024), tetapi belum bisa dikonfirmasi.
+- **Nazli et al. (2024) dan Falahuddin et al. (2025):** baru dicek dari abstrak, teks lengkapnya diblokir.
