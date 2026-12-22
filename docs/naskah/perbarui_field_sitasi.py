@@ -118,7 +118,7 @@ def main() -> int:
                         for key in ("formattedCitation", "plainTextFormattedCitation", "previouslyFormattedCitation"):
                             if key in data.get("mendeley", {}):
                                 data["mendeley"][key] = label
-            field["instr"][0].text = " " + PREFIX + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + " "
+            field["instr"][0].text = PREFIX + json.dumps(data, ensure_ascii=False, separators=(",", ":"))
             for element in field["instr"][1:]:
                 element.text = ""
     for title in arguments.tegakkan:
