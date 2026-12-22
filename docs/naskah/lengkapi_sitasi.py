@@ -133,7 +133,7 @@ def main() -> None:
                     mendeley[name] = fixed
                 changed = True
         if changed:
-            instr_texts[0].text = " " + PREFIX + json.dumps(data, ensure_ascii=False) + " "
+            instr_texts[0].text = PREFIX + json.dumps(data, ensure_ascii=False)
             for text in instr_texts[1:]:
                 text.text = ""
 
